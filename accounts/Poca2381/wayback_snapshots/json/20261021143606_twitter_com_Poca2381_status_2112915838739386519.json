@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations about going out.",
+          "id": "1045046778876153856",
+          "name": "Going Out"
+        }
+      }
+    ],
+    "conversation_id": "2112915838739386519",
+    "created_at": "2026-10-21T14:36:06.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T15:36:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112915838739386519"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 126,
+          "start": 116,
+          "tag": "Columbina"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "911874828784648192",
+          "start": 3,
+          "username": "qruukoq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/BHDEX",
+          "end": 145,
+          "start": 127,
+          "url": "https://t.co/BHDEX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112915838739386519",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 183
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108862530231967878",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qruukoq: ↓外出拍照导致回到家很累了怎么办↓\n后勤视角:\"看得出来她拍完很累了,就让她趴在身上好好休息下吧&gt;.&lt;\" (以及努力躲避镜头的后勤伙伴)\n\n还要配上电子理疗仪使用(请忽略导致的身体抖动ww)\n\n#Columbina https://t.co/BHDEX…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 39286,
+        "height": 3840,
+        "media_key": "13_2108862236827779072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108862236827779072/img/1uxDcWB67-Qyp6pB.jpg",
+        "public_metrics": {
+          "view_count": 174732
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/pl/_qsLC6WyBXY3gIjC.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/vid/avc1/1080x1920/CegSKUTg1FnhmbSw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/vid/avc1/720x1280/20NKNvPZB2DnznRd.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/vid/avc1/320x568/QYomvbL4RsPuQU46.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/vid/avc1/2160x3840/g7I7HdbkW-5P9_Yo.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108862236827779072/vid/avc1/480x852/Krrjjzpd5aiHFs8I.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2112915838739386519",
+        "created_at": "2026-10-21T14:36:06.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T15:36:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112915838739386519"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 126,
+              "start": 116,
+              "tag": "Columbina"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "911874828784648192",
+              "start": 3,
+              "username": "qruukoq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/BHDEX",
+              "end": 145,
+              "start": 127,
+              "url": "https://t.co/BHDEX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112915838739386519",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 183
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108862530231967878",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qruukoq: ↓外出拍照导致回到家很累了怎么办↓\n后勤视角:\"看得出来她拍完很累了,就让她趴在身上好好休息下吧&gt;.&lt;\" (以及努力躲避镜头的后勤伙伴)\n\n还要配上电子理疗仪使用(请忽略导致的身体抖动ww)\n\n#Columbina https://t.co/BHDEX…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108862236827779072"
+          ]
+        },
+        "author_id": "911874828784648192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2108862530231967878",
+        "created_at": "2026-10-10T10:09:42.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:09:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108862530231967878"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 113,
+              "start": 103,
+              "tag": "Columbina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BHDEX4Cpun",
+              "end": 137,
+              "expanded_url": "https://x.com/qruukoq/status/2108862530231967878/video/1",
+              "media_key": "13_2108862236827779072",
+              "start": 114,
+              "url": "https://t.co/BHDEX4Cpun"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108862530231967878",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108862236827779072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1776,
+          "impression_count": 337471,
+          "like_count": 5063,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 183
+        },
+        "reply_settings": "everyone",
+        "text": "↓外出拍照导致回到家很累了怎么办↓\n后勤视角:\"看得出来她拍完很累了,就让她趴在身上好好休息下吧&gt;.&lt;\" (以及努力躲避镜头的后勤伙伴)\n\n还要配上电子理疗仪使用(请忽略导致的身体抖动ww)\n\n#Columbina https://t.co/BHDEX4Cpun"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2112915838739386519",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26595,
+          "following_count": 11931,
+          "like_count": 159105,
+          "listed_count": 54,
+          "media_count": 7770,
+          "tweet_count": 64677
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-24T08:47:55.000Z",
+        "description": "kigurumi coser~更新清水日常//角色会融合个人特色☆主拍二创&自搭//扩列qq:892263830//CN/EN/JP OK nya",
+        "id": "911874828784648192",
+        "is_identity_verified": false,
+        "location": "重庆",
+        "most_recent_tweet_id": "2112788934661181799",
+        "name": "流萤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/911874828784648192/1717828406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872392392139231232/O2hQV5xe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59663,
+          "following_count": 113,
+          "like_count": 4235,
+          "listed_count": 163,
+          "media_count": 640,
+          "tweet_count": 2596
+        },
+        "url": "",
+        "username": "qruukoq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

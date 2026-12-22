@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113590782473166848"
+      ],
+      "media_source_tweet_id": [
+        "2113594544998793443"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2113638329036222481",
+    "created_at": "2026-10-23T14:27:01.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:27:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113638329036222481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1824617594546212864",
+          "start": 3,
+          "username": "zone_rk3ly"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EiJgMMnvZC",
+          "end": 58,
+          "expanded_url": "https://x.com/zone_rk3ly/status/2113594544998793443/video/1",
+          "media_key": "13_2113590782473166848",
+          "start": 35,
+          "url": "https://t.co/EiJgMMnvZC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113638329036222481",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2113590782473166848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113594544998793443",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zone_rk3ly: 可以眨眼的kigurumi，流萤预览 https://t.co/EiJgMMnvZC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24566,
+        "height": 960,
+        "media_key": "13_2113590782473166848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113590782473166848/img/5LXiEjbuqTGEwxkw.jpg",
+        "public_metrics": {
+          "view_count": 436
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113590782473166848/vid/avc1/320x426/_ZmIRRJB1xg4iL3X.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113590782473166848/vid/avc1/480x640/WVLR0adse7Dh4247.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113590782473166848/vid/avc1/720x960/39qqXsNSvlq-nNu_.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113590782473166848/pl/FFBbn-0FYiGQzgSS.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113590782473166848"
+          ],
+          "media_source_tweet_id": [
+            "2113594544998793443"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2113638329036222481",
+        "created_at": "2026-10-23T14:27:01.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113638329036222481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1824617594546212864",
+              "start": 3,
+              "username": "zone_rk3ly"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EiJgMMnvZC",
+              "end": 58,
+              "expanded_url": "https://x.com/zone_rk3ly/status/2113594544998793443/video/1",
+              "media_key": "13_2113590782473166848",
+              "start": 35,
+              "url": "https://t.co/EiJgMMnvZC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113638329036222481",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113590782473166848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113594544998793443",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zone_rk3ly: 可以眨眼的kigurumi，流萤预览 https://t.co/EiJgMMnvZC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113590782473166848"
+          ]
+        },
+        "author_id": "1824617594546212864",
+        "conversation_id": "2113594544998793443",
+        "created_at": "2026-10-23T11:33:02.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113594544998793443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EiJgMMnvZC",
+              "end": 42,
+              "expanded_url": "https://x.com/zone_rk3ly/status/2113594544998793443/video/1",
+              "media_key": "13_2113590782473166848",
+              "start": 19,
+              "url": "https://t.co/EiJgMMnvZC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113594544998793443",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113590782473166848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 1219,
+          "like_count": 92,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "可以眨眼的kigurumi，流萤预览 https://t.co/EiJgMMnvZC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2113638329036222481",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26646,
+          "following_count": 11970,
+          "like_count": 159327,
+          "listed_count": 54,
+          "media_count": 7815,
+          "tweet_count": 64987
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T01:22:05.000Z",
+        "description": "预约定制加QQ3685272622\n闲鱼店铺：老叔zone\nhttps://t.co/XmrGM9tnea",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@zone-rk3ly",
+                "end": 53,
+                "expanded_url": "https://www.youtube.com/@zone-rk3ly",
+                "start": 30,
+                "url": "https://t.co/XmrGM9tnea"
+              }
+            ]
+          }
+        },
+        "id": "1824617594546212864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113594544998793443",
+        "name": "老叔zone",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824619388999438340/P4BnmcNC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2818,
+          "following_count": 1,
+          "like_count": 3,
+          "listed_count": 25,
+          "media_count": 50,
+          "tweet_count": 65
+        },
+        "url": "",
+        "username": "zone_rk3ly",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

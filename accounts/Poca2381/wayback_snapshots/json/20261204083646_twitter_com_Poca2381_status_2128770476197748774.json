@@ -1,0 +1,523 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128762784938876928"
+      ],
+      "media_source_tweet_id": [
+        "2128763839353393250"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247288073542463488",
+          "name": "Virtual YouTubers"
+        }
+      }
+    ],
+    "conversation_id": "2128770476197748774",
+    "created_at": "2026-12-04T08:36:46.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T09:36:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128770476197748774"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 28,
+          "tag": "湊あくあ"
+        },
+        {
+          "end": 41,
+          "start": 35,
+          "tag": "あくあーと"
+        },
+        {
+          "end": 52,
+          "start": 42,
+          "tag": "湊あくあを忘れない"
+        },
+        {
+          "end": 61,
+          "start": 53,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113451835709353984",
+          "start": 3,
+          "username": "sangtianyi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JIWYkxvh6K",
+          "end": 85,
+          "expanded_url": "https://x.com/sangtianyi/status/2128763839353393250/photo/1",
+          "media_key": "3_2128762784938876928",
+          "start": 62,
+          "url": "https://t.co/JIWYkxvh6K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128770476197748774",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128762784938876928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128763839353393250",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sangtianyi: 传奇偶像……！！！⚓\n\n#湊あくあ \n#あくあーと\n#湊あくあを忘れない\n#cosplay https://t.co/JIWYkxvh6K"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128762784938876928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrieWdaYAApnzJ.jpg",
+        "width": 1365
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128762784938876928"
+          ],
+          "media_source_tweet_id": [
+            "2128763839353393250"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2128770476197748774",
+        "created_at": "2026-12-04T08:36:46.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T09:36:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128770476197748774"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "湊あくあ"
+            },
+            {
+              "end": 41,
+              "start": 35,
+              "tag": "あくあーと"
+            },
+            {
+              "end": 52,
+              "start": 42,
+              "tag": "湊あくあを忘れない"
+            },
+            {
+              "end": 61,
+              "start": 53,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113451835709353984",
+              "start": 3,
+              "username": "sangtianyi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JIWYkxvh6K",
+              "end": 85,
+              "expanded_url": "https://x.com/sangtianyi/status/2128763839353393250/photo/1",
+              "media_key": "3_2128762784938876928",
+              "start": 62,
+              "url": "https://t.co/JIWYkxvh6K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128770476197748774",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128762784938876928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128763839353393250",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sangtianyi: 传奇偶像……！！！⚓\n\n#湊あくあ \n#あくあーと\n#湊あくあを忘れない\n#cosplay https://t.co/JIWYkxvh6K"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128762784938876928"
+          ]
+        },
+        "author_id": "2113451835709353984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2128763839353393250",
+        "created_at": "2026-12-04T08:10:24.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T09:10:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128763839353393250"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 12,
+              "tag": "湊あくあ"
+            },
+            {
+              "end": 25,
+              "start": 19,
+              "tag": "あくあーと"
+            },
+            {
+              "end": 36,
+              "start": 26,
+              "tag": "湊あくあを忘れない"
+            },
+            {
+              "end": 45,
+              "start": 37,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JIWYkxvh6K",
+              "end": 69,
+              "expanded_url": "https://x.com/sangtianyi/status/2128763839353393250/photo/1",
+              "media_key": "3_2128762784938876928",
+              "start": 46,
+              "url": "https://t.co/JIWYkxvh6K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128763839353393250",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128762784938876928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 102,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "传奇偶像……！！！⚓\n\n#湊あくあ \n#あくあーと\n#湊あくあを忘れない\n#cosplay https://t.co/JIWYkxvh6K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Honolulu, Hawaii, United States",
+              "geo": {
+                "coordinates": [
+                  -157.85833,
+                  21.30694
+                ],
+                "type": "Point"
+              },
+              "locality": "Honolulu",
+              "region": "Hawaii",
+              "sub_region": "Honolulu County"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128770476197748774",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27660,
+          "following_count": 12942,
+          "like_count": 162167,
+          "listed_count": 57,
+          "media_count": 8788,
+          "tweet_count": 71155
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T02:07:26.000Z",
+        "description": "我是桑桑𓏼 𓈒♡ྀི\n来自中国🇨🇳\n喜欢cosplay！hololive全肯定！\n最推⚓ | 🌸 | 🎀🐾\n很高兴认识你🥰🥰",
+        "id": "2113451835709353984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128763839353393250",
+        "name": "饭包蛋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113451835709353984/1796196559",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127998966805749762/9oUnXSPO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 57,
+          "like_count": 111,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "sangtianyi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

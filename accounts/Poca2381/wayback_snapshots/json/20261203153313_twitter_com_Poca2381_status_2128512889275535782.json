@@ -1,0 +1,715 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2128512889275535782",
+    "created_at": "2026-12-03T15:33:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T16:33:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128512889275535782"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 48,
+          "start": 45,
+          "tag": "男娘"
+        },
+        {
+          "end": 55,
+          "start": 49,
+          "tag": "sissy"
+        },
+        {
+          "end": 60,
+          "start": 56,
+          "tag": "bbw"
+        },
+        {
+          "end": 65,
+          "start": 61,
+          "tag": "男の娘"
+        },
+        {
+          "end": 69,
+          "start": 66,
+          "tag": "女装"
+        },
+        {
+          "end": 74,
+          "start": 70,
+          "tag": "女装子"
+        },
+        {
+          "end": 81,
+          "start": 75,
+          "tag": "伪娘の日常"
+        },
+        {
+          "end": 85,
+          "start": 82,
+          "tag": "伪娘"
+        },
+        {
+          "end": 91,
+          "start": 86,
+          "tag": "伪娘丝袜"
+        },
+        {
+          "end": 95,
+          "start": 92,
+          "tag": "变装"
+        },
+        {
+          "end": 99,
+          "start": 96,
+          "tag": "cd"
+        },
+        {
+          "end": 105,
+          "start": 100,
+          "tag": "cdts"
+        },
+        {
+          "end": 113,
+          "start": 106,
+          "tag": "可爱的男孩子"
+        },
+        {
+          "end": 117,
+          "start": 114,
+          "tag": "娼年"
+        },
+        {
+          "end": 126,
+          "start": 118,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "855675078524100608",
+          "start": 3,
+          "username": "anyun_duke"
+        },
+        {
+          "end": 37,
+          "id": "1921643699731382272",
+          "start": 21,
+          "username": "PenanceLavinia3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128512889275535782",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128156572505501977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @anyun_duke: 感谢宝子 @PenanceLavinia3 帮忙拍照来着\n#男娘 #sissy #bbw #男の娘 #女装 #女装子 #伪娘の日常 #伪娘 #伪娘丝袜 #变装 #cd #cdts #可爱的男孩子 #娼年 #cosplay https://t.co…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1616,
+        "media_key": "3_2128156546836365312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYi7GpiagAAxO9y.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1616,
+        "media_key": "3_2128156561533181953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYi7HgSaIAEj-yc.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128512889275535782",
+        "created_at": "2026-12-03T15:33:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128512889275535782"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "男娘"
+            },
+            {
+              "end": 55,
+              "start": 49,
+              "tag": "sissy"
+            },
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "bbw"
+            },
+            {
+              "end": 65,
+              "start": 61,
+              "tag": "男の娘"
+            },
+            {
+              "end": 69,
+              "start": 66,
+              "tag": "女装"
+            },
+            {
+              "end": 74,
+              "start": 70,
+              "tag": "女装子"
+            },
+            {
+              "end": 81,
+              "start": 75,
+              "tag": "伪娘の日常"
+            },
+            {
+              "end": 85,
+              "start": 82,
+              "tag": "伪娘"
+            },
+            {
+              "end": 91,
+              "start": 86,
+              "tag": "伪娘丝袜"
+            },
+            {
+              "end": 95,
+              "start": 92,
+              "tag": "变装"
+            },
+            {
+              "end": 99,
+              "start": 96,
+              "tag": "cd"
+            },
+            {
+              "end": 105,
+              "start": 100,
+              "tag": "cdts"
+            },
+            {
+              "end": 113,
+              "start": 106,
+              "tag": "可爱的男孩子"
+            },
+            {
+              "end": 117,
+              "start": 114,
+              "tag": "娼年"
+            },
+            {
+              "end": 126,
+              "start": 118,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "855675078524100608",
+              "start": 3,
+              "username": "anyun_duke"
+            },
+            {
+              "end": 37,
+              "id": "1921643699731382272",
+              "start": 21,
+              "username": "PenanceLavinia3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128512889275535782",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128156572505501977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @anyun_duke: 感谢宝子 @PenanceLavinia3 帮忙拍照来着\n#男娘 #sissy #bbw #男の娘 #女装 #女装子 #伪娘の日常 #伪娘 #伪娘丝袜 #变装 #cd #cdts #可爱的男孩子 #娼年 #cosplay https://t.co…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128156546836365312",
+            "3_2128156561533181953"
+          ]
+        },
+        "author_id": "855675078524100608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128156572505501977",
+        "created_at": "2026-12-02T15:57:20.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128156572505501977"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "男娘"
+            },
+            {
+              "end": 39,
+              "start": 33,
+              "tag": "sissy"
+            },
+            {
+              "end": 44,
+              "start": 40,
+              "tag": "bbw"
+            },
+            {
+              "end": 49,
+              "start": 45,
+              "tag": "男の娘"
+            },
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "女装"
+            },
+            {
+              "end": 58,
+              "start": 54,
+              "tag": "女装子"
+            },
+            {
+              "end": 65,
+              "start": 59,
+              "tag": "伪娘の日常"
+            },
+            {
+              "end": 69,
+              "start": 66,
+              "tag": "伪娘"
+            },
+            {
+              "end": 75,
+              "start": 70,
+              "tag": "伪娘丝袜"
+            },
+            {
+              "end": 79,
+              "start": 76,
+              "tag": "变装"
+            },
+            {
+              "end": 83,
+              "start": 80,
+              "tag": "cd"
+            },
+            {
+              "end": 89,
+              "start": 84,
+              "tag": "cdts"
+            },
+            {
+              "end": 97,
+              "start": 90,
+              "tag": "可爱的男孩子"
+            },
+            {
+              "end": 101,
+              "start": 98,
+              "tag": "娼年"
+            },
+            {
+              "end": 110,
+              "start": 102,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1921643699731382272",
+              "start": 5,
+              "username": "PenanceLavinia3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QHkVCOhTZk",
+              "end": 134,
+              "expanded_url": "https://x.com/anyun_duke/status/2128156572505501977/photo/1",
+              "media_key": "3_2128156546836365312",
+              "start": 111,
+              "url": "https://t.co/QHkVCOhTZk"
+            },
+            {
+              "display_url": "pic.x.com/QHkVCOhTZk",
+              "end": 134,
+              "expanded_url": "https://x.com/anyun_duke/status/2128156572505501977/photo/2",
+              "media_key": "3_2128156561533181953",
+              "start": 111,
+              "url": "https://t.co/QHkVCOhTZk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128156572505501977",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128156546836365312"
+          },
+          {
+            "media_key": "3_2128156561533181953"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2765,
+          "like_count": 28,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "感谢宝子 @PenanceLavinia3 帮忙拍照来着\n#男娘 #sissy #bbw #男の娘 #女装 #女装子 #伪娘の日常 #伪娘 #伪娘丝袜 #变装 #cd #cdts #可爱的男孩子 #娼年 #cosplay https://t.co/QHkVCOhTZk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128512889275535782",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27644,
+          "following_count": 12914,
+          "like_count": 162075,
+          "listed_count": 57,
+          "media_count": 8775,
+          "tweet_count": 71000
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-22T06:50:11.000Z",
+        "description": "准30超大龄cd\n接线下，接定制，接约拍，接推广\n找同好搭子\n减肥中，塑身计划中\n常出没广州/成都，不定期其他城市\n不想当清水了，但是不知道怎么变黄",
+        "id": "855675078524100608",
+        "is_identity_verified": false,
+        "location": "Central Region, Singapore",
+        "most_recent_tweet_id": "2128411141147881611",
+        "name": "肥宅安安",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806124476704464896/ixQK61LU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2616,
+          "following_count": 2646,
+          "like_count": 1962,
+          "listed_count": 14,
+          "media_count": 577,
+          "tweet_count": 1979
+        },
+        "url": "",
+        "username": "anyun_duke",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-11T19:09:09.000Z",
+        "description": "纪念帐号@Penance_Lavinia /🔞#扩张 #深插 #拳交 #fisting 会一点点摄影/大车+老登！不喜勿加/\n想复现xp与cos sex/欢迎同好玩耍🥹open for DMs/常驻 #广州",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 23,
+                "tag": "扩张"
+              },
+              {
+                "end": 30,
+                "start": 27,
+                "tag": "深插"
+              },
+              {
+                "end": 34,
+                "start": 31,
+                "tag": "拳交"
+              },
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "fisting"
+              },
+              {
+                "end": 103,
+                "start": 100,
+                "tag": "广州"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 20,
+                "start": 4,
+                "username": "Penance_Lavinia"
+              }
+            ]
+          }
+        },
+        "id": "1921643699731382272",
+        "is_identity_verified": false,
+        "location": "72.96475°N, 126.18530°E",
+        "most_recent_tweet_id": "2128158371492872451",
+        "name": "拉普，再次复活",
+        "pinned_tweet_id": "2018742531312460021",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921643699731382272/1747756429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1921643940228333568/1ishAyWM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15167,
+          "following_count": 826,
+          "like_count": 20960,
+          "listed_count": 82,
+          "media_count": 191,
+          "tweet_count": 4927
+        },
+        "url": "",
+        "username": "PenanceLavinia3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

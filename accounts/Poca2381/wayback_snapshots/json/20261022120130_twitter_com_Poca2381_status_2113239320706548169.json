@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113208344156700674"
+      ],
+      "media_source_tweet_id": [
+        "2113208567792894385"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2113239320706548169",
+    "created_at": "2026-10-22T12:01:30.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T13:01:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113239320706548169"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 99,
+          "start": 90,
+          "tag": "Sandrone"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "911874828784648192",
+          "start": 3,
+          "username": "qruukoq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ahUQT390Ux",
+          "end": 123,
+          "expanded_url": "https://x.com/qruukoq/status/2113208567792894385/video/1",
+          "media_key": "13_2113208344156700674",
+          "start": 100,
+          "url": "https://t.co/ahUQT390Ux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113239320706548169",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2113208344156700674"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113208567792894385",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qruukoq: 快关掉啦..周围人多QAQ//(桑多涅人偶性能测试中..)\n虽然路人视角看起来挥手就像是在打招呼..(被人群看着可不能做出大幅反应&gt;.&lt;)\n\n#Sandrone https://t.co/ahUQT390Ux"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33435,
+        "height": 3840,
+        "media_key": "13_2113208344156700674",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113208344156700674/img/zrEDWbitShxDUCpo.jpg",
+        "public_metrics": {
+          "view_count": 13917
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/vid/avc1/480x852/9mjRBj9HUn_EWEHG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/vid/avc1/720x1280/75h49GNiRB0rFW_a.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/vid/avc1/1080x1920/OVfKefztKEO2AA5s.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/pl/ze9LfCiuLfL4xHKO.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/vid/avc1/2160x3840/73mY6x4K1E9iys4T.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113208344156700674/vid/avc1/320x568/xI3BQjXTOtydKAUS.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113208344156700674"
+          ],
+          "media_source_tweet_id": [
+            "2113208567792894385"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2113239320706548169",
+        "created_at": "2026-10-22T12:01:30.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T13:01:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113239320706548169"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 99,
+              "start": 90,
+              "tag": "Sandrone"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "911874828784648192",
+              "start": 3,
+              "username": "qruukoq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ahUQT390Ux",
+              "end": 123,
+              "expanded_url": "https://x.com/qruukoq/status/2113208567792894385/video/1",
+              "media_key": "13_2113208344156700674",
+              "start": 100,
+              "url": "https://t.co/ahUQT390Ux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113239320706548169",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113208344156700674"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113208567792894385",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qruukoq: 快关掉啦..周围人多QAQ//(桑多涅人偶性能测试中..)\n虽然路人视角看起来挥手就像是在打招呼..(被人群看着可不能做出大幅反应&gt;.&lt;)\n\n#Sandrone https://t.co/ahUQT390Ux"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113208344156700674"
+          ]
+        },
+        "author_id": "911874828784648192",
+        "conversation_id": "2113208567792894385",
+        "created_at": "2026-10-22T09:59:18.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T10:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113208567792894385"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 86,
+              "start": 77,
+              "tag": "Sandrone"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ahUQT390Ux",
+              "end": 110,
+              "expanded_url": "https://x.com/qruukoq/status/2113208567792894385/video/1",
+              "media_key": "13_2113208344156700674",
+              "start": 87,
+              "url": "https://t.co/ahUQT390Ux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113208567792894385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113208344156700674"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 371,
+          "impression_count": 25926,
+          "like_count": 1252,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "快关掉啦..周围人多QAQ//(桑多涅人偶性能测试中..)\n虽然路人视角看起来挥手就像是在打招呼..(被人群看着可不能做出大幅反应&gt;.&lt;)\n\n#Sandrone https://t.co/ahUQT390Ux"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2113239320706548169",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26592,
+          "following_count": 11936,
+          "like_count": 159141,
+          "listed_count": 54,
+          "media_count": 7784,
+          "tweet_count": 64740
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-24T08:47:55.000Z",
+        "description": "kigurumi coser~更新清水日常//角色会融合个人特色☆主拍二创&自搭//扩列qq:892263830//CN/EN/JP OK nya",
+        "id": "911874828784648192",
+        "is_identity_verified": false,
+        "location": "重庆",
+        "most_recent_tweet_id": "2113208567792894385",
+        "name": "流萤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/911874828784648192/1717828406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872392392139231232/O2hQV5xe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59903,
+          "following_count": 113,
+          "like_count": 4235,
+          "listed_count": 164,
+          "media_count": 641,
+          "tweet_count": 2597
+        },
+        "url": "",
+        "username": "qruukoq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117605864358240256"
+      ],
+      "media_source_tweet_id": [
+        "2117606104163287057"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2117959498363195758",
+    "created_at": "2026-11-04T12:37:48.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:37:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117959498363195758"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 47,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1360200355309518852",
+          "start": 3,
+          "username": "wangxiaoran2005"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C92vB20rwC",
+          "end": 80,
+          "expanded_url": "https://x.com/wangxiaoran2005/status/2117606104163287057/video/1",
+          "media_key": "13_2117605864358240256",
+          "start": 57,
+          "url": "https://t.co/C92vB20rwC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117959498363195758",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117605864358240256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117606104163287057",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wangxiaoran2005: 第一次出门...好羞耻...拍完视频就急忙跑回家了\n#kigurumi https://t.co/C92vB20rwC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14305,
+        "height": 720,
+        "media_key": "13_2117605864358240256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117605864358240256/img/uf44HjU0GwNo-fz3.jpg",
+        "public_metrics": {
+          "view_count": 1507
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117605864358240256/vid/avc1/480x270/thFUHjsWrk_NTSSd.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117605864358240256/vid/avc1/640x360/ZSD6zViT158GhbSi.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117605864358240256/vid/avc1/1280x720/k8i54JQ0-54GuUj9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117605864358240256/pl/6dtHjjaYH5VaziW8.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117605864358240256"
+          ],
+          "media_source_tweet_id": [
+            "2117606104163287057"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2117959498363195758",
+        "created_at": "2026-11-04T12:37:48.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:37:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117959498363195758"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 47,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1360200355309518852",
+              "start": 3,
+              "username": "wangxiaoran2005"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C92vB20rwC",
+              "end": 80,
+              "expanded_url": "https://x.com/wangxiaoran2005/status/2117606104163287057/video/1",
+              "media_key": "13_2117605864358240256",
+              "start": 57,
+              "url": "https://t.co/C92vB20rwC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117959498363195758",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117605864358240256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117606104163287057",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wangxiaoran2005: 第一次出门...好羞耻...拍完视频就急忙跑回家了\n#kigurumi https://t.co/C92vB20rwC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117605864358240256"
+          ]
+        },
+        "author_id": "1360200355309518852",
+        "conversation_id": "2117606104163287057",
+        "created_at": "2026-11-03T13:13:33.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:13:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117606104163287057"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 26,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C92vB20rwC",
+              "end": 59,
+              "expanded_url": "https://x.com/wangxiaoran2005/status/2117606104163287057/video/1",
+              "media_key": "13_2117605864358240256",
+              "start": 36,
+              "url": "https://t.co/C92vB20rwC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117606104163287057",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117605864358240256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 4161,
+          "like_count": 226,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "第一次出门...好羞耻...拍完视频就急忙跑回家了\n#kigurumi https://t.co/C92vB20rwC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2117959498363195758",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27041,
+          "following_count": 12208,
+          "like_count": 159883,
+          "listed_count": 56,
+          "media_count": 8107,
+          "tweet_count": 66696
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-12T12:13:43.000Z",
+        "description": "没有简介",
+        "id": "1360200355309518852",
+        "is_identity_verified": false,
+        "location": "3,69,-15",
+        "most_recent_tweet_id": "2117874866980593695",
+        "name": "玉树临风",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1858421218040561664/0fndl5kP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110,
+          "following_count": 40,
+          "like_count": 89,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 125
+        },
+        "url": "",
+        "username": "wangxiaoran2005",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

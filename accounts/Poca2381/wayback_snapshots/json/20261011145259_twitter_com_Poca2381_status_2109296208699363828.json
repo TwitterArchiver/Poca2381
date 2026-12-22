@@ -1,0 +1,524 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108969012130725888",
+        "3_2108969012134842368",
+        "3_2108969012118118400",
+        "3_2108969012189376512"
+      ],
+      "media_source_tweet_id": [
+        "2108969028278714618",
+        "2108969028278714618",
+        "2108969028278714618",
+        "2108969028278714618"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2109296208699363828",
+    "created_at": "2026-10-11T14:52:59.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T15:52:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109296208699363828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1363142802167660552",
+          "start": 3,
+          "username": "NakaOvO"
+        },
+        {
+          "end": 26,
+          "id": "1388743724",
+          "start": 15,
+          "username": "SupermayiU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hXgXV4tOBr",
+          "end": 50,
+          "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+          "media_key": "3_2108969012130725888",
+          "start": 27,
+          "url": "https://t.co/hXgXV4tOBr"
+        },
+        {
+          "display_url": "pic.x.com/hXgXV4tOBr",
+          "end": 50,
+          "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+          "media_key": "3_2108969012134842368",
+          "start": 27,
+          "url": "https://t.co/hXgXV4tOBr"
+        },
+        {
+          "display_url": "pic.x.com/hXgXV4tOBr",
+          "end": 50,
+          "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+          "media_key": "3_2108969012118118400",
+          "start": 27,
+          "url": "https://t.co/hXgXV4tOBr"
+        },
+        {
+          "display_url": "pic.x.com/hXgXV4tOBr",
+          "end": 50,
+          "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+          "media_key": "3_2108969012189376512",
+          "start": 27,
+          "url": "https://t.co/hXgXV4tOBr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109296208699363828",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2108969012130725888"
+      },
+      {
+        "media_key": "3_2108969012134842368"
+      },
+      {
+        "media_key": "3_2108969012118118400"
+      },
+      {
+        "media_key": "3_2108969012189376512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108969028278714618",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NakaOvO: 📷：@SupermayiU https://t.co/hXgXV4tOBr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2108969012130725888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSQJIpbwAA6C7m.jpg",
+        "width": 775
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2108969012134842368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSQJIqakAAvvIo.jpg",
+        "width": 800
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2108969012118118400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSQJImbYAAZ4kk.jpg",
+        "width": 800
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2108969012189376512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUSQJI3asAA2rus.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108969012130725888",
+            "3_2108969012134842368",
+            "3_2108969012118118400",
+            "3_2108969012189376512"
+          ],
+          "media_source_tweet_id": [
+            "2108969028278714618",
+            "2108969028278714618",
+            "2108969028278714618",
+            "2108969028278714618"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2109296208699363828",
+        "created_at": "2026-10-11T14:52:59.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109296208699363828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1363142802167660552",
+              "start": 3,
+              "username": "NakaOvO"
+            },
+            {
+              "end": 26,
+              "id": "1388743724",
+              "start": 15,
+              "username": "SupermayiU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 50,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012130725888",
+              "start": 27,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 50,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012134842368",
+              "start": 27,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 50,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012118118400",
+              "start": 27,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 50,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012189376512",
+              "start": 27,
+              "url": "https://t.co/hXgXV4tOBr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109296208699363828",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2108969012130725888"
+          },
+          {
+            "media_key": "3_2108969012134842368"
+          },
+          {
+            "media_key": "3_2108969012118118400"
+          },
+          {
+            "media_key": "3_2108969012189376512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108969028278714618",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NakaOvO: 📷：@SupermayiU https://t.co/hXgXV4tOBr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108969012130725888",
+            "3_2108969012134842368",
+            "3_2108969012118118400",
+            "3_2108969012189376512"
+          ]
+        },
+        "author_id": "1363142802167660552",
+        "conversation_id": "2108969028278714618",
+        "created_at": "2026-10-10T17:12:53.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:12:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108969028278714618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1388743724",
+              "start": 2,
+              "username": "SupermayiU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 37,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012130725888",
+              "start": 14,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 37,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012134842368",
+              "start": 14,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 37,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012118118400",
+              "start": 14,
+              "url": "https://t.co/hXgXV4tOBr"
+            },
+            {
+              "display_url": "pic.x.com/hXgXV4tOBr",
+              "end": 37,
+              "expanded_url": "https://x.com/NakaOvO/status/2108969028278714618/photo/1",
+              "media_key": "3_2108969012189376512",
+              "start": 14,
+              "url": "https://t.co/hXgXV4tOBr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108969028278714618",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2108969012130725888"
+          },
+          {
+            "media_key": "3_2108969012134842368"
+          },
+          {
+            "media_key": "3_2108969012118118400"
+          },
+          {
+            "media_key": "3_2108969012189376512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 113,
+          "impression_count": 8387,
+          "like_count": 726,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "📷：@SupermayiU https://t.co/hXgXV4tOBr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2109296208699363828",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26410,
+          "following_count": 11705,
+          "like_count": 158225,
+          "listed_count": 53,
+          "media_count": 7514,
+          "tweet_count": 63225
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-20T15:05:54.000Z",
+        "description": "(｡•̀ᴗ-)✧",
+        "id": "1363142802167660552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108969028278714618",
+        "name": "柠檬柠檬柠檬🍋",
+        "pinned_tweet_id": "2052426018020049381",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363142802167660552/1753603149",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949379070862729216/_G03dguu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47851,
+          "following_count": 369,
+          "like_count": 13940,
+          "listed_count": 204,
+          "media_count": 243,
+          "tweet_count": 1894
+        },
+        "url": "",
+        "username": "NakaOvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-04-29T05:50:45.000Z",
+        "description": "喜欢拍好看的/感谢你能在世界这个小角落发现我/ ✦ Fantia：https://t.co/Ng1QAyxnzX✦Fansky：https://t.co/tfF3O4ksNO 【无码版本】✦麻衣写真集&麻衣同款丰臀垫:/https://t.co/VyxLbtjej0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fantia.jp/fanclubs/50673…",
+                "end": 56,
+                "expanded_url": "http://fantia.jp/fanclubs/506735/",
+                "start": 33,
+                "url": "https://t.co/Ng1QAyxnzX"
+              },
+              {
+                "display_url": "fansky.net/SupermayiU/",
+                "end": 87,
+                "expanded_url": "http://fansky.net/SupermayiU/",
+                "start": 64,
+                "url": "https://t.co/tfF3O4ksNO"
+              },
+              {
+                "display_url": "m.tb.cn/h.gpyeVNjXr8JY…",
+                "end": 133,
+                "expanded_url": "https://m.tb.cn/h.gpyeVNjXr8JYBrw",
+                "start": 110,
+                "url": "https://t.co/VyxLbtjej0"
+              }
+            ]
+          }
+        },
+        "id": "1388743724",
+        "is_identity_verified": false,
+        "location": "🐧群：949122664",
+        "most_recent_tweet_id": "2109123254455878015",
+        "name": "麻衣.★mayiU",
+        "pinned_tweet_id": "1833129931406254301",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1388743724/1717766756",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806381901038698496/46dxbcQl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71783,
+          "following_count": 1677,
+          "like_count": 27044,
+          "listed_count": 278,
+          "media_count": 1561,
+          "tweet_count": 9481
+        },
+        "url": "",
+        "username": "SupermayiU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

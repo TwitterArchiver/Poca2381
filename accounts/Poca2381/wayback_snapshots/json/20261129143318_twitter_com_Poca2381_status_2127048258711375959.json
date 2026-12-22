@@ -1,0 +1,547 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126849564456194048"
+      ],
+      "media_source_tweet_id": [
+        "2126955069803491338"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127048258711375959",
+    "created_at": "2026-11-29T14:33:18.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:33:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127048258711375959"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 86,
+          "start": 77,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1944242736640798721",
+          "start": 3,
+          "username": "LearnedToad"
+        },
+        {
+          "end": 37,
+          "id": "1717899880222572544",
+          "start": 29,
+          "username": "rymazia"
+        },
+        {
+          "end": 52,
+          "id": "1040555881031598080",
+          "start": 41,
+          "username": "NaiStaR345"
+        },
+        {
+          "end": 75,
+          "id": "1827306436151619584",
+          "start": 59,
+          "username": "Shushu_kigurumi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZBcAZJwnRW",
+          "end": 110,
+          "expanded_url": "https://x.com/LearnedToad/status/2126955069803491338/photo/1",
+          "media_key": "3_2126849564456194048",
+          "start": 87,
+          "url": "https://t.co/ZBcAZJwnRW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127048258711375959",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126849564456194048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126955069803491338",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LearnedToad: “忘关就是开了？”\n📷：@rymazia \n感谢@NaiStaR345 后勤！\n🎭：@Shushu_kigurumi \n#kigurumi https://t.co/ZBcAZJwnRW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2730,
+        "media_key": "3_2126849564456194048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQWaQwbEAADvOG.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126849564456136704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQWaQwaMAAcPTc.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126849564460437504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQWaQxb0AAJvng.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126849564456194048"
+          ],
+          "media_source_tweet_id": [
+            "2126955069803491338"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127048258711375959",
+        "created_at": "2026-11-29T14:33:18.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127048258711375959"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 86,
+              "start": 77,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1944242736640798721",
+              "start": 3,
+              "username": "LearnedToad"
+            },
+            {
+              "end": 37,
+              "id": "1717899880222572544",
+              "start": 29,
+              "username": "rymazia"
+            },
+            {
+              "end": 52,
+              "id": "1040555881031598080",
+              "start": 41,
+              "username": "NaiStaR345"
+            },
+            {
+              "end": 75,
+              "id": "1827306436151619584",
+              "start": 59,
+              "username": "Shushu_kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZBcAZJwnRW",
+              "end": 110,
+              "expanded_url": "https://x.com/LearnedToad/status/2126955069803491338/photo/1",
+              "media_key": "3_2126849564456194048",
+              "start": 87,
+              "url": "https://t.co/ZBcAZJwnRW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127048258711375959",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126849564456194048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126955069803491338",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LearnedToad: “忘关就是开了？”\n📷：@rymazia \n感谢@NaiStaR345 后勤！\n🎭：@Shushu_kigurumi \n#kigurumi https://t.co/ZBcAZJwnRW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126849564456194048",
+            "3_2126849564456136704",
+            "3_2126849564460437504"
+          ]
+        },
+        "author_id": "1944242736640798721",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126955069803491338",
+        "created_at": "2026-11-29T08:23:00.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T09:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126955069803491338"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 60,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 20,
+              "id": "1717899880222572544",
+              "start": 12,
+              "username": "rymazia"
+            },
+            {
+              "end": 35,
+              "id": "1040555881031598080",
+              "start": 24,
+              "username": "NaiStaR345"
+            },
+            {
+              "end": 58,
+              "id": "1827306436151619584",
+              "start": 42,
+              "username": "Shushu_kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZBcAZJwnRW",
+              "end": 93,
+              "expanded_url": "https://x.com/LearnedToad/status/2126955069803491338/photo/1",
+              "media_key": "3_2126849564456194048",
+              "start": 70,
+              "url": "https://t.co/ZBcAZJwnRW"
+            },
+            {
+              "display_url": "pic.x.com/ZBcAZJwnRW",
+              "end": 93,
+              "expanded_url": "https://x.com/LearnedToad/status/2126955069803491338/photo/2",
+              "media_key": "3_2126849564456136704",
+              "start": 70,
+              "url": "https://t.co/ZBcAZJwnRW"
+            },
+            {
+              "display_url": "pic.x.com/ZBcAZJwnRW",
+              "end": 93,
+              "expanded_url": "https://x.com/LearnedToad/status/2126955069803491338/photo/3",
+              "media_key": "3_2126849564460437504",
+              "start": 70,
+              "url": "https://t.co/ZBcAZJwnRW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126955069803491338",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126849564456194048"
+          },
+          {
+            "media_key": "3_2126849564456136704"
+          },
+          {
+            "media_key": "3_2126849564460437504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 5437,
+          "like_count": 338,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "“忘关就是开了？”\n📷：@rymazia \n感谢@NaiStaR345 后勤！\n🎭：@Shushu_kigurumi \n#kigurumi https://t.co/ZBcAZJwnRW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127048258711375959",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27564,
+          "following_count": 12745,
+          "like_count": 161601,
+          "listed_count": 58,
+          "media_count": 8673,
+          "tweet_count": 70023
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-13T03:49:36.000Z",
+        "description": "新泽西kiger，在做科技头壳，PhD student in Computer Science。所有内容（图片视频和项目）都是学习交流用途的免费分享！只在X发布内容，假如你在其他地方看到卖的那都是盗的和本人无关（特别是妖狐吧！）。All content is free on X. No OF, Fantia etc.",
+        "id": "1944242736640798721",
+        "is_identity_verified": true,
+        "location": "New Jersey, USA",
+        "most_recent_tweet_id": "2126955069803491338",
+        "name": "机械神教驻神圣泰拉机械神甫0059",
+        "pinned_tweet_id": "1963178499276992645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944242736640798721/1772698965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944243041746714624/CmUlckos_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40596,
+          "following_count": 685,
+          "like_count": 2816,
+          "listed_count": 133,
+          "media_count": 228,
+          "tweet_count": 2475
+        },
+        "url": "",
+        "username": "LearnedToad",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-27T13:43:50.000Z",
+        "description": "样样都不精通的六边形选手",
+        "id": "1717899880222572544",
+        "is_identity_verified": false,
+        "location": "下水道",
+        "most_recent_tweet_id": "2125640893504028692",
+        "name": "Saofan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1717899880222572544/1775580892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932786162898530304/pr-b2DT0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 923,
+          "following_count": 757,
+          "like_count": 4676,
+          "listed_count": 9,
+          "media_count": 21,
+          "tweet_count": 298
+        },
+        "url": "",
+        "username": "rymazia",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-14T11:00:29.000Z",
+        "description": "常驻新西兰的街机赛车游戏狂热粉+光枪，音游玩家，北京人，撸娃狂魔(kigurumi)，大爱魔法少女/变身女主/白紧身衣，无透白丝白袜白手套狂热人士，死肥宅一个（），偶尔会转发NSFW内容。请多关照hhhh",
+        "id": "1040555881031598080",
+        "is_identity_verified": false,
+        "location": "Beijing,China",
+        "most_recent_tweet_id": "2066838584691417391",
+        "name": "NaiStaRの暴走",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1040555881031598080/1682133896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1649616210131320834/ynqG-y3E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 656,
+          "like_count": 18803,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 454
+        },
+        "url": "",
+        "username": "NaiStaR345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-24T11:26:29.000Z",
+        "description": "主营高性价比的kigurumi头壳，感谢大家的支持",
+        "id": "1827306436151619584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121742582871134460",
+        "name": "鼠鼠工坊kigurumi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827306436151619584/1724499560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827309664859471872/avTD3VrC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9999,
+          "following_count": 328,
+          "like_count": 246,
+          "listed_count": 86,
+          "media_count": 101,
+          "tweet_count": 252
+        },
+        "url": "",
+        "username": "Shushu_kigurumi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

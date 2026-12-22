@@ -1,0 +1,603 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110906880528941056",
+        "13_2110906935264608256",
+        "13_2110906971553689600",
+        "3_2110906998019735552"
+      ],
+      "media_source_tweet_id": [
+        "2110907004705513567",
+        "2110907004705513567",
+        "2110907004705513567",
+        "2110907004705513567"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111068094491963624",
+    "created_at": "2026-10-16T12:13:50.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T13:13:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111068094491963624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1844926832967286785",
+          "start": 3,
+          "username": "ZX65535plus1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xg8OZZ7MEx",
+          "end": 121,
+          "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+          "media_key": "13_2110906880528941056",
+          "start": 98,
+          "url": "https://t.co/Xg8OZZ7MEx"
+        },
+        {
+          "display_url": "pic.x.com/Xg8OZZ7MEx",
+          "end": 121,
+          "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+          "media_key": "13_2110906935264608256",
+          "start": 98,
+          "url": "https://t.co/Xg8OZZ7MEx"
+        },
+        {
+          "display_url": "pic.x.com/Xg8OZZ7MEx",
+          "end": 121,
+          "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+          "media_key": "13_2110906971553689600",
+          "start": 98,
+          "url": "https://t.co/Xg8OZZ7MEx"
+        },
+        {
+          "display_url": "pic.x.com/Xg8OZZ7MEx",
+          "end": 121,
+          "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+          "media_key": "3_2110906998019735552",
+          "start": 98,
+          "url": "https://t.co/Xg8OZZ7MEx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111068094491963624",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2110906880528941056"
+      },
+      {
+        "media_key": "13_2110906935264608256"
+      },
+      {
+        "media_key": "13_2110906971553689600"
+      },
+      {
+        "media_key": "3_2110906998019735552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110907004705513567",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ZX65535plus1: 昨天打枪去了，很兴奋，不过那个“步枪”是改的9mm弹药……\n店员说我像一个动作女星，我不咋看电影完全不认识，接不住话，悲\n打完才发现这家店偏贵，下次换个地方打 https://t.co/Xg8OZZ7MEx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 41895,
+        "height": 1280,
+        "media_key": "13_2110906880528941056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110906880528941056/img/SWybQa6f-pvDURGe.jpg",
+        "public_metrics": {
+          "view_count": 709
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906880528941056/vid/avc1/320x568/6Hq0rq2jPokTkDQ4.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906880528941056/vid/avc1/480x852/YeoNlcrPo1WhDxgn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906880528941056/vid/avc1/720x1280/mTY4LUVpy5UGAoMB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110906880528941056/pl/F-oxYDwlaSynm-C1.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 16801,
+        "height": 1280,
+        "media_key": "13_2110906935264608256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110906935264608256/img/PbGG76FL7ec7fZH3.jpg",
+        "public_metrics": {
+          "view_count": 77
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906935264608256/vid/avc1/320x568/wauwAuyt9Q3Brazs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906935264608256/vid/avc1/480x852/Yx6_emabAOMRvyAN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906935264608256/vid/avc1/720x1280/PDkqW-rBasRcHdO4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110906935264608256/pl/YTAmclsM78ILBwOF.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 9572,
+        "height": 1280,
+        "media_key": "13_2110906971553689600",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110906971553689600/img/dEFri-fAPIMQkz7q.jpg",
+        "public_metrics": {
+          "view_count": 103
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906971553689600/vid/avc1/320x568/swPL_IZ3OkfpdLXM.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906971553689600/vid/avc1/480x852/STwJO2zFu0tsaDcE.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110906971553689600/vid/avc1/720x1280/hK0wOYXvR1JG60sV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110906971553689600/pl/c5eg7JgM6lwrm5Bn.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 3880,
+        "media_key": "3_2110906998019735552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUtyuwraQAALLTn.jpg",
+        "width": 2292
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110906880528941056",
+            "13_2110906935264608256",
+            "13_2110906971553689600",
+            "3_2110906998019735552"
+          ],
+          "media_source_tweet_id": [
+            "2110907004705513567",
+            "2110907004705513567",
+            "2110907004705513567",
+            "2110907004705513567"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111068094491963624",
+        "created_at": "2026-10-16T12:13:50.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:13:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111068094491963624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1844926832967286785",
+              "start": 3,
+              "username": "ZX65535plus1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 121,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906880528941056",
+              "start": 98,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 121,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906935264608256",
+              "start": 98,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 121,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906971553689600",
+              "start": 98,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 121,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "3_2110906998019735552",
+              "start": 98,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111068094491963624",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110906880528941056"
+          },
+          {
+            "media_key": "13_2110906935264608256"
+          },
+          {
+            "media_key": "13_2110906971553689600"
+          },
+          {
+            "media_key": "3_2110906998019735552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110907004705513567",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ZX65535plus1: 昨天打枪去了，很兴奋，不过那个“步枪”是改的9mm弹药……\n店员说我像一个动作女星，我不咋看电影完全不认识，接不住话，悲\n打完才发现这家店偏贵，下次换个地方打 https://t.co/Xg8OZZ7MEx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110906880528941056",
+            "13_2110906935264608256",
+            "13_2110906971553689600",
+            "3_2110906998019735552"
+          ]
+        },
+        "author_id": "1844926832967286785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2110907004705513567",
+        "created_at": "2026-10-16T01:33:43.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T02:33:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110907004705513567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 103,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906880528941056",
+              "start": 80,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 103,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906935264608256",
+              "start": 80,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 103,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "13_2110906971553689600",
+              "start": 80,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            },
+            {
+              "display_url": "pic.x.com/Xg8OZZ7MEx",
+              "end": 103,
+              "expanded_url": "https://x.com/ZX65535plus1/status/2110907004705513567/video/1",
+              "media_key": "3_2110906998019735552",
+              "start": 80,
+              "url": "https://t.co/Xg8OZZ7MEx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110907004705513567",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110906880528941056"
+          },
+          {
+            "media_key": "13_2110906935264608256"
+          },
+          {
+            "media_key": "13_2110906971553689600"
+          },
+          {
+            "media_key": "3_2110906998019735552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1362,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天打枪去了，很兴奋，不过那个“步枪”是改的9mm弹药……\n店员说我像一个动作女星，我不咋看电影完全不认识，接不住话，悲\n打完才发现这家店偏贵，下次换个地方打 https://t.co/Xg8OZZ7MEx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2111068105736904980",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26478,
+          "following_count": 11784,
+          "like_count": 158653,
+          "listed_count": 54,
+          "media_count": 7652,
+          "tweet_count": 63936
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-12T02:23:45.000Z",
+        "description": "挨揍不如嘴贱 brat统治世界  |  \n只要不去就诊我就是健全B  |  \n一直试图在没有血缘关系的人身上找到家 | \nMSCS |\n发现男的太傻逼但不太想否认自己历史，遂加入双性恋阵营 |\n我族长兴 天佑跨儿",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2043367970999832925/7jUBUlO2qh",
+                "start": 0,
+                "url": "https://t.co/pdJCzdgssh"
+              }
+            ]
+          }
+        },
+        "id": "1844926832967286785",
+        "is_identity_verified": false,
+        "location": "万达广场楼下",
+        "most_recent_tweet_id": "2111025245289419173",
+        "name": "笨蛋折筱喵喵🏳️‍⚧️",
+        "pinned_tweet_id": "2103130325740097673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844926832967286785/1774464267",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036702817168265216/LUEbpUzW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5554,
+          "following_count": 1482,
+          "like_count": 88802,
+          "listed_count": 12,
+          "media_count": 1310,
+          "tweet_count": 27075
+        },
+        "url": "https://t.co/pdJCzdgssh",
+        "username": "ZX65535plus1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

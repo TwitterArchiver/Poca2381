@@ -1,0 +1,424 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116683634329481216"
+      ],
+      "media_source_tweet_id": [
+        "2116683640675725801"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2116787906895643082",
+    "created_at": "2026-11-01T07:02:19.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:02:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116787906895643082"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "120665181",
+          "start": 3,
+          "username": "Wong666V"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Us42nYnUPi",
+          "end": 91,
+          "expanded_url": "https://x.com/Wong666V/status/2116683640675725801/photo/1",
+          "media_key": "3_2116683634329481216",
+          "start": 68,
+          "url": "https://t.co/Us42nYnUPi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116787906895643082",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116683634329481216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 193
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116683640675725801",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Wong666V: 網上見到香港萬聖節cosplay相，我在英國未再發生過呢個情況，都忘記咗過去在香港一人搵位出現呢種老尷情況 https://t.co/Us42nYnUPi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116683634329481216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV_4jP4XcAALVPV.jpg",
+        "width": 1159
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116683634329481216"
+          ],
+          "media_source_tweet_id": [
+            "2116683640675725801"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2116787906895643082",
+        "created_at": "2026-11-01T07:02:19.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:02:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116787906895643082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "120665181",
+              "start": 3,
+              "username": "Wong666V"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Us42nYnUPi",
+              "end": 91,
+              "expanded_url": "https://x.com/Wong666V/status/2116683640675725801/photo/1",
+              "media_key": "3_2116683634329481216",
+              "start": 68,
+              "url": "https://t.co/Us42nYnUPi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116787906895643082",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116683634329481216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 193
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116683640675725801",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Wong666V: 網上見到香港萬聖節cosplay相，我在英國未再發生過呢個情況，都忘記咗過去在香港一人搵位出現呢種老尷情況 https://t.co/Us42nYnUPi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116683634329481216"
+          ]
+        },
+        "author_id": "120665181",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2116683640675725801",
+        "created_at": "2026-11-01T00:08:00.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T01:08:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116683640675725801"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Us42nYnUPi",
+              "end": 77,
+              "expanded_url": "https://x.com/Wong666V/status/2116683640675725801/photo/1",
+              "media_key": "3_2116683634329481216",
+              "start": 54,
+              "url": "https://t.co/Us42nYnUPi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116683640675725801",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116683634329481216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 93997,
+          "like_count": 1622,
+          "quote_count": 14,
+          "reply_count": 20,
+          "retweet_count": 193
+        },
+        "reply_settings": "everyone",
+        "text": "網上見到香港萬聖節cosplay相，我在英國未再發生過呢個情況，都忘記咗過去在香港一人搵位出現呢種老尷情況 https://t.co/Us42nYnUPi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116787906895643082",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26968,
+          "following_count": 12103,
+          "like_count": 159451,
+          "listed_count": 55,
+          "media_count": 8023,
+          "tweet_count": 66056
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-03-07T04:49:47.000Z",
+        "description": "宅男、路人、後香港人、國際時事、香港、歷史、經濟、ACG、吐糟、嘲諷、惡搞、加速、下回預告、勝利引導、二周目",
+        "id": "120665181",
+        "is_identity_verified": false,
+        "location": "Ainan-cho, Ehime",
+        "most_recent_tweet_id": "2116690983945703861",
+        "name": "V神王@地獄之路",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/120665181/1725998088",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923400629625491456/LS8WUSGh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7842,
+          "following_count": 3840,
+          "like_count": 27047,
+          "listed_count": 57,
+          "media_count": 36218,
+          "tweet_count": 318890
+        },
+        "url": "",
+        "username": "Wong666V",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109242177851375616"
+      ],
+      "media_source_tweet_id": [
+        "2109242311838503169"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2109261311943274807",
+    "created_at": "2026-10-11T12:34:19.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:34:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109261311943274807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "777422268850774016",
+          "start": 3,
+          "username": "xiaoyujiang6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vUcotQWPzM",
+          "end": 62,
+          "expanded_url": "https://x.com/xiaoyujiang6/status/2109242311838503169/video/1",
+          "media_key": "13_2109242177851375616",
+          "start": 39,
+          "url": "https://t.co/vUcotQWPzM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109261311943274807",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2109242177851375616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109242311838503169",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyujiang6: 爸爸不在，母子二人在酒店重温“亲情”❤️ https://t.co/vUcotQWPzM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 114938,
+        "height": 720,
+        "media_key": "13_2109242177851375616",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109242177851375616/img/M1Zn1WdNIw7Yrl9f.jpg",
+        "public_metrics": {
+          "view_count": 59
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109242177851375616/vid/avc1/476x270/k_29tc3zJFtPW3-t.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109242177851375616/vid/avc1/634x360/qtWvLIb30gbfENxO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109242177851375616/vid/avc1/1270x720/2ZtHR0eh32PVoQlB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109242177851375616/pl/XrIZZn8raMks9NKf.m3u8"
+          }
+        ],
+        "width": 1270
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109242177851375616"
+          ],
+          "media_source_tweet_id": [
+            "2109242311838503169"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2109261311943274807",
+        "created_at": "2026-10-11T12:34:19.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109261311943274807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "777422268850774016",
+              "start": 3,
+              "username": "xiaoyujiang6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vUcotQWPzM",
+              "end": 62,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2109242311838503169/video/1",
+              "media_key": "13_2109242177851375616",
+              "start": 39,
+              "url": "https://t.co/vUcotQWPzM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109261311943274807",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109242177851375616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109242311838503169",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyujiang6: 爸爸不在，母子二人在酒店重温“亲情”❤️ https://t.co/vUcotQWPzM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109242177851375616"
+          ]
+        },
+        "author_id": "777422268850774016",
+        "conversation_id": "2109242311838503169",
+        "created_at": "2026-10-11T11:18:49.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:18:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109242311838503169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vUcotQWPzM",
+              "end": 44,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2109242311838503169/video/1",
+              "media_key": "13_2109242177851375616",
+              "start": 21,
+              "url": "https://t.co/vUcotQWPzM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109242311838503169",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109242177851375616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 113,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸不在，母子二人在酒店重温“亲情”❤️ https://t.co/vUcotQWPzM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2109261320587727179",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26406,
+          "following_count": 11697,
+          "like_count": 158200,
+          "listed_count": 53,
+          "media_count": 7506,
+          "tweet_count": 63180
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-18T08:21:27.000Z",
+        "description": "此账号完全遵守x规则/ mtf🍥/身高165cm,60kg/可线下/东莞、深圳、广州、佛山可约/QQ：2870143273 过们52支付宝口令红包/不卖图包、视频，过们就视频全发",
+        "id": "777422268850774016",
+        "is_identity_verified": false,
+        "location": "深圳-东莞 ",
+        "most_recent_tweet_id": "2109242311838503169",
+        "name": "小玉酱♥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103197108002230272/ozN7a6xl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1321,
+          "following_count": 56,
+          "like_count": 131,
+          "listed_count": 8,
+          "media_count": 27,
+          "tweet_count": 90
+        },
+        "url": "",
+        "username": "xiaoyujiang6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

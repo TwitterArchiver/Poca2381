@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112055095945048064"
+      ],
+      "media_source_tweet_id": [
+        "2112055210252406785"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2112059177879404667",
+    "created_at": "2026-10-19T05:52:02.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:52:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112059177879404667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "777422268850774016",
+          "start": 3,
+          "username": "xiaoyujiang6"
+        },
+        {
+          "end": 41,
+          "id": "2096957015100915712",
+          "start": 30,
+          "username": "jianzhi200"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/it9nvuJpGR",
+          "end": 103,
+          "expanded_url": "https://x.com/xiaoyujiang6/status/2112055210252406785/video/1",
+          "media_key": "13_2112055095945048064",
+          "start": 80,
+          "url": "https://t.co/it9nvuJpGR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112059177879404667",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2112055095945048064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112055210252406785",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyujiang6: 一年前和极品药娘泡泡糖 @jianzhi200 的瑟瑟视频，幼女的身材，摇晃的小白兔，还有一插进去就挺立的小唧唧，太色气了 https://t.co/it9nvuJpGR"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 115124,
+        "height": 1280,
+        "media_key": "13_2112055095945048064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112055095945048064/img/fSqt1H97_niXAvOJ.jpg",
+        "public_metrics": {
+          "view_count": 72
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112055095945048064/vid/avc1/320x568/Yzq0i-fJD52MFW43.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112055095945048064/vid/avc1/480x852/9sggP1a-vtbxZQIQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112055095945048064/vid/avc1/720x1280/XL4hwPDJrGnE2QYF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112055095945048064/pl/az42fOPyTpxZW0EJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112055095945048064"
+          ],
+          "media_source_tweet_id": [
+            "2112055210252406785"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2112059177879404667",
+        "created_at": "2026-10-19T05:52:02.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:52:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112059177879404667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "777422268850774016",
+              "start": 3,
+              "username": "xiaoyujiang6"
+            },
+            {
+              "end": 41,
+              "id": "2096957015100915712",
+              "start": 30,
+              "username": "jianzhi200"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/it9nvuJpGR",
+              "end": 103,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2112055210252406785/video/1",
+              "media_key": "13_2112055095945048064",
+              "start": 80,
+              "url": "https://t.co/it9nvuJpGR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112059177879404667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112055095945048064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112055210252406785",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyujiang6: 一年前和极品药娘泡泡糖 @jianzhi200 的瑟瑟视频，幼女的身材，摇晃的小白兔，还有一插进去就挺立的小唧唧，太色气了 https://t.co/it9nvuJpGR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112055095945048064"
+          ]
+        },
+        "author_id": "777422268850774016",
+        "conversation_id": "2112055210252406785",
+        "created_at": "2026-10-19T05:36:16.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112055210252406785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "2096957015100915712",
+              "start": 12,
+              "username": "jianzhi200"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/it9nvuJpGR",
+              "end": 85,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2112055210252406785/video/1",
+              "media_key": "13_2112055095945048064",
+              "start": 62,
+              "url": "https://t.co/it9nvuJpGR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112055210252406785",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112055095945048064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 170,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "一年前和极品药娘泡泡糖 @jianzhi200 的瑟瑟视频，幼女的身材，摇晃的小白兔，还有一插进去就挺立的小唧唧，太色气了 https://t.co/it9nvuJpGR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2112059193729696205",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26504,
+          "following_count": 11836,
+          "like_count": 158824,
+          "listed_count": 54,
+          "media_count": 7710,
+          "tweet_count": 64247
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-18T08:21:27.000Z",
+        "description": "此账号完全遵守x规则/ mtf🍥/身高165cm,60kg/可线下/东莞、深圳、广州、佛山可约/QQ：2870143273 过们52支付宝口令红包/不卖图包、视频，过们就视频全发",
+        "id": "777422268850774016",
+        "is_identity_verified": false,
+        "location": "深圳-东莞 ",
+        "most_recent_tweet_id": "2112055210252406785",
+        "name": "小玉酱♥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103197108002230272/ozN7a6xl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1820,
+          "following_count": 66,
+          "like_count": 170,
+          "listed_count": 8,
+          "media_count": 34,
+          "tweet_count": 126
+        },
+        "url": "",
+        "username": "xiaoyujiang6",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T13:52:53.000Z",
+        "description": "155/55kg/2.5🍥 武汉/汉阳",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+dKG8kdK2ics2Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+dKG8kdK2ics2YTU1",
+                "start": 0,
+                "url": "https://t.co/ZFdXcMxoqM"
+              }
+            ]
+          }
+        },
+        "id": "2096957015100915712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111505115916152986",
+        "name": "早川夏帆",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096963408164007936/BnGQVQ8P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 208,
+          "following_count": 3,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 10
+        },
+        "url": "https://t.co/ZFdXcMxoqM",
+        "username": "jianzhi200",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

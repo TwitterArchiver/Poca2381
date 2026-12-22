@@ -1,0 +1,674 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2121882070398161221",
+    "created_at": "2026-11-16T04:12:10.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:12:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122180903304855684"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1385492978051928064",
+          "start": 0,
+          "username": "fut_yue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122180903304855684",
+    "in_reply_to_user_id": "1385492978051928064",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121882070398161221",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fut_yue 🐔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2121881991989895168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfPbIAAGYBQ.jpg",
+        "width": 2314
+      },
+      {
+        "height": 3413,
+        "media_key": "3_2121881992040271872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfbb0AAARcP.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1597,
+        "media_key": "3_2121881991952175104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfGbkAAjoS_.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2340,
+        "media_key": "3_2121881992023392256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfXaQAADOq1.jpg",
+        "width": 1736
+      },
+      {
+        "height": 3680,
+        "media_key": "3_2121881992023490560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfXbwAAOKRD.jpg",
+        "width": 2060
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121881992371572738",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbgqbEAI23FQ.jpg",
+        "width": 2326
+      },
+      {
+        "height": 4011,
+        "media_key": "3_2121881992023470080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfXbcAAflrs.jpg",
+        "width": 2278
+      },
+      {
+        "height": 3088,
+        "media_key": "3_2121881992023416833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfXaoAEmxic.jpg",
+        "width": 2229
+      },
+      {
+        "height": 3088,
+        "media_key": "3_2121881992006696961",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfTbgAEZAUo.jpg",
+        "width": 2316
+      },
+      {
+        "height": 2983,
+        "media_key": "3_2121881992161865728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbf4bMAAo_fC.jpg",
+        "width": 2316
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121881992015036416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfVawAAmfVQ.jpg",
+        "width": 1456
+      },
+      {
+        "height": 787,
+        "media_key": "3_2121881992078020608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfkb0AA6kmm.jpg",
+        "width": 848
+      },
+      {
+        "height": 3088,
+        "media_key": "3_2121881992023416832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfXaoAAnfRW.jpg",
+        "width": 2316
+      },
+      {
+        "height": 4082,
+        "media_key": "3_2121881992207962113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbgDakAEOgCn.jpg",
+        "width": 2268
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121881992212201472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbgEbQAAhmg4.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121881992048656385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfdbwAEgxYs.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121881992149303296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbf1bgAA11RZ.jpg",
+        "width": 2716
+      },
+      {
+        "height": 3056,
+        "media_key": "3_2121881992807784448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbiSbIAA4IE1.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2166,
+        "media_key": "3_2121881992082210816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbflbwAAX6ys.jpg",
+        "width": 1206
+      },
+      {
+        "height": 3832,
+        "media_key": "3_2121881992065372160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJwbfha0AAhi2V.jpg",
+        "width": 2131
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2121882070398161221",
+        "created_at": "2026-11-16T04:12:10.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:12:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122180903304855684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1385492978051928064",
+              "start": 0,
+              "username": "fut_yue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122180903304855684",
+        "in_reply_to_user_id": "1385492978051928064",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121882070398161221",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fut_yue 🐔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121881991989895168",
+            "3_2121881992040271872",
+            "3_2121881991952175104",
+            "3_2121881992023392256",
+            "3_2121881992023490560",
+            "3_2121881992371572738",
+            "3_2121881992023470080",
+            "3_2121881992023416833",
+            "3_2121881992006696961",
+            "3_2121881992161865728",
+            "3_2121881992015036416",
+            "3_2121881992078020608",
+            "3_2121881992023416832",
+            "3_2121881992207962113",
+            "3_2121881992212201472",
+            "3_2121881992048656385",
+            "3_2121881992149303296",
+            "3_2121881992807784448",
+            "3_2121881992082210816",
+            "3_2121881992065372160"
+          ]
+        },
+        "author_id": "1385492978051928064",
+        "conversation_id": "2121882070398161221",
+        "created_at": "2026-11-15T08:24:42.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:24:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121882070398161221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/1",
+              "media_key": "3_2121881991989895168",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/2",
+              "media_key": "3_2121881992040271872",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/3",
+              "media_key": "3_2121881991952175104",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/4",
+              "media_key": "3_2121881992023392256",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/5",
+              "media_key": "3_2121881992023490560",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/6",
+              "media_key": "3_2121881992371572738",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/7",
+              "media_key": "3_2121881992023470080",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/8",
+              "media_key": "3_2121881992023416833",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/9",
+              "media_key": "3_2121881992006696961",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/10",
+              "media_key": "3_2121881992161865728",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/11",
+              "media_key": "3_2121881992015036416",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/12",
+              "media_key": "3_2121881992078020608",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/13",
+              "media_key": "3_2121881992023416832",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/14",
+              "media_key": "3_2121881992207962113",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/15",
+              "media_key": "3_2121881992212201472",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/16",
+              "media_key": "3_2121881992048656385",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/17",
+              "media_key": "3_2121881992149303296",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/18",
+              "media_key": "3_2121881992807784448",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/19",
+              "media_key": "3_2121881992082210816",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            },
+            {
+              "display_url": "pic.x.com/NBs93rTMwG",
+              "end": 46,
+              "expanded_url": "https://x.com/fut_yue/status/2121882070398161221/photo/20",
+              "media_key": "3_2121881992065372160",
+              "start": 23,
+              "url": "https://t.co/NBs93rTMwG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121882070398161221",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121881991989895168"
+          },
+          {
+            "media_key": "3_2121881992040271872"
+          },
+          {
+            "media_key": "3_2121881991952175104"
+          },
+          {
+            "media_key": "3_2121881992023392256"
+          },
+          {
+            "media_key": "3_2121881992023490560"
+          },
+          {
+            "media_key": "3_2121881992371572738"
+          },
+          {
+            "media_key": "3_2121881992023470080"
+          },
+          {
+            "media_key": "3_2121881992023416833"
+          },
+          {
+            "media_key": "3_2121881992006696961"
+          },
+          {
+            "media_key": "3_2121881992161865728"
+          },
+          {
+            "media_key": "3_2121881992015036416"
+          },
+          {
+            "media_key": "3_2121881992078020608"
+          },
+          {
+            "media_key": "3_2121881992023416832"
+          },
+          {
+            "media_key": "3_2121881992207962113"
+          },
+          {
+            "media_key": "3_2121881992212201472"
+          },
+          {
+            "media_key": "3_2121881992048656385"
+          },
+          {
+            "media_key": "3_2121881992149303296"
+          },
+          {
+            "media_key": "3_2121881992807784448"
+          },
+          {
+            "media_key": "3_2121881992082210816"
+          },
+          {
+            "media_key": "3_2121881992065372160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 546,
+          "impression_count": 36872,
+          "like_count": 1886,
+          "quote_count": 0,
+          "reply_count": 28,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "聽說現在推特能一次放二十張圖片了！測試一下🥰 https://t.co/NBs93rTMwG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122180903304855684",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27259,
+          "following_count": 12364,
+          "like_count": 160312,
+          "listed_count": 57,
+          "media_count": 8387,
+          "tweet_count": 67815
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-23T07:17:30.000Z",
+        "description": "不約不賣不線下😋\n無頭系coser、新手kiger，照片超重工P圖生產\n裏垢：@futtrashyue\n有patreon，有興趣的富爸爸喜歡的話能請我喝杯咖啡嗎？",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 39,
+                "username": "futtrashyue"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/FutYue?utm_cam…",
+                "end": 23,
+                "expanded_url": "https://www.patreon.com/FutYue?utm_campaign=creatorshare_creator",
+                "start": 0,
+                "url": "https://t.co/mlzm5kgA7V"
+              }
+            ]
+          }
+        },
+        "id": "1385492978051928064",
+        "is_identity_verified": false,
+        "location": "距離你-5cm",
+        "most_recent_tweet_id": "2122171739056882164",
+        "name": "FutYue",
+        "pinned_tweet_id": "2105211552915964293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385492978051928064/1747103993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048580246539264000/rYikK-qr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4977,
+          "following_count": 1612,
+          "like_count": 14289,
+          "listed_count": 14,
+          "media_count": 142,
+          "tweet_count": 1587
+        },
+        "url": "https://t.co/mlzm5kgA7V",
+        "username": "fut_yue",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

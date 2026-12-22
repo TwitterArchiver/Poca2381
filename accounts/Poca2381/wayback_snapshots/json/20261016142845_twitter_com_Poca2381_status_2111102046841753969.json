@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110729466087702529"
+      ],
+      "media_source_tweet_id": [
+        "2110730405267857610"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2111102046841753969",
+    "created_at": "2026-10-16T14:28:45.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:28:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111102046841753969"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 25,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 40,
+          "start": 35,
+          "tag": "着ぐるみ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1090271439930814475",
+          "start": 3,
+          "username": "TangerineV3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/83C7N6ZodY",
+          "end": 64,
+          "expanded_url": "https://x.com/TangerineV3/status/2110730405267857610/video/1",
+          "media_key": "13_2110729466087702529",
+          "start": 41,
+          "url": "https://t.co/83C7N6ZodY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111102046841753969",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2110729466087702529"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110730405267857610",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TangerineV3: 可以叫我宝宝吗\n#kigurumi #着ぐるみ https://t.co/83C7N6ZodY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14341,
+        "height": 1280,
+        "media_key": "13_2110729466087702529",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110729466087702529/img/R2xhxsTZEizwn8aw.jpg",
+        "public_metrics": {
+          "view_count": 496
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110729466087702529/vid/avc1/320x568/1X-8s8Yh3AuyXRyT.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110729466087702529/vid/avc1/480x852/qyHyT1VWNmxV6h7F.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110729466087702529/vid/avc1/720x1280/9uzeXD1N9xAXNC0t.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110729466087702529/pl/FeUUpn47nb47FUIf.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110729466087702529"
+          ],
+          "media_source_tweet_id": [
+            "2110730405267857610"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2111102046841753969",
+        "created_at": "2026-10-16T14:28:45.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:28:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111102046841753969"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 25,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 40,
+              "start": 35,
+              "tag": "着ぐるみ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1090271439930814475",
+              "start": 3,
+              "username": "TangerineV3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/83C7N6ZodY",
+              "end": 64,
+              "expanded_url": "https://x.com/TangerineV3/status/2110730405267857610/video/1",
+              "media_key": "13_2110729466087702529",
+              "start": 41,
+              "url": "https://t.co/83C7N6ZodY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111102046841753969",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110729466087702529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110730405267857610",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TangerineV3: 可以叫我宝宝吗\n#kigurumi #着ぐるみ https://t.co/83C7N6ZodY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110729466087702529"
+          ]
+        },
+        "author_id": "1090271439930814475",
+        "conversation_id": "2110730405267857610",
+        "created_at": "2026-10-15T13:51:58.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:51:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110730405267857610"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 8,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 23,
+              "start": 18,
+              "tag": "着ぐるみ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/83C7N6ZodY",
+              "end": 47,
+              "expanded_url": "https://x.com/TangerineV3/status/2110730405267857610/video/1",
+              "media_key": "13_2110729466087702529",
+              "start": 24,
+              "url": "https://t.co/83C7N6ZodY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110730405267857610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110729466087702529"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1882,
+          "like_count": 83,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "可以叫我宝宝吗\n#kigurumi #着ぐるみ https://t.co/83C7N6ZodY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2111102046841753969",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26479,
+          "following_count": 11791,
+          "like_count": 158698,
+          "listed_count": 54,
+          "media_count": 7660,
+          "tweet_count": 64004
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-29T15:32:22.000Z",
+        "description": "kigurumi/bjd/zentai player  \n懒狗 不是清水 有大卫戴 做事仅凭兴趣使然 推文内容与现实无关🖐🏻",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "h5.cctvnews.cctv.com/szdh2023/index…",
+                "end": 23,
+                "expanded_url": "https://h5.cctvnews.cctv.com/szdh2023/index.html",
+                "start": 0,
+                "url": "https://t.co/2DGPjI8LGX"
+              }
+            ]
+          }
+        },
+        "id": "1090271439930814475",
+        "is_identity_verified": false,
+        "location": "在万达广场中心呼唤爱",
+        "most_recent_tweet_id": "2110939859783405850",
+        "name": "申必猫头",
+        "pinned_tweet_id": "2058157765789688108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1090271439930814475/1712165948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083915516025151488/4Rp1EdTP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5607,
+          "following_count": 1896,
+          "like_count": 1869,
+          "listed_count": 28,
+          "media_count": 399,
+          "tweet_count": 2288
+        },
+        "url": "https://t.co/2DGPjI8LGX",
+        "username": "TangerineV3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

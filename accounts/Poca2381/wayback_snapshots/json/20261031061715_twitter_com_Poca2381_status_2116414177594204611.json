@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116184092966559744",
+        "3_2116184108548403200"
+      ],
+      "media_source_tweet_id": [
+        "2116184120309301303",
+        "2116184120309301303"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2116414177594204611",
+    "created_at": "2026-10-31T06:17:15.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T07:17:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116414177594204611"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1003609974075879425",
+          "start": 3,
+          "username": "bibubibuyuyuyu"
+        },
+        {
+          "end": 42,
+          "id": "1174722861690437633",
+          "start": 28,
+          "username": "saikawa_shiyo"
+        },
+        {
+          "end": 55,
+          "id": "1076148993892073472",
+          "start": 43,
+          "username": "Hachim1tsu_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Yf1TXGZf7G",
+          "end": 79,
+          "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+          "media_key": "3_2116184092966559744",
+          "start": 56,
+          "url": "https://t.co/Yf1TXGZf7G"
+        },
+        {
+          "display_url": "pic.x.com/Yf1TXGZf7G",
+          "end": 79,
+          "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+          "media_key": "3_2116184108548403200",
+          "start": 56,
+          "url": "https://t.co/Yf1TXGZf7G"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116414177594204611",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116184092966559744"
+      },
+      {
+        "media_key": "3_2116184108548403200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116184120309301303",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bibubibuyuyuyu: 喜多...\n📷 @saikawa_shiyo @Hachim1tsu_ https://t.co/Yf1TXGZf7G"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116184092966559744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4yOHSaoAALTgd.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116184108548403200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4yPBVasAAAGzQ.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116184092966559744",
+            "3_2116184108548403200"
+          ],
+          "media_source_tweet_id": [
+            "2116184120309301303",
+            "2116184120309301303"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2116414177594204611",
+        "created_at": "2026-10-31T06:17:15.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T07:17:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116414177594204611"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1003609974075879425",
+              "start": 3,
+              "username": "bibubibuyuyuyu"
+            },
+            {
+              "end": 42,
+              "id": "1174722861690437633",
+              "start": 28,
+              "username": "saikawa_shiyo"
+            },
+            {
+              "end": 55,
+              "id": "1076148993892073472",
+              "start": 43,
+              "username": "Hachim1tsu_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Yf1TXGZf7G",
+              "end": 79,
+              "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+              "media_key": "3_2116184092966559744",
+              "start": 56,
+              "url": "https://t.co/Yf1TXGZf7G"
+            },
+            {
+              "display_url": "pic.x.com/Yf1TXGZf7G",
+              "end": 79,
+              "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+              "media_key": "3_2116184108548403200",
+              "start": 56,
+              "url": "https://t.co/Yf1TXGZf7G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116414177594204611",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116184092966559744"
+          },
+          {
+            "media_key": "3_2116184108548403200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116184120309301303",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bibubibuyuyuyu: 喜多...\n📷 @saikawa_shiyo @Hachim1tsu_ https://t.co/Yf1TXGZf7G"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116184092966559744",
+            "3_2116184108548403200"
+          ]
+        },
+        "author_id": "1003609974075879425",
+        "conversation_id": "2116184120309301303",
+        "created_at": "2026-10-30T15:03:05.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116184120309301303"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1174722861690437633",
+              "start": 8,
+              "username": "saikawa_shiyo"
+            },
+            {
+              "end": 35,
+              "id": "1076148993892073472",
+              "start": 23,
+              "username": "Hachim1tsu_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Yf1TXGZf7G",
+              "end": 59,
+              "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+              "media_key": "3_2116184092966559744",
+              "start": 36,
+              "url": "https://t.co/Yf1TXGZf7G"
+            },
+            {
+              "display_url": "pic.x.com/Yf1TXGZf7G",
+              "end": 59,
+              "expanded_url": "https://x.com/bibubibuyuyuyu/status/2116184120309301303/photo/1",
+              "media_key": "3_2116184108548403200",
+              "start": 36,
+              "url": "https://t.co/Yf1TXGZf7G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116184120309301303",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116184092966559744"
+          },
+          {
+            "media_key": "3_2116184108548403200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 2892,
+          "like_count": 284,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "喜多...\n📷 @saikawa_shiyo @Hachim1tsu_ https://t.co/Yf1TXGZf7G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116414177594204611",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26948,
+          "following_count": 12102,
+          "like_count": 159432,
+          "listed_count": 55,
+          "media_count": 7999,
+          "tweet_count": 65997
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-04T12:10:38.000Z",
+        "description": "kig初心者/Amateur Photographer/羨慕/言語：中国語、日本語、English",
+        "id": "1003609974075879425",
+        "is_identity_verified": false,
+        "location": "HK?/Kwangtung",
+        "most_recent_tweet_id": "2116184120309301303",
+        "name": "焼きうに",
+        "pinned_tweet_id": "1003970623100473344",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1003609974075879425/1690297284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1658511776873598978/WLXMZwPZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3863,
+          "following_count": 1435,
+          "like_count": 47481,
+          "listed_count": 21,
+          "media_count": 191,
+          "tweet_count": 1856
+        },
+        "url": "",
+        "username": "bibubibuyuyuyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-19T16:32:18.000Z",
+        "description": "Kiger in Tokyo/东京留子； ⭐戸山香澄 & 🍞山吹沙綾＆🪴市谷有咲＆🧭長崎そよ ＆🐼椎名立希(BanG Dream! )；🎸喜多郁代(ぼざろ)； 🍺上伊那ぼたん&？？(上伊那ぼたん、酔へる姿は百合の花); 请多指教/Nice to meet YOU/よろしく； 欢迎和我互动/扩列 ！",
+        "id": "1174722861690437633",
+        "is_identity_verified": false,
+        "location": "都内某所",
+        "most_recent_tweet_id": "2116358123913154820",
+        "name": "斉川子陽・Saikawa",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1174722861690437633/1763166397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016774001352462337/gPVdvGd0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3954,
+          "following_count": 1388,
+          "like_count": 16795,
+          "listed_count": 29,
+          "media_count": 455,
+          "tweet_count": 2862
+        },
+        "url": "",
+        "username": "saikawa_shiyo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-21T16:14:48.000Z",
+        "description": "日留，图是P的～ 着ぐるみ初心者 鞠莉/海未/しずく/かのん/姫芽/花帆/セラス(LoveLive!)/花園たえ/倉田ましろ/千早愛音/三角初華/？？(バンドリ)/デアリングタクト(ウマ娘)/志摩リン(ゆるキャン)/杜野凛世/鈴木羽那(シャニマス) よろしくお願いします",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "weibo.com/Nanamio",
+                "end": 23,
+                "expanded_url": "http://weibo.com/Nanamio",
+                "start": 0,
+                "url": "https://t.co/tAucAxEVNT"
+              }
+            ]
+          }
+        },
+        "id": "1076148993892073472",
+        "is_identity_verified": false,
+        "location": "東京都",
+        "most_recent_tweet_id": "2116357749475053779",
+        "name": "蜂蜜柚子茶",
+        "pinned_tweet_id": "2057476521951154435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1076148993892073472/1779669504",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095582011423608832/zuikbN3t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5421,
+          "following_count": 711,
+          "like_count": 17397,
+          "listed_count": 54,
+          "media_count": 208,
+          "tweet_count": 5265
+        },
+        "url": "https://t.co/tAucAxEVNT",
+        "username": "Hachim1tsu_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

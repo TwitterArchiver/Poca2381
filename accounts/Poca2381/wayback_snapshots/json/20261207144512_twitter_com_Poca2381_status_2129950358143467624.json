@@ -1,0 +1,422 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129593523381125120"
+      ],
+      "media_source_tweet_id": [
+        "2129594029755207867"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2129950358143467624",
+    "created_at": "2026-12-07T14:45:12.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T15:45:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129950358143467624"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 94,
+          "start": 85,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 100,
+          "start": 95,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 106,
+          "start": 101,
+          "tag": "黒タイツ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1759202811538178048",
+          "start": 3,
+          "username": "yukishirataco"
+        },
+        {
+          "end": 82,
+          "id": "1254008967727996928",
+          "start": 73,
+          "username": "yeliwoof"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yuekpwHorY",
+          "end": 130,
+          "expanded_url": "https://x.com/yukishirataco/status/2129594029755207867/photo/1",
+          "media_key": "3_2129593523381125120",
+          "start": 107,
+          "url": "https://t.co/yuekpwHorY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129950358143467624",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129593523381125120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129594029755207867",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yukishirataco: 昨天做了个噩梦，大概是地下党变娃的自己被家里人撞破了持有头壳的事实\n但愿这样的噩梦永远不要成真……\n\n📷: @yeliwoof \n\n#kigurumi #着ぐるみ #黒タイツ https://t.co/yuekpwHorY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2129593523381125120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3WBsUawAAA8T7.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129593523381125120"
+          ],
+          "media_source_tweet_id": [
+            "2129594029755207867"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2129950358143467624",
+        "created_at": "2026-12-07T14:45:12.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T15:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129950358143467624"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 94,
+              "start": 85,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 100,
+              "start": 95,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 106,
+              "start": 101,
+              "tag": "黒タイツ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1759202811538178048",
+              "start": 3,
+              "username": "yukishirataco"
+            },
+            {
+              "end": 82,
+              "id": "1254008967727996928",
+              "start": 73,
+              "username": "yeliwoof"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yuekpwHorY",
+              "end": 130,
+              "expanded_url": "https://x.com/yukishirataco/status/2129594029755207867/photo/1",
+              "media_key": "3_2129593523381125120",
+              "start": 107,
+              "url": "https://t.co/yuekpwHorY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129950358143467624",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129593523381125120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129594029755207867",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yukishirataco: 昨天做了个噩梦，大概是地下党变娃的自己被家里人撞破了持有头壳的事实\n但愿这样的噩梦永远不要成真……\n\n📷: @yeliwoof \n\n#kigurumi #着ぐるみ #黒タイツ https://t.co/yuekpwHorY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129593523381125120"
+          ]
+        },
+        "author_id": "1759202811538178048",
+        "conversation_id": "2129594029755207867",
+        "created_at": "2026-12-06T15:09:17.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:09:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129594029755207867"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 75,
+              "start": 66,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 81,
+              "start": 76,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 87,
+              "start": 82,
+              "tag": "黒タイツ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 63,
+              "id": "1254008967727996928",
+              "start": 54,
+              "username": "yeliwoof"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yuekpwHorY",
+              "end": 111,
+              "expanded_url": "https://x.com/yukishirataco/status/2129594029755207867/photo/1",
+              "media_key": "3_2129593523381125120",
+              "start": 88,
+              "url": "https://t.co/yuekpwHorY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129594029755207867",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129593523381125120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 632,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "昨天做了个噩梦，大概是地下党变娃的自己被家里人撞破了持有头壳的事实\n但愿这样的噩梦永远不要成真……\n\n📷: @yeliwoof \n\n#kigurumi #着ぐるみ #黒タイツ https://t.co/yuekpwHorY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2129950358143467624",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27704,
+          "following_count": 13019,
+          "like_count": 162515,
+          "listed_count": 57,
+          "media_count": 8871,
+          "tweet_count": 71732
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-18T13:06:59.000Z",
+        "description": "上海在住 \nXP: 裤袜萝莉，紧身衣\n欢迎互关扩列，互关勿单取，单取必拉黑\n🎭：雪野子（NFD）、鹫见芹奈（NFD）、凯伊（NFD）、合欢垣吹雪（虾饺）、苏苏洛（鼠）、娜娜莉（计划中）、安魂曲（计划中）\n📸：EOS RP、R10、SONY a6100、DJI Action 4",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/yukishirataco",
+                "end": 23,
+                "expanded_url": "http://t.me/yukishirataco",
+                "start": 0,
+                "url": "https://t.co/DdYNAc8AP2"
+              }
+            ]
+          }
+        },
+        "id": "1759202811538178048",
+        "is_identity_verified": false,
+        "location": "基沃托斯",
+        "most_recent_tweet_id": "2129942925312459046",
+        "name": "雪野子@着ぐるみ活动一时休止中",
+        "pinned_tweet_id": "2074446751130595716",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1759202811538178048/1786291218",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074538130749984768/KhxQOJrc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3371,
+          "following_count": 1536,
+          "like_count": 37218,
+          "listed_count": 18,
+          "media_count": 577,
+          "tweet_count": 3502
+        },
+        "url": "https://t.co/DdYNAc8AP2",
+        "username": "yukishirataco",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-25T11:27:12.000Z",
+        "description": "业余摄影 绳学习ing 娃预备役\n常驻上海/杭州\n多来找咱玩",
+        "id": "1254008967727996928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129153441201283313",
+        "name": "夜理理",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1254008967727996928/1623688691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1550462011695214592/czJbhZVp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4547,
+          "following_count": 6430,
+          "like_count": 42029,
+          "listed_count": 29,
+          "media_count": 2909,
+          "tweet_count": 25955
+        },
+        "url": "",
+        "username": "yeliwoof",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

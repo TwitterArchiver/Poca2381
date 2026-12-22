@@ -1,0 +1,410 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2116789913253470594",
+    "created_at": "2026-11-01T07:10:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:10:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116789913253470594"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1870818143071059968",
+          "start": 3,
+          "username": "0xTheo520"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/kmw79G",
+          "end": 139,
+          "start": 120,
+          "url": "https://t.co/kmw79G"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116789913253470594",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116553531545268317",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0xTheo520: 中国知名反贼（李老师不是你老师），本名李颖，2025获诺贝尔和平奖提名，一直以来在推特大量散布不利中共政府的消息而遭通缉。今天在东京不明白节首次露面，本人与中国政府允许发布的百度百科上的照片，找不到相似之处🤣 https://t.co/kmw79G…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2116542428354314240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV94H-oaAAALk3R.jpg",
+        "width": 568
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2116542428295606272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV94H-aaMAAgOtg.jpg",
+        "width": 784
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2116789913253470594",
+        "created_at": "2026-11-01T07:10:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:10:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116789913253470594"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1870818143071059968",
+              "start": 3,
+              "username": "0xTheo520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/kmw79G",
+              "end": 139,
+              "start": 120,
+              "url": "https://t.co/kmw79G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116789913253470594",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116553531545268317",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0xTheo520: 中国知名反贼（李老师不是你老师），本名李颖，2025获诺贝尔和平奖提名，一直以来在推特大量散布不利中共政府的消息而遭通缉。今天在东京不明白节首次露面，本人与中国政府允许发布的百度百科上的照片，找不到相似之处🤣 https://t.co/kmw79G…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116542428354314240",
+            "3_2116542428295606272"
+          ]
+        },
+        "author_id": "1870818143071059968",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2116553531545268317",
+        "created_at": "2026-10-31T15:31:00.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116553531545268317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kmw79G6RZz",
+              "end": 128,
+              "expanded_url": "https://x.com/0xTheo520/status/2116553531545268317/photo/1",
+              "media_key": "3_2116542428354314240",
+              "start": 105,
+              "url": "https://t.co/kmw79G6RZz"
+            },
+            {
+              "display_url": "pic.x.com/kmw79G6RZz",
+              "end": 128,
+              "expanded_url": "https://x.com/0xTheo520/status/2116553531545268317/photo/1",
+              "media_key": "3_2116542428295606272",
+              "start": 105,
+              "url": "https://t.co/kmw79G6RZz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116553531545268317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116542428354314240"
+          },
+          {
+            "media_key": "3_2116542428295606272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 264,
+          "impression_count": 375634,
+          "like_count": 1769,
+          "quote_count": 13,
+          "reply_count": 170,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "中国知名反贼（李老师不是你老师），本名李颖，2025获诺贝尔和平奖提名，一直以来在推特大量散布不利中共政府的消息而遭通缉。今天在东京不明白节首次露面，本人与中国政府允许发布的百度百科上的照片，找不到相似之处🤣 https://t.co/kmw79G6RZz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116789913253470594",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26968,
+          "following_count": 12104,
+          "like_count": 159483,
+          "listed_count": 55,
+          "media_count": 8024,
+          "tweet_count": 66098
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "段子手｜梗图｜人间观察 | 认知提升｜太对型人格\n尊重他人命运，放下助人情结，伸手会带来厄运",
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2116781785497624644",
+        "name": "Theo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870818143071059968/1791549859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9706,
+          "following_count": 3517,
+          "like_count": 8491,
+          "listed_count": 18,
+          "media_count": 824,
+          "tweet_count": 9979
+        },
+        "url": "",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

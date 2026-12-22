@@ -1,0 +1,536 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133046855575769088"
+      ],
+      "media_source_tweet_id": [
+        "2133079676344041864"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2134649899665023295",
+    "created_at": "2026-12-20T13:59:30.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T14:59:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134649899665023295"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 52,
+          "start": 49,
+          "tag": "男娘"
+        },
+        {
+          "end": 56,
+          "start": 53,
+          "tag": "伪娘"
+        },
+        {
+          "end": 61,
+          "start": 57,
+          "tag": "若叶睦"
+        },
+        {
+          "end": 70,
+          "start": 62,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1768283575764590592",
+          "start": 3,
+          "username": "leimiliya_1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1XCEaN82kn",
+          "end": 94,
+          "expanded_url": "https://x.com/leimiliya_1/status/2133079676344041864/video/1",
+          "media_key": "13_2133046855575769088",
+          "start": 71,
+          "url": "https://t.co/1XCEaN82kn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134649899665023295",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2133046855575769088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133079676344041864",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @leimiliya_1: 上条码率搞错了 重发一下\n是谁在生日当天被内射三发口爆两发啊（\n#男娘 #伪娘 #若叶睦 #cosplay https://t.co/1XCEaN82kn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 80386,
+        "height": 2160,
+        "media_key": "13_2133046855575769088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133046855575769088/img/JlvxcOdy3L6kNhcL.jpg",
+        "public_metrics": {
+          "view_count": 4136
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/pl/12f42WEJHVMyXv44.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/vid/avc1/1280x720/50H-n_UaHOfn8Qht.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/vid/avc1/480x270/USaohPKXWnaQgUsq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/vid/avc1/640x360/3zP8LDcCGDFothnW.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/vid/avc1/3840x2160/WTjtdLvRnY-44Dmn.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133046855575769088/vid/avc1/1920x1080/HeR8EtcJkZGMp9p2.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133046855575769088"
+          ],
+          "media_source_tweet_id": [
+            "2133079676344041864"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2134649899665023295",
+        "created_at": "2026-12-20T13:59:30.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T14:59:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134649899665023295"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "男娘"
+            },
+            {
+              "end": 56,
+              "start": 53,
+              "tag": "伪娘"
+            },
+            {
+              "end": 61,
+              "start": 57,
+              "tag": "若叶睦"
+            },
+            {
+              "end": 70,
+              "start": 62,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1768283575764590592",
+              "start": 3,
+              "username": "leimiliya_1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1XCEaN82kn",
+              "end": 94,
+              "expanded_url": "https://x.com/leimiliya_1/status/2133079676344041864/video/1",
+              "media_key": "13_2133046855575769088",
+              "start": 71,
+              "url": "https://t.co/1XCEaN82kn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134649899665023295",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133046855575769088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133079676344041864",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @leimiliya_1: 上条码率搞错了 重发一下\n是谁在生日当天被内射三发口爆两发啊（\n#男娘 #伪娘 #若叶睦 #cosplay https://t.co/1XCEaN82kn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133046855575769088"
+          ]
+        },
+        "author_id": "1768283575764590592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2133079676344041864",
+        "created_at": "2026-12-16T06:00:00.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T07:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133079676344041864"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 32,
+              "tag": "男娘"
+            },
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "伪娘"
+            },
+            {
+              "end": 44,
+              "start": 40,
+              "tag": "若叶睦"
+            },
+            {
+              "end": 53,
+              "start": 45,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1XCEaN82kn",
+              "end": 77,
+              "expanded_url": "https://x.com/leimiliya_1/status/2133079676344041864/video/1",
+              "media_key": "13_2133046855575769088",
+              "start": 54,
+              "url": "https://t.co/1XCEaN82kn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133079676344041864",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133046855575769088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 10364,
+          "like_count": 295,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "上条码率搞错了 重发一下\n是谁在生日当天被内射三发口爆两发啊（\n#男娘 #伪娘 #若叶睦 #cosplay https://t.co/1XCEaN82kn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2134649899665023295",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28142,
+          "following_count": 13312,
+          "like_count": 163418,
+          "listed_count": 56,
+          "media_count": 9142,
+          "tweet_count": 73282
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-14T14:30:39.000Z",
+        "description": "06 男的 183/65 在广 含糖🍥 0.5\n🚪50 过门后解锁联系方式\n同好欢迎互推扩列\n遵守x规则 推广自辨\n老婆：@_Flower_embers",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 61,
+                "username": "_Flower_embers"
+              }
+            ]
+          }
+        },
+        "id": "1768283575764590592",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2134649282607321330",
+        "name": "蕾米莉亚（互推互fo）",
+        "pinned_tweet_id": "2125885943400091911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768283575764590592/1759324219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062440770272161793/akmIoNh4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7877,
+          "following_count": 1107,
+          "like_count": 3199,
+          "listed_count": 32,
+          "media_count": 44,
+          "tweet_count": 806
+        },
+        "url": "",
+        "username": "leimiliya_1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

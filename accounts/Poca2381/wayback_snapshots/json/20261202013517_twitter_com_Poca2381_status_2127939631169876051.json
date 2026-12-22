@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127356431565553664"
+      ],
+      "media_source_tweet_id": [
+        "2127356456072868008"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2127939631169876051",
+    "created_at": "2026-12-02T01:35:17.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T02:35:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127939631169876051"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1969774945665507328",
+          "start": 3,
+          "username": "ireinadesu42303"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ymt4PGKsPv",
+          "end": 113,
+          "expanded_url": "https://x.com/ireinadesu42303/status/2127356456072868008/photo/1",
+          "media_key": "3_2127356431565553664",
+          "start": 90,
+          "url": "https://t.co/Ymt4PGKsPv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127939631169876051",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127356431565553664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127356456072868008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ireinadesu42303: あなたは投稿を削除することもできたのに、しなかった。私はその程度のトラフィックなど気にしていない。私の青バッジは、日常の仕事でGrok… https://t.co/Ymt4PGKsPv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3168,
+        "media_key": "3_2127356431565553664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXjZz4bgAAuxDR.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127356431565553664"
+          ],
+          "media_source_tweet_id": [
+            "2127356456072868008"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2127939631169876051",
+        "created_at": "2026-12-02T01:35:17.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:35:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127939631169876051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1969774945665507328",
+              "start": 3,
+              "username": "ireinadesu42303"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ymt4PGKsPv",
+              "end": 113,
+              "expanded_url": "https://x.com/ireinadesu42303/status/2127356456072868008/photo/1",
+              "media_key": "3_2127356431565553664",
+              "start": 90,
+              "url": "https://t.co/Ymt4PGKsPv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127939631169876051",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127356431565553664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127356456072868008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ireinadesu42303: あなたは投稿を削除することもできたのに、しなかった。私はその程度のトラフィックなど気にしていない。私の青バッジは、日常の仕事でGrok… https://t.co/Ymt4PGKsPv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127356431565553664"
+          ]
+        },
+        "author_id": "1969774945665507328",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2127356456072868008",
+        "created_at": "2026-11-30T10:57:58.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127356456072868008"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ymt4PGKsPv",
+              "end": 91,
+              "expanded_url": "https://x.com/ireinadesu42303/status/2127356456072868008/photo/1",
+              "media_key": "3_2127356431565553664",
+              "start": 68,
+              "url": "https://t.co/Ymt4PGKsPv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127356456072868008",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127356431565553664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "あなたは投稿を削除することもできたのに、しなかった。私はその程度のトラフィックなど気にしていない。私の青バッジは、日常の仕事でGrok botを高強度で使う必要があり、プラン購入時に付いてきたものだ。その程度のクリエイター収益など欲しくない。この動画を作ったのは、単にイレイナが好きだからに他ならない。この件についてはあなたに敬意を払い、自分で投稿を削除する機会を与えた。しかしあなたは陰湿で皮肉っぽい返事をしてきた。少しは廉恥心を持ってはいかがでしょうか？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 49466,
+          "like_count": 303,
+          "quote_count": 8,
+          "reply_count": 56,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "あなたは投稿を削除することもできたのに、しなかった。私はその程度のトラフィックなど気にしていない。私の青バッジは、日常の仕事でGrok https://t.co/Ymt4PGKsPv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127939631169876051",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27625,
+          "following_count": 12872,
+          "like_count": 161961,
+          "listed_count": 57,
+          "media_count": 8735,
+          "tweet_count": 70663
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-21T14:45:32.000Z",
+        "description": "一个平凡无奇、喜欢伊蕾娜的人。聊 AI、游戏，也记录日常，偶尔认真，偶尔玩梗。",
+        "id": "1969774945665507328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127843390700363927",
+        "name": "イレイナです",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969774945665507328/1758466388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969777051831009280/O0XMglYr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 268,
+          "like_count": 2639,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 668
+        },
+        "url": "",
+        "username": "ireinadesu42303",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

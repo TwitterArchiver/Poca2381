@@ -1,0 +1,614 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126863516883935234"
+      ],
+      "media_source_tweet_id": [
+        "2126865374260142213"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "Pretty Cure (プリキュア)",
+          "id": "1012696419361161216",
+          "name": "Pretty Cure"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pretty Cure (プリキュア)",
+          "id": "1012696419361161216",
+          "name": "Pretty Cure"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2127262870807474453",
+    "created_at": "2026-11-30T04:46:05.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T05:46:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127262870807474453"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 26,
+          "tag": "光之美少女"
+        },
+        {
+          "end": 40,
+          "start": 34,
+          "tag": "プリキュア"
+        },
+        {
+          "end": 47,
+          "start": 42,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 58,
+          "start": 49,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 66,
+          "start": 60,
+          "tag": "森亞るるか"
+        },
+        {
+          "end": 81,
+          "start": 68,
+          "tag": "キュアアルカナ・シャドウ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "3297248516",
+          "start": 3,
+          "username": "kkkuno_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tuXw18Fufv",
+          "end": 105,
+          "expanded_url": "https://x.com/kkkuno_/status/2126865374260142213/video/1",
+          "media_key": "13_2126863516883935234",
+          "start": 82,
+          "url": "https://t.co/tuXw18Fufv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127262870807474453",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2126863516883935234"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 113
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126865374260142213",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kkkuno_: 花絮1\n\n【⚠️非公式】\n#光之美少女 \n#プリキュア \n#着ぐるみ \n#kigurumi \n#森亞るるか \n#キュアアルカナ・シャドウ https://t.co/tuXw18Fufv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14116,
+        "height": 1280,
+        "media_key": "13_2126863516883935234",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126863516883935234/img/CIP03GRoU75nRcR-.jpg",
+        "public_metrics": {
+          "view_count": 3367
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126863516883935234/vid/avc1/320x568/GHYAbeLuy6bYjtjj.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126863516883935234/vid/avc1/480x852/t6bf3vjv71ZS7859.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126863516883935234/vid/avc1/720x1280/oNwS0_h7c1XDqhuu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126863516883935234/pl/8hUPaUyA9BHontwl.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126863516883935234"
+          ],
+          "media_source_tweet_id": [
+            "2126865374260142213"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "Pretty Cure (プリキュア)",
+              "id": "1012696419361161216",
+              "name": "Pretty Cure"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pretty Cure (プリキュア)",
+              "id": "1012696419361161216",
+              "name": "Pretty Cure"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2127262870807474453",
+        "created_at": "2026-11-30T04:46:05.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:46:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127262870807474453"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 26,
+              "tag": "光之美少女"
+            },
+            {
+              "end": 40,
+              "start": 34,
+              "tag": "プリキュア"
+            },
+            {
+              "end": 47,
+              "start": 42,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 58,
+              "start": 49,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 66,
+              "start": 60,
+              "tag": "森亞るるか"
+            },
+            {
+              "end": 81,
+              "start": 68,
+              "tag": "キュアアルカナ・シャドウ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "3297248516",
+              "start": 3,
+              "username": "kkkuno_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tuXw18Fufv",
+              "end": 105,
+              "expanded_url": "https://x.com/kkkuno_/status/2126865374260142213/video/1",
+              "media_key": "13_2126863516883935234",
+              "start": 82,
+              "url": "https://t.co/tuXw18Fufv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127262870807474453",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126863516883935234"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 113
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126865374260142213",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kkkuno_: 花絮1\n\n【⚠️非公式】\n#光之美少女 \n#プリキュア \n#着ぐるみ \n#kigurumi \n#森亞るるか \n#キュアアルカナ・シャドウ https://t.co/tuXw18Fufv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126863516883935234"
+          ]
+        },
+        "author_id": "3297248516",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "Pretty Cure (プリキュア)",
+              "id": "1012696419361161216",
+              "name": "Pretty Cure"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pretty Cure (プリキュア)",
+              "id": "1012696419361161216",
+              "name": "Pretty Cure"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2126865374260142213",
+        "created_at": "2026-11-29T02:26:35.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:26:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126865374260142213"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 13,
+              "tag": "光之美少女"
+            },
+            {
+              "end": 27,
+              "start": 21,
+              "tag": "プリキュア"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 45,
+              "start": 36,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 53,
+              "start": 47,
+              "tag": "森亞るるか"
+            },
+            {
+              "end": 68,
+              "start": 55,
+              "tag": "キュアアルカナ・シャドウ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tuXw18Fufv",
+              "end": 92,
+              "expanded_url": "https://x.com/kkkuno_/status/2126865374260142213/video/1",
+              "media_key": "13_2126863516883935234",
+              "start": 69,
+              "url": "https://t.co/tuXw18Fufv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126865374260142213",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126863516883935234"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 10561,
+          "like_count": 843,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "花絮1\n\n【⚠️非公式】\n#光之美少女 \n#プリキュア \n#着ぐるみ \n#kigurumi \n#森亞るるか \n#キュアアルカナ・シャドウ https://t.co/tuXw18Fufv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127262880584315221",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27567,
+          "following_count": 12754,
+          "like_count": 161599,
+          "listed_count": 58,
+          "media_count": 8680,
+          "tweet_count": 70086
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-07-27T09:04:47.000Z",
+        "description": "中文OK，日本語OKです，English OK",
+        "id": "3297248516",
+        "is_identity_verified": false,
+        "location": "猫猫头村",
+        "most_recent_tweet_id": "2126865374260142213",
+        "name": "🐦",
+        "pinned_tweet_id": "2073777618793672754",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3297248516/1793414249",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073846125510230017/uNXLvQx3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5597,
+          "following_count": 2661,
+          "like_count": 11544,
+          "listed_count": 41,
+          "media_count": 26,
+          "tweet_count": 868
+        },
+        "url": "",
+        "username": "kkkuno_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

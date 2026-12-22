@@ -1,0 +1,467 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2131695537422577825",
+    "created_at": "2026-12-13T00:47:52.000Z",
+    "display_text_range": [
+      24,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T01:47:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131913963793502213"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1504439799356469248",
+          "start": 0,
+          "username": "hami_ha_lin"
+        },
+        {
+          "end": 23,
+          "id": "1201864550435307521",
+          "start": 13,
+          "username": "lui098842"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131913963793502213",
+    "in_reply_to_user_id": "1504439799356469248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131695537422577825",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hami_ha_lin @lui098842 好可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14954,
+        "height": 1280,
+        "media_key": "13_2131695511929487360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131695511929487360/img/PtjWgp8AJR4iFiwM.jpg",
+        "public_metrics": {
+          "view_count": 386
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131695511929487360/vid/avc1/320x568/zH73zVvQdPzSxUXq.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131695511929487360/vid/avc1/480x852/166DXOVEJXfunBIp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131695511929487360/vid/avc1/720x1280/RvUCHkbOXlHzQSr9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131695511929487360/pl/smgDTxU62Hwo42q9.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2131695537422577825",
+        "created_at": "2026-12-13T00:47:52.000Z",
+        "display_text_range": [
+          24,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T01:47:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131913963793502213"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1504439799356469248",
+              "start": 0,
+              "username": "hami_ha_lin"
+            },
+            {
+              "end": 23,
+              "id": "1201864550435307521",
+              "start": 13,
+              "username": "lui098842"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131913963793502213",
+        "in_reply_to_user_id": "1504439799356469248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131695537422577825",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hami_ha_lin @lui098842 好可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131695511929487360"
+          ]
+        },
+        "author_id": "1504439799356469248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2131695537422577825",
+        "created_at": "2026-12-12T10:19:55.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T11:19:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131695537422577825"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 52,
+              "tag": "ZenlessZoneZero"
+            },
+            {
+              "end": 73,
+              "start": 69,
+              "tag": "同人服"
+            },
+            {
+              "end": 81,
+              "start": 74,
+              "tag": "Miyabi"
+            },
+            {
+              "end": 92,
+              "start": 82,
+              "tag": "kigurumiㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 50,
+              "id": "1201864550435307521",
+              "start": 40,
+              "username": "lui098842"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OAua58cJMD",
+              "end": 116,
+              "expanded_url": "https://x.com/hami_ha_lin/status/2131695537422577825/video/1",
+              "media_key": "13_2131695511929487360",
+              "start": 93,
+              "url": "https://t.co/OAua58cJMD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131695537422577825",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131695511929487360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 1548,
+          "like_count": 118,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "“繩匠，不要一直盯著窩看啦”\n\n快500Follow了，傳個影片壓壓驚🫪\n\n📷：@lui098842\n\n#ZenlessZoneZero #同人服 #Miyabi #kigurumiㅤ https://t.co/OAua58cJMD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2131913963793502213",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27960,
+          "following_count": 13094,
+          "like_count": 162844,
+          "listed_count": 55,
+          "media_count": 8982,
+          "tweet_count": 72301
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-17T12:49:50.000Z",
+        "description": "各位大家好～窩是來自嘉義的kigurumi萌新～\n角色：絕區零 哈蜜瓜 星見雅～\n這邊會分享一些自拍照及貼貼還有場出的照片～\n隨緣更新😁～歡迎追追😘 QQ：3148541388\n歡迎友善的同好來找我貼貼😆",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/hamihalin?vrfl…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/hamihalin?vrfl=MTFpaWZtNTJsaGlwaw==",
+                "start": 0,
+                "url": "https://t.co/akUR6OCaZ3"
+              }
+            ]
+          }
+        },
+        "id": "1504439799356469248",
+        "is_identity_verified": false,
+        "location": "Taiwan Chiayi",
+        "most_recent_tweet_id": "2131862801702695270",
+        "name": "青茶呦",
+        "pinned_tweet_id": "2078367866328387840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504439799356469248/1782730948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114315150010490880/6UUPNZh6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 487,
+          "following_count": 391,
+          "like_count": 3527,
+          "listed_count": 5,
+          "media_count": 29,
+          "tweet_count": 837
+        },
+        "url": "https://t.co/akUR6OCaZ3",
+        "username": "hami_ha_lin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-03T14:03:42.000Z",
+        "description": "",
+        "id": "1201864550435307521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131781256094613787",
+        "name": "冠廷lui",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1511851384928628738/qUeryXqg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 103,
+          "following_count": 1473,
+          "like_count": 908,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 177
+        },
+        "url": "",
+        "username": "lui098842",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

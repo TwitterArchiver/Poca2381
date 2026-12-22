@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2111480898168508569",
+    "created_at": "2026-10-18T10:29:47.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:29:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111766688479997965"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1783824424367755264",
+          "start": 0,
+          "username": "Charon_Nya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111766688479997965",
+    "in_reply_to_user_id": "1783824424367755264",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111480898168508569",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Charon_Nya ？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1779,
+        "media_key": "3_2111480884973203456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU18rYLa8AAr7wF.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2111480898168508569",
+        "created_at": "2026-10-18T10:29:47.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:29:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111766688479997965"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1783824424367755264",
+              "start": 0,
+              "username": "Charon_Nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111766688479997965",
+        "in_reply_to_user_id": "1783824424367755264",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111480898168508569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Charon_Nya ？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111480884973203456"
+          ]
+        },
+        "author_id": "1783824424367755264",
+        "conversation_id": "2111480898168508569",
+        "created_at": "2026-10-17T15:34:10.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:34:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111480898168508569"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aLLlT1NaT5",
+              "end": 33,
+              "expanded_url": "https://x.com/Charon_Nya/status/2111480898168508569/photo/1",
+              "media_key": "3_2111480884973203456",
+              "start": 10,
+              "url": "https://t.co/aLLlT1NaT5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111480898168508569",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111480884973203456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 13369,
+          "like_count": 135,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "对吗对吗\n对的对的 https://t.co/aLLlT1NaT5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2111766688479997965",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26490,
+          "following_count": 11828,
+          "like_count": 158803,
+          "listed_count": 54,
+          "media_count": 7687,
+          "tweet_count": 64175
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-26T11:44:28.000Z",
+        "description": "人機INFJ(O﹃O)非常社恐！｜有可愛小男友｜26fall港本｜純清水無里推｜蜜瓜愛好者｜快來fo我！",
+        "id": "1783824424367755264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111695610642669641",
+        "name": "𝘾𝙝𝙖𝙧𝙤𝙣卡戎",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1783824424367755264/1731860364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1867063046641987584/jVynAskx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4957,
+          "following_count": 555,
+          "like_count": 29797,
+          "listed_count": 4,
+          "media_count": 723,
+          "tweet_count": 4864
+        },
+        "url": "",
+        "username": "Charon_Nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

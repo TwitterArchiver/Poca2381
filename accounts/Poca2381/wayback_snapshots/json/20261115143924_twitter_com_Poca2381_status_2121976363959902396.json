@@ -1,0 +1,566 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121788855955390465",
+        "3_2121788864784416768"
+      ],
+      "media_source_tweet_id": [
+        "2121788872258728428",
+        "2121788872258728428"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2121976363959902396",
+    "created_at": "2026-11-15T14:39:24.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:39:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121976363959902396"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 29,
+          "tag": "男娘"
+        },
+        {
+          "end": 37,
+          "start": 33,
+          "tag": "男の娘"
+        },
+        {
+          "end": 46,
+          "start": 38,
+          "tag": "cosplay"
+        },
+        {
+          "end": 50,
+          "start": 47,
+          "tag": "蕾姆"
+        },
+        {
+          "end": 54,
+          "start": 51,
+          "tag": "レム"
+        },
+        {
+          "end": 59,
+          "start": 55,
+          "tag": "re0"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2035050973677441024",
+          "start": 3,
+          "username": "natsume_anan_23"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZZzewUWxxF",
+          "end": 83,
+          "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/1",
+          "media_key": "3_2121788855955390465",
+          "start": 60,
+          "url": "https://t.co/ZZzewUWxxF"
+        },
+        {
+          "display_url": "pic.x.com/ZZzewUWxxF",
+          "end": 83,
+          "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/2",
+          "media_key": "3_2121788864784416768",
+          "start": 60,
+          "url": "https://t.co/ZZzewUWxxF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121976363959902396",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121788855955390465"
+      },
+      {
+        "media_key": "3_2121788864784416768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121788872258728428",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @natsume_anan_23: 好舒服的一身啊\n#男娘 #男の娘 #cosplay #蕾姆 #レム #re0 https://t.co/ZZzewUWxxF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3840,
+        "media_key": "3_2121788855955390465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIbuQeagAEarHY.jpg",
+        "width": 2160
+      },
+      {
+        "height": 3281,
+        "media_key": "3_2121788864784416768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIbuxXawAAzFjc.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121788855955390465",
+            "3_2121788864784416768"
+          ],
+          "media_source_tweet_id": [
+            "2121788872258728428",
+            "2121788872258728428"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2121976363959902396",
+        "created_at": "2026-11-15T14:39:24.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:39:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121976363959902396"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "男娘"
+            },
+            {
+              "end": 37,
+              "start": 33,
+              "tag": "男の娘"
+            },
+            {
+              "end": 46,
+              "start": 38,
+              "tag": "cosplay"
+            },
+            {
+              "end": 50,
+              "start": 47,
+              "tag": "蕾姆"
+            },
+            {
+              "end": 54,
+              "start": 51,
+              "tag": "レム"
+            },
+            {
+              "end": 59,
+              "start": 55,
+              "tag": "re0"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2035050973677441024",
+              "start": 3,
+              "username": "natsume_anan_23"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZZzewUWxxF",
+              "end": 83,
+              "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/1",
+              "media_key": "3_2121788855955390465",
+              "start": 60,
+              "url": "https://t.co/ZZzewUWxxF"
+            },
+            {
+              "display_url": "pic.x.com/ZZzewUWxxF",
+              "end": 83,
+              "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/2",
+              "media_key": "3_2121788864784416768",
+              "start": 60,
+              "url": "https://t.co/ZZzewUWxxF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121976363959902396",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121788855955390465"
+          },
+          {
+            "media_key": "3_2121788864784416768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121788872258728428",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @natsume_anan_23: 好舒服的一身啊\n#男娘 #男の娘 #cosplay #蕾姆 #レム #re0 https://t.co/ZZzewUWxxF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121788855955390465",
+            "3_2121788864784416768"
+          ]
+        },
+        "author_id": "2035050973677441024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2121788872258728428",
+        "created_at": "2026-11-15T02:14:22.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:14:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121788872258728428"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 8,
+              "tag": "男娘"
+            },
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "男の娘"
+            },
+            {
+              "end": 25,
+              "start": 17,
+              "tag": "cosplay"
+            },
+            {
+              "end": 29,
+              "start": 26,
+              "tag": "蕾姆"
+            },
+            {
+              "end": 33,
+              "start": 30,
+              "tag": "レム"
+            },
+            {
+              "end": 38,
+              "start": 34,
+              "tag": "re0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZZzewUWxxF",
+              "end": 62,
+              "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/1",
+              "media_key": "3_2121788855955390465",
+              "start": 39,
+              "url": "https://t.co/ZZzewUWxxF"
+            },
+            {
+              "display_url": "pic.x.com/ZZzewUWxxF",
+              "end": 62,
+              "expanded_url": "https://x.com/natsume_anan_23/status/2121788872258728428/photo/2",
+              "media_key": "3_2121788864784416768",
+              "start": 39,
+              "url": "https://t.co/ZZzewUWxxF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121788872258728428",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121788855955390465"
+          },
+          {
+            "media_key": "3_2121788864784416768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 5110,
+          "like_count": 253,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "好舒服的一身啊\n#男娘 #男の娘 #cosplay #蕾姆 #レム #re0 https://t.co/ZZzewUWxxF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2121976375200583682",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27257,
+          "following_count": 12366,
+          "like_count": 160321,
+          "listed_count": 57,
+          "media_count": 8380,
+          "tweet_count": 67800
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-20T17:49:14.000Z",
+        "description": "心比天高，命比纸薄\n不收门之类乱七八糟的，但也只看心情通过好友。\n关系好的朋友可以免费向我要to签\n上推很少，可能一整天都不上一次推，暂时没看到消息还请不要见怪",
+        "id": "2035050973677441024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121788872258728428",
+        "name": "莳萝dill［求转推］",
+        "pinned_tweet_id": "2088623912125190211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035050973677441024/1783174943",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118258547976966144/SDKhL8QA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7950,
+          "following_count": 130,
+          "like_count": 425,
+          "listed_count": 27,
+          "media_count": 79,
+          "tweet_count": 176
+        },
+        "url": "",
+        "username": "natsume_anan_23",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

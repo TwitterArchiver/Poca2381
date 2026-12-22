@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114973131140206592"
+      ],
+      "media_source_tweet_id": [
+        "2114973188270751752"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2115043397983715709",
+    "created_at": "2026-10-27T11:30:16.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:30:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115043397983715709"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1604687020286423040",
+          "start": 3,
+          "username": "shiyueyueshi"
+        },
+        {
+          "end": 52,
+          "id": "310095396",
+          "start": 39,
+          "username": "francis_zhai"
+        },
+        {
+          "end": 67,
+          "id": "1191345050317312000",
+          "start": 57,
+          "username": "Criss1573"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8Zxwwj9UO4",
+          "end": 91,
+          "expanded_url": "https://x.com/shiyueyueshi/status/2114973188270751752/video/1",
+          "media_key": "13_2114973131140206592",
+          "start": 68,
+          "url": "https://t.co/8Zxwwj9UO4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115043397983715709",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2114973131140206592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114973188270751752",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shiyueyueshi: 卡池没几天了，旅行者抽一只丝柯克嘛\n绳： @francis_zhai \n摄： @Criss1573 https://t.co/8Zxwwj9UO4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12341,
+        "height": 1280,
+        "media_key": "13_2114973131140206592",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114973131140206592/img/07J0weOmh9mVRq1R.jpg",
+        "public_metrics": {
+          "view_count": 1597
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114973131140206592/vid/avc1/320x568/gvU5suHP0FWEg7s4.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114973131140206592/vid/avc1/480x852/P0eEHgE5EOucIWTZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114973131140206592/vid/avc1/720x1280/gbf_oF5Q1DDEK4VK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114973131140206592/pl/dM3r-kSWLlW-tti5.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114973131140206592"
+          ],
+          "media_source_tweet_id": [
+            "2114973188270751752"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2115043397983715709",
+        "created_at": "2026-10-27T11:30:16.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115043397983715709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1604687020286423040",
+              "start": 3,
+              "username": "shiyueyueshi"
+            },
+            {
+              "end": 52,
+              "id": "310095396",
+              "start": 39,
+              "username": "francis_zhai"
+            },
+            {
+              "end": 67,
+              "id": "1191345050317312000",
+              "start": 57,
+              "username": "Criss1573"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8Zxwwj9UO4",
+              "end": 91,
+              "expanded_url": "https://x.com/shiyueyueshi/status/2114973188270751752/video/1",
+              "media_key": "13_2114973131140206592",
+              "start": 68,
+              "url": "https://t.co/8Zxwwj9UO4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115043397983715709",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114973131140206592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114973188270751752",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shiyueyueshi: 卡池没几天了，旅行者抽一只丝柯克嘛\n绳： @francis_zhai \n摄： @Criss1573 https://t.co/8Zxwwj9UO4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114973131140206592"
+          ]
+        },
+        "author_id": "1604687020286423040",
+        "conversation_id": "2114973188270751752",
+        "created_at": "2026-10-27T06:51:17.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:51:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114973188270751752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 34,
+              "id": "310095396",
+              "start": 21,
+              "username": "francis_zhai"
+            },
+            {
+              "end": 49,
+              "id": "1191345050317312000",
+              "start": 39,
+              "username": "Criss1573"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8Zxwwj9UO4",
+              "end": 73,
+              "expanded_url": "https://x.com/shiyueyueshi/status/2114973188270751752/video/1",
+              "media_key": "13_2114973131140206592",
+              "start": 50,
+              "url": "https://t.co/8Zxwwj9UO4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114973188270751752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114973131140206592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 3980,
+          "like_count": 318,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "卡池没几天了，旅行者抽一只丝柯克嘛\n绳： @francis_zhai \n摄： @Criss1573 https://t.co/8Zxwwj9UO4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115043397983715709",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26735,
+          "following_count": 12002,
+          "like_count": 159247,
+          "listed_count": 54,
+          "media_count": 7886,
+          "tweet_count": 65323
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-19T03:56:27.000Z",
+        "description": "INTP-T|抖M|看见可爱的会变得S|XP复合体,清水摄摄捆绑拘束全包tk胶衣kig三坑各种小裙子，全都喜欢，拒绝脏、残、伤害性.kig角色：甘雨绫华梦梦符玄刻晴神子今汐千织深渊荧女漂丝柯克知更鸟",
+        "id": "1604687020286423040",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2114973188270751752",
+        "name": "时月",
+        "pinned_tweet_id": "2114973188270751752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604687020286423040/1700720914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1629386052447395840/HWXPq8-9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61753,
+          "following_count": 689,
+          "like_count": 3345,
+          "listed_count": 227,
+          "media_count": 528,
+          "tweet_count": 2396
+        },
+        "url": "",
+        "username": "shiyueyueshi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-03T05:43:17.000Z",
+        "description": "",
+        "id": "310095396",
+        "is_identity_verified": false,
+        "location": "shenzhen",
+        "most_recent_tweet_id": "2115032469154279469",
+        "name": "宅宅子",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932296179175567360/FMcH9Bdi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6322,
+          "following_count": 593,
+          "like_count": 343,
+          "listed_count": 29,
+          "media_count": 164,
+          "tweet_count": 2036
+        },
+        "url": "",
+        "username": "francis_zhai",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T13:22:56.000Z",
+        "description": "emm...162/47 年龄与自身不符 别问 问就18 超级内向 没有话题 拒绝任何性骚扰的问题哦 可能选择性无视 严重的话直接屏蔽哦 喜欢可爱的男孩纸/阔爱jiojio/白袜/裤袜/捆绑/女装(继续发掘)...",
+        "id": "1191345050317312000",
+        "is_identity_verified": false,
+        "location": "Shenzhen",
+        "most_recent_tweet_id": "2113270820349133199",
+        "name": "Criss",
+        "pinned_tweet_id": "1807860187166040185",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191345050317312000/1611908812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827930216267739137/a7_eR_ws_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25381,
+          "following_count": 2589,
+          "like_count": 14903,
+          "listed_count": 94,
+          "media_count": 508,
+          "tweet_count": 4082
+        },
+        "url": "",
+        "username": "Criss1573",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

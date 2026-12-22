@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2117574147769552972",
+    "created_at": "2026-11-04T01:51:04.000Z",
+    "display_text_range": [
+      39,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T02:51:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117796741345116651"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1619959340039045121",
+          "start": 0,
+          "username": "ychngQvQ"
+        },
+        {
+          "end": 25,
+          "id": "708660903886065667",
+          "start": 10,
+          "username": "SIUNGOLAIZHANG"
+        },
+        {
+          "end": 38,
+          "id": "2097207513343246336",
+          "start": 26,
+          "username": "najianminwu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117796741345116651",
+    "in_reply_to_user_id": "1619959340039045121",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117574147769552972",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ychngQvQ @SIUNGOLAIZHANG @najianminwu 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117574131638210560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMidA3aEAA2i6J.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2117574147769552972",
+        "created_at": "2026-11-04T01:51:04.000Z",
+        "display_text_range": [
+          39,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T02:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117796741345116651"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1619959340039045121",
+              "start": 0,
+              "username": "ychngQvQ"
+            },
+            {
+              "end": 25,
+              "id": "708660903886065667",
+              "start": 10,
+              "username": "SIUNGOLAIZHANG"
+            },
+            {
+              "end": 38,
+              "id": "2097207513343246336",
+              "start": 26,
+              "username": "najianminwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117796741345116651",
+        "in_reply_to_user_id": "1619959340039045121",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117574147769552972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ychngQvQ @SIUNGOLAIZHANG @najianminwu 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117574131638210560"
+          ]
+        },
+        "author_id": "1619959340039045121",
+        "conversation_id": "2117574147769552972",
+        "created_at": "2026-11-03T11:06:34.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:06:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117574147769552972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 29,
+              "id": "708660903886065667",
+              "start": 14,
+              "username": "SIUNGOLAIZHANG"
+            },
+            {
+              "end": 45,
+              "id": "2097207513343246336",
+              "start": 33,
+              "username": "najianminwu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g6WRKRijGB",
+              "end": 69,
+              "expanded_url": "https://x.com/ychngQvQ/status/2117574147769552972/photo/1",
+              "media_key": "3_2117574131638210560",
+              "start": 46,
+              "url": "https://t.co/g6WRKRijGB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117574147769552972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117574131638210560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 5297,
+          "like_count": 278,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "我从没觉得玩绳子开心过\n摄:@SIUNGOLAIZHANG \n场地@najianminwu https://t.co/g6WRKRijGB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2117796741345116651",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27023,
+          "following_count": 12181,
+          "like_count": 159776,
+          "listed_count": 55,
+          "media_count": 8096,
+          "tweet_count": 66556
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-30T07:23:06.000Z",
+        "description": "｜我有斯德哥尔摩综合征｜非法朋友圈（本账号均为本人出镜）｜常驻广州｜业余coser｜职业证券经纪人｜玩绳子可以来我家@yunlingshibari｜男娘爆改可以去她家@SweetFlavor0720，有变装绳艺套餐｜缚手被缚妆娘三修｜无任何商业行为｜所有内容创作严格遵循知情同意原则｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 58,
+                "username": "yunlingshibari"
+              },
+              {
+                "end": 99,
+                "start": 83,
+                "username": "SweetFlavor0720"
+              }
+            ]
+          }
+        },
+        "id": "1619959340039045121",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2117574147769552972",
+        "name": "夜城YECHEL",
+        "pinned_tweet_id": "2097371779622953367",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619959340039045121/1746450000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1713959833786040321/XxcbJoBw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81727,
+          "following_count": 518,
+          "like_count": 7979,
+          "listed_count": 393,
+          "media_count": 285,
+          "tweet_count": 4280
+        },
+        "url": "",
+        "username": "ychngQvQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-12T14:28:20.000Z",
+        "description": "中&粤/INTJ/NSFW",
+        "id": "708660903886065667",
+        "is_identity_verified": false,
+        "location": "广州保利世贸D座",
+        "most_recent_tweet_id": "2110907141368545670",
+        "name": "烧鹅濑酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/708660903886065667/1732699686",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019336782081581056/enLot3_r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5631,
+          "following_count": 1082,
+          "like_count": 1934,
+          "listed_count": 27,
+          "media_count": 115,
+          "tweet_count": 451
+        },
+        "url": "",
+        "username": "SIUNGOLAIZHANG",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T06:32:06.000Z",
+        "description": "敏屋-南沙-广州_绳缚/摄影/调酒交流😉",
+        "id": "2097207513343246336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117024325593452728",
+        "name": "那间敏屋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097207513343246336/1790896008",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104270841563455488/RxF3lpg3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81,
+          "following_count": 13,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "najianminwu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

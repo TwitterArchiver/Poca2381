@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2132052045184274807",
+    "created_at": "2026-12-15T10:51:24.000Z",
+    "display_text_range": [
+      14,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:51:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132790624252486072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4092746538",
+          "start": 0,
+          "username": "l0000000lita"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132790624252486072",
+    "in_reply_to_user_id": "4092746538",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132052045184274807",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@l0000000lita ？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2132052045184274807",
+        "created_at": "2026-12-15T10:51:24.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:51:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132790624252486072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4092746538",
+              "start": 0,
+              "username": "l0000000lita"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132790624252486072",
+        "in_reply_to_user_id": "4092746538",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132052045184274807",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@l0000000lita ？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4092746538",
+        "conversation_id": "2132052045184274807",
+        "created_at": "2026-12-13T09:56:33.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:54:55.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132051633316209122",
+          "2132052045184274807"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132052045184274807",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 492,
+          "impression_count": 257124,
+          "like_count": 5050,
+          "quote_count": 572,
+          "reply_count": 26,
+          "retweet_count": 600
+        },
+        "reply_settings": "everyone",
+        "text": "真的吗 一个评测攻受的方法：\n你让他们穿女装\n一边笑一边大方穿上的就是攻\n炸毛死活不穿的就是受"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2132790630954963412",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28048,
+          "following_count": 13158,
+          "like_count": 162996,
+          "listed_count": 55,
+          "media_count": 9034,
+          "tweet_count": 72556
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-11-01T17:07:25.000Z",
+        "description": "INTP/抑郁/焦虑/互联网大龄社畜/iiii/什么也没有了",
+        "id": "4092746538",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2132776353703571883",
+        "name": "饱饱🏳️‍⚧️",
+        "pinned_tweet_id": "2124739951036444864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4092746538/1794056090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128369792050757632/b_bbN5We_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 160,
+          "like_count": 782,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 855
+        },
+        "url": "",
+        "username": "l0000000lita",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

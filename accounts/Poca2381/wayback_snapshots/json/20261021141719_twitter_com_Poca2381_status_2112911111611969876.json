@@ -1,0 +1,523 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108574080580603905"
+      ],
+      "media_source_tweet_id": [
+        "2108574191087964617"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2112911111611969876",
+    "created_at": "2026-10-21T14:17:19.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T15:17:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112911111611969876"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 32,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 47,
+          "start": 38,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 56,
+          "start": 48,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1735636260000309249",
+          "start": 3,
+          "username": "yunjiujiu1314"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3Gz5yEp6J4",
+          "end": 80,
+          "expanded_url": "https://x.com/yunjiujiu1314/status/2108574191087964617/video/1",
+          "media_key": "13_2108574080580603905",
+          "start": 57,
+          "url": "https://t.co/3Gz5yEp6J4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112911111611969876",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2108574080580603905"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108574191087964617",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yunjiujiu1314: 怎么?你也想被装进去吗？\n#着ぐるみ #kigurumi #cosplay https://t.co/3Gz5yEp6J4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28444,
+        "height": 720,
+        "media_key": "13_2108574080580603905",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108574080580603905/img/PSzphlu_kKJOnlue.jpg",
+        "public_metrics": {
+          "view_count": 54943
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108574080580603905/vid/avc1/480x270/qA7lZ7SxjovhSPuw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108574080580603905/vid/avc1/640x360/3Qm_HtPJf5ypl55m.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108574080580603905/vid/avc1/1280x720/O54gWbeeZoyZrfU6.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108574080580603905/pl/xUmCuf7nf1CD1W4w.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108574080580603905"
+          ],
+          "media_source_tweet_id": [
+            "2108574191087964617"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2112911111611969876",
+        "created_at": "2026-10-21T14:17:19.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T15:17:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112911111611969876"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 47,
+              "start": 38,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 56,
+              "start": 48,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1735636260000309249",
+              "start": 3,
+              "username": "yunjiujiu1314"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Gz5yEp6J4",
+              "end": 80,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2108574191087964617/video/1",
+              "media_key": "13_2108574080580603905",
+              "start": 57,
+              "url": "https://t.co/3Gz5yEp6J4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112911111611969876",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108574080580603905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108574191087964617",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yunjiujiu1314: 怎么?你也想被装进去吗？\n#着ぐるみ #kigurumi #cosplay https://t.co/3Gz5yEp6J4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108574080580603905"
+          ]
+        },
+        "author_id": "1735636260000309249",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2108574191087964617",
+        "created_at": "2026-10-09T15:03:57.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T16:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108574191087964617"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 13,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 28,
+              "start": 19,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 37,
+              "start": 29,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Gz5yEp6J4",
+              "end": 61,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2108574191087964617/video/1",
+              "media_key": "13_2108574080580603905",
+              "start": 38,
+              "url": "https://t.co/3Gz5yEp6J4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108574191087964617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108574080580603905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 594,
+          "impression_count": 106524,
+          "like_count": 1878,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "怎么?你也想被装进去吗？\n#着ぐるみ #kigurumi #cosplay https://t.co/3Gz5yEp6J4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2112911111611969876",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26595,
+          "following_count": 11924,
+          "like_count": 159079,
+          "listed_count": 54,
+          "media_count": 7770,
+          "tweet_count": 64646
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-15T12:22:09.000Z",
+        "description": "新人kiger",
+        "id": "1735636260000309249",
+        "is_identity_verified": false,
+        "location": "11.45km",
+        "most_recent_tweet_id": "2112844699715391505",
+        "name": "雲玖九",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735636260000309249/1782126234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1959976531989807104/0itZDECV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10239,
+          "following_count": 101,
+          "like_count": 468,
+          "listed_count": 44,
+          "media_count": 287,
+          "tweet_count": 308
+        },
+        "url": "",
+        "username": "yunjiujiu1314",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2127650670434251185",
+    "created_at": "2026-12-01T06:33:32.000Z",
+    "display_text_range": [
+      23,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:33:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127652299724239273"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1954557802879574016",
+          "start": 0,
+          "username": "maoshan777"
+        },
+        {
+          "end": 22,
+          "id": "1655788190341398528",
+          "start": 12,
+          "username": "AHkanlezi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127652299724239273",
+    "in_reply_to_user_id": "1954557802879574016",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127650670434251185",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@maoshan777 @AHkanlezi 🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2127650522283094016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbu4JLbsAA5vvL.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127650563320070144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbu6iDaQAAWoUe.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127650595620454400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbu8aYbAAAh7kB.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2127650670434251185",
+        "created_at": "2026-12-01T06:33:32.000Z",
+        "display_text_range": [
+          23,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:33:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127652299724239273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1954557802879574016",
+              "start": 0,
+              "username": "maoshan777"
+            },
+            {
+              "end": 22,
+              "id": "1655788190341398528",
+              "start": 12,
+              "username": "AHkanlezi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127652299724239273",
+        "in_reply_to_user_id": "1954557802879574016",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127650670434251185",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maoshan777 @AHkanlezi 🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127650522283094016",
+            "3_2127650563320070144",
+            "3_2127650595620454400"
+          ]
+        },
+        "author_id": "1954557802879574016",
+        "conversation_id": "2127650670434251185",
+        "created_at": "2026-12-01T06:27:04.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127650670434251185"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 50,
+              "start": 41,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 57,
+              "start": 51,
+              "tag": "latex"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 39,
+              "id": "1655788190341398528",
+              "start": 29,
+              "username": "AHkanlezi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d0rLy96VUI",
+              "end": 81,
+              "expanded_url": "https://x.com/maoshan777/status/2127650670434251185/photo/1",
+              "media_key": "3_2127650522283094016",
+              "start": 58,
+              "url": "https://t.co/d0rLy96VUI"
+            },
+            {
+              "display_url": "pic.x.com/d0rLy96VUI",
+              "end": 81,
+              "expanded_url": "https://x.com/maoshan777/status/2127650670434251185/photo/2",
+              "media_key": "3_2127650563320070144",
+              "start": 58,
+              "url": "https://t.co/d0rLy96VUI"
+            },
+            {
+              "display_url": "pic.x.com/d0rLy96VUI",
+              "end": 81,
+              "expanded_url": "https://x.com/maoshan777/status/2127650670434251185/photo/3",
+              "media_key": "3_2127650595620454400",
+              "start": 58,
+              "url": "https://t.co/d0rLy96VUI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127650670434251185",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127650522283094016"
+          },
+          {
+            "media_key": "3_2127650563320070144"
+          },
+          {
+            "media_key": "3_2127650595620454400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 19,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "若隐若现的红色屁穴\n「唔嘿，要不要插进去呢～杂鱼～」\n📷：@AHkanlezi \n#kigurumi #latex https://t.co/d0rLy96VUI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127652299724239273",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27604,
+          "following_count": 12828,
+          "like_count": 161779,
+          "listed_count": 57,
+          "media_count": 8714,
+          "tweet_count": 70408
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T14:58:02.000Z",
+        "description": "这里是帽杉，是自己用来看涩涩娃娃的推哦\n会发一些胶衣与涩涩，但不怎么多\n🔞注意喵\n大部分正常内容请移步B站\n（不要在内网提及过多这里的内容喵！）",
+        "id": "1954557802879574016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127650670434251185",
+        "name": "帽杉今天穿什么",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954557802879574016/1791039562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067267274302763008/gqmUGvO6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 430,
+          "following_count": 263,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "maoshan777",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-09T04:14:24.000Z",
+        "description": "欢愉的点赞机器，涩涩万岁≧▽≦   \n点击下方转贴，有大量kigurmi、latex涩情帖子\n私信开放，欢迎来私信\n（⚠️⚠️⚠️注意！此账号主页转帖、点赞有大量R18内容！请谨慎访问！未成年勿入！⚠️⚠️⚠️）",
+        "id": "1655788190341398528",
+        "is_identity_verified": false,
+        "location": "位置",
+        "most_recent_tweet_id": "2127650840530096194",
+        "name": "啊哈～",
+        "pinned_tweet_id": "1931048849252212929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655788190341398528/1713937602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097284913691336704/vpDdLDxF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 4166,
+          "like_count": 10102,
+          "listed_count": 2,
+          "media_count": 36,
+          "tweet_count": 3633
+        },
+        "url": "",
+        "username": "AHkanlezi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

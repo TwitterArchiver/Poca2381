@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2127958194551132388",
+    "created_at": "2026-12-02T15:11:52.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128145129534034064"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1252218838298456064",
+          "start": 0,
+          "username": "Immortal_Akari"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128145129534034064",
+    "in_reply_to_user_id": "1252218838298456064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127958194551132388",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Immortal_Akari 可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2127958031086551040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgGjgvagAArFgX.jpg",
+        "width": 2731
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127958082114506752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgGme1bUAA6pJw.jpg",
+        "width": 2731
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127958182786129920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgGsV3aYAAy1Tr.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2127958194551132388",
+        "created_at": "2026-12-02T15:11:52.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128145129534034064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1252218838298456064",
+              "start": 0,
+              "username": "Immortal_Akari"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128145129534034064",
+        "in_reply_to_user_id": "1252218838298456064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127958194551132388",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Immortal_Akari 可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127958031086551040",
+            "3_2127958082114506752",
+            "3_2127958182786129920"
+          ]
+        },
+        "author_id": "1252218838298456064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2127958194551132388",
+        "created_at": "2026-12-02T02:49:03.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T03:49:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127958194551132388"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "甘雨生誕祭2026"
+            },
+            {
+              "end": 14,
+              "start": 11,
+              "tag": "原神"
+            },
+            {
+              "end": 29,
+              "start": 15,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 36,
+              "start": 30,
+              "tag": "Ganyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cpPkXeVKQa",
+              "end": 60,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2127958194551132388/photo/1",
+              "media_key": "3_2127958031086551040",
+              "start": 37,
+              "url": "https://t.co/cpPkXeVKQa"
+            },
+            {
+              "display_url": "pic.x.com/cpPkXeVKQa",
+              "end": 60,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2127958194551132388/photo/2",
+              "media_key": "3_2127958082114506752",
+              "start": 37,
+              "url": "https://t.co/cpPkXeVKQa"
+            },
+            {
+              "display_url": "pic.x.com/cpPkXeVKQa",
+              "end": 60,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2127958194551132388/photo/3",
+              "media_key": "3_2127958182786129920",
+              "start": 37,
+              "url": "https://t.co/cpPkXeVKQa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127958194551132388",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2127958031086551040"
+          },
+          {
+            "media_key": "3_2127958082114506752"
+          },
+          {
+            "media_key": "3_2127958182786129920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 1745,
+          "like_count": 165,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "#甘雨生誕祭2026 #原神 #GenshinImpact #Ganyu https://t.co/cpPkXeVKQa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128145129534034064",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27638,
+          "following_count": 12896,
+          "like_count": 162084,
+          "listed_count": 57,
+          "media_count": 8754,
+          "tweet_count": 70861
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-20T12:54:37.000Z",
+        "description": "中華圏内陸に生れる｜アイマス担当：283 イルミネ｜着ぐるみ｜音ゲー:太鼓の達人 2005.07～｜航空・鉄道｜母国語：中国語｜フォローよろしくお願いいたします",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "weibo.com/u/7849548425",
+                "end": 23,
+                "expanded_url": "https://weibo.com/u/7849548425",
+                "start": 0,
+                "url": "https://t.co/qb8rOQsZdb"
+              }
+            ]
+          }
+        },
+        "id": "1252218838298456064",
+        "is_identity_verified": false,
+        "location": "中国・重慶⇆日本・東京、大阪",
+        "most_recent_tweet_id": "2128030002738536837",
+        "name": "不滅の燈Akari▶️the first REFRAC7IONS \"Still blue\"",
+        "pinned_tweet_id": "2075892208511922414",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1252218838298456064/1783272661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610424512079880192/atA3eNg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1374,
+          "following_count": 3290,
+          "like_count": 16978,
+          "listed_count": 20,
+          "media_count": 1394,
+          "tweet_count": 18802
+        },
+        "url": "https://t.co/qb8rOQsZdb",
+        "username": "Immortal_Akari",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

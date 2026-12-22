@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115110164873232384"
+      ],
+      "media_source_tweet_id": [
+        "2115110198876704998"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115261674001404365",
+    "created_at": "2026-10-28T01:57:37.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T02:57:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115261674001404365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1176574533408567297",
+          "start": 3,
+          "username": "PrinzH_kig"
+        },
+        {
+          "end": 104,
+          "id": "2070912614712938496",
+          "start": 94,
+          "username": "Chloe_Kig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RHFh0V9Ay9",
+          "end": 128,
+          "expanded_url": "https://x.com/PrinzH_kig/status/2115110198876704998/video/1",
+          "media_key": "13_2115110164873232384",
+          "start": 105,
+          "url": "https://t.co/RHFh0V9Ay9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115261674001404365",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2115110164873232384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115110198876704998",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PrinzH_kig: Have a look at this insolent commander, thinking he can order us around…\nwith @Chloe_Kig https://t.co/RHFh0V9Ay9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22804,
+        "height": 1920,
+        "media_key": "13_2115110164873232384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115110164873232384/img/f7nN6FgJNTLojiky.jpg",
+        "public_metrics": {
+          "view_count": 1406
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115110164873232384/vid/avc1/720x1280/GwC9BaCzwlZI5Ds2.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115110164873232384/vid/avc1/480x852/TwKxi3Bvyxgifg31.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115110164873232384/pl/yY6FpB19uVIa-y9P.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115110164873232384/vid/avc1/1080x1920/qx1mzyJE6PO5-37J.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115110164873232384/vid/avc1/320x568/YOG9i5ntp6GiwFZ7.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115110164873232384"
+          ],
+          "media_source_tweet_id": [
+            "2115110198876704998"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115261674001404365",
+        "created_at": "2026-10-28T01:57:37.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:57:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115261674001404365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1176574533408567297",
+              "start": 3,
+              "username": "PrinzH_kig"
+            },
+            {
+              "end": 104,
+              "id": "2070912614712938496",
+              "start": 94,
+              "username": "Chloe_Kig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RHFh0V9Ay9",
+              "end": 128,
+              "expanded_url": "https://x.com/PrinzH_kig/status/2115110198876704998/video/1",
+              "media_key": "13_2115110164873232384",
+              "start": 105,
+              "url": "https://t.co/RHFh0V9Ay9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115261674001404365",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115110164873232384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115110198876704998",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PrinzH_kig: Have a look at this insolent commander, thinking he can order us around…\nwith @Chloe_Kig https://t.co/RHFh0V9Ay9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115110164873232384"
+          ]
+        },
+        "author_id": "1176574533408567297",
+        "conversation_id": "2115110198876704998",
+        "created_at": "2026-10-27T15:55:42.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:55:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115110198876704998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 88,
+              "id": "2070912614712938496",
+              "start": 78,
+              "username": "Chloe_Kig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RHFh0V9Ay9",
+              "end": 112,
+              "expanded_url": "https://x.com/PrinzH_kig/status/2115110198876704998/video/1",
+              "media_key": "13_2115110164873232384",
+              "start": 89,
+              "url": "https://t.co/RHFh0V9Ay9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115110198876704998",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115110164873232384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 3603,
+          "like_count": 470,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "Have a look at this insolent commander, thinking he can order us around…\nwith @Chloe_Kig https://t.co/RHFh0V9Ay9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115261674001404365",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26761,
+          "following_count": 12013,
+          "like_count": 159309,
+          "listed_count": 54,
+          "media_count": 7905,
+          "tweet_count": 65446
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-24T19:10:29.000Z",
+        "description": "Shiny Kigu | Prinz Heinrich & Regensburg from Azur Lane | very shy IRL | https://t.co/V1pHBojjaF",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/prinzh_kig",
+                "end": 96,
+                "expanded_url": "https://linktr.ee/prinzh_kig",
+                "start": 73,
+                "url": "https://t.co/V1pHBojjaF"
+              }
+            ]
+          }
+        },
+        "id": "1176574533408567297",
+        "is_identity_verified": true,
+        "location": "Germany, Frankfurt",
+        "most_recent_tweet_id": "2115110907487682834",
+        "name": "Prinz ⚓️",
+        "pinned_tweet_id": "1856604506403873262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1176574533408567297/1719389481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1894103039767609344/-H2y4SUA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13321,
+          "following_count": 839,
+          "like_count": 23915,
+          "listed_count": 80,
+          "media_count": 374,
+          "tweet_count": 3849
+        },
+        "url": "",
+        "username": "PrinzH_kig",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T16:52:52.000Z",
+        "description": "",
+        "id": "2070912614712938496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114652925087670666",
+        "name": "KigChloe",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071176766299779072/eVjlygW2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 3,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "Chloe_Kig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

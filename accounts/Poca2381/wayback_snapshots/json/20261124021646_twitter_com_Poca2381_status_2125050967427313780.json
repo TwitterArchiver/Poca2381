@@ -1,0 +1,657 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2124889241088045387",
+    "created_at": "2026-11-24T02:16:46.000Z",
+    "display_text_range": [
+      100,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T03:16:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125050967427313780"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "983386709378252800",
+          "start": 0,
+          "username": "tanjiang_owo"
+        },
+        {
+          "end": 27,
+          "id": "1689119695566483456",
+          "start": 14,
+          "username": "kig_cloudegg"
+        },
+        {
+          "end": 39,
+          "id": "1260986141320212486",
+          "start": 28,
+          "username": "Black_8387"
+        },
+        {
+          "end": 56,
+          "id": "2989806698",
+          "start": 40,
+          "username": "smallG0203kiger"
+        },
+        {
+          "end": 73,
+          "id": "1586088882361479168",
+          "start": 57,
+          "username": "Fubuki_neko_kig"
+        },
+        {
+          "end": 84,
+          "id": "1770050743405584384",
+          "start": 74,
+          "username": "teivwfxgg"
+        },
+        {
+          "end": 99,
+          "id": "1589582898931576835",
+          "start": 85,
+          "username": "Yu_Ting_Xiao2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125050967427313780",
+    "in_reply_to_user_id": "983386709378252800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124889241088045387",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tanjiang_owo @kig_cloudegg @Black_8387 @smallG0203kiger @Fubuki_neko_kig @teivwfxgg @Yu_Ting_Xiao2 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26043,
+        "height": 720,
+        "media_key": "13_2124889160544911360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124889160544911360/img/iC141S8PeHQfI_Xf.jpg",
+        "public_metrics": {
+          "view_count": 315
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124889160544911360/vid/avc1/480x270/HpIFLYvJ41gCLasB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124889160544911360/vid/avc1/640x360/ye5qgTx6XiQkOER5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124889160544911360/vid/avc1/1280x720/WG5AhVZPfFdwnUGo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124889160544911360/pl/Yy848HS7GdYg_vG9.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 721,
+        "media_key": "3_2124889160578420736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fbvNa0AA-X76.jpg",
+        "width": 960
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124889160502935552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fbu7bAAAScBY.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124889160540680192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fbvEa8AAUyq1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1538,
+        "media_key": "3_2124889161933139968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fb0QaMAAdPyv.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124889160565866497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fbvKbQAEodXS.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124889160502894592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0fbu7aYAANTg9.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2124889241088045387",
+        "created_at": "2026-11-24T02:16:46.000Z",
+        "display_text_range": [
+          100,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125050967427313780"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "983386709378252800",
+              "start": 0,
+              "username": "tanjiang_owo"
+            },
+            {
+              "end": 27,
+              "id": "1689119695566483456",
+              "start": 14,
+              "username": "kig_cloudegg"
+            },
+            {
+              "end": 39,
+              "id": "1260986141320212486",
+              "start": 28,
+              "username": "Black_8387"
+            },
+            {
+              "end": 56,
+              "id": "2989806698",
+              "start": 40,
+              "username": "smallG0203kiger"
+            },
+            {
+              "end": 73,
+              "id": "1586088882361479168",
+              "start": 57,
+              "username": "Fubuki_neko_kig"
+            },
+            {
+              "end": 84,
+              "id": "1770050743405584384",
+              "start": 74,
+              "username": "teivwfxgg"
+            },
+            {
+              "end": 99,
+              "id": "1589582898931576835",
+              "start": 85,
+              "username": "Yu_Ting_Xiao2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125050967427313780",
+        "in_reply_to_user_id": "983386709378252800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124889241088045387",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tanjiang_owo @kig_cloudegg @Black_8387 @smallG0203kiger @Fubuki_neko_kig @teivwfxgg @Yu_Ting_Xiao2 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124889160544911360",
+            "3_2124889160578420736",
+            "3_2124889160502935552",
+            "3_2124889160540680192",
+            "3_2124889161933139968",
+            "3_2124889160565866497",
+            "3_2124889160502894592"
+          ]
+        },
+        "author_id": "983386709378252800",
+        "conversation_id": "2124889241088045387",
+        "created_at": "2026-11-23T15:34:08.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:34:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124889241088045387"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/video/1",
+              "media_key": "13_2124889160544911360",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/2",
+              "media_key": "3_2124889160578420736",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/3",
+              "media_key": "3_2124889160502935552",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/4",
+              "media_key": "3_2124889160540680192",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/5",
+              "media_key": "3_2124889161933139968",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/6",
+              "media_key": "3_2124889160565866497",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            },
+            {
+              "display_url": "pic.x.com/aYfwZ8UH0u",
+              "end": 94,
+              "expanded_url": "https://x.com/tanjiang_owo/status/2124889241088045387/photo/7",
+              "media_key": "3_2124889160502894592",
+              "start": 71,
+              "url": "https://t.co/aYfwZ8UH0u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124889241088045387",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124889160544911360"
+          },
+          {
+            "media_key": "3_2124889160578420736"
+          },
+          {
+            "media_key": "3_2124889160502935552"
+          },
+          {
+            "media_key": "3_2124889160540680192"
+          },
+          {
+            "media_key": "3_2124889161933139968"
+          },
+          {
+            "media_key": "3_2124889160565866497"
+          },
+          {
+            "media_key": "3_2124889160502894592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1244,
+          "like_count": 93,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "生日文🎊🎊 不能雷霆文案了～😫\n祝麵麵 壽星生日快樂\n也慶幸邀請到我加上有放假到😭\n謝謝大法、小黑的攝影 拍照📷\nPs後面都在跟小黑貼貼🙈🙈 https://t.co/aYfwZ8UH0u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125050967427313780",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27404,
+          "following_count": 12494,
+          "like_count": 160808,
+          "listed_count": 58,
+          "media_count": 8564,
+          "tweet_count": 68774
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-09T16:50:36.000Z",
+        "description": "kigurumi新手 社恐一枚 \n角色🎭 🐰兔田佩克拉 ⭐️星街彗星 🌙 姬森璐娜\n坐標 北部\n偶爾更新動態\n希望能夠跟大家貼貼\n\n#着ぐるみ \n#kigurumi",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 71,
+                "start": 66,
+                "tag": "着ぐるみ"
+              },
+              {
+                "end": 82,
+                "start": 73,
+                "tag": "kigurumi"
+              }
+            ]
+          }
+        },
+        "id": "983386709378252800",
+        "is_identity_verified": false,
+        "location": "活動範圍 台北 新北",
+        "most_recent_tweet_id": "2124889241088045387",
+        "name": "碳醬owo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/983386709378252800/1793005532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115472469566050304/s1-7eXoB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 877,
+          "like_count": 1168,
+          "listed_count": 5,
+          "media_count": 8,
+          "tweet_count": 162
+        },
+        "url": "",
+        "username": "tanjiang_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-09T03:41:43.000Z",
+        "description": "新手#kigurumi 需大大們教導！👍\n新北人   大大們可外帶~（努力減肥）",
+        "id": "1689119695566483456",
+        "is_identity_verified": false,
+        "location": "Taiwan  Taipei",
+        "most_recent_tweet_id": "2124989917017374859",
+        "name": "一月cloud",
+        "pinned_tweet_id": "2123929448588468463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689119695566483456/1778588229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109306022724820992/4W-AqnTZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 685,
+          "following_count": 2311,
+          "like_count": 24267,
+          "listed_count": 3,
+          "media_count": 25,
+          "tweet_count": 5095
+        },
+        "url": "",
+        "username": "kig_cloudegg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-14T17:31:44.000Z",
+        "description": "kigurumi\n角色 : 八奈見杏菜  千早愛音  ZeroTwo\n很怕癢不要欺負我😵‍💫 希望能認識到好多的娃😊",
+        "id": "1260986141320212486",
+        "is_identity_verified": false,
+        "location": "新北市.",
+        "most_recent_tweet_id": "2124852111062253943",
+        "name": "Black 小黑",
+        "pinned_tweet_id": "2117153551176909302",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260986141320212486/1793269735",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059633414589059072/qcJYr1EX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2594,
+          "following_count": 923,
+          "like_count": 10790,
+          "listed_count": 5,
+          "media_count": 84,
+          "tweet_count": 2673
+        },
+        "url": "",
+        "username": "Black_8387",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-19T12:13:23.000Z",
+        "description": "大家好… 剛入圈~還有很多不懂的東西, 偶爾發點日常跟自己想發的東西~",
+        "id": "2989806698",
+        "is_identity_verified": false,
+        "location": "Kaohsiung City, Taiwan",
+        "most_recent_tweet_id": "2124493900547293263",
+        "name": "耿耿耿耿",
+        "pinned_tweet_id": "2108156889544696091",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2989806698/1778159202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093949542316285952/yqeAQiEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3774,
+          "following_count": 1461,
+          "like_count": 29737,
+          "listed_count": 21,
+          "media_count": 53,
+          "tweet_count": 771
+        },
+        "url": "",
+        "username": "smallG0203kiger",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-28T20:13:59.000Z",
+        "description": "台北(劃掉) 桃園 Kigurumi新人! 角色: 猫汰つな 喜歡貼貼",
+        "id": "1586088882361479168",
+        "is_identity_verified": false,
+        "location": "桃園",
+        "most_recent_tweet_id": "2124902446480953814",
+        "name": "吹雪Fubuki",
+        "pinned_tweet_id": "2012475622354981156",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586088882361479168/1782290144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106615645156843520/UA9uP-BH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 1205,
+          "like_count": 13346,
+          "listed_count": 9,
+          "media_count": 64,
+          "tweet_count": 1512
+        },
+        "url": "",
+        "username": "Fubuki_neko_kig",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-19T11:32:47.000Z",
+        "description": "正式入坑kigurumi的人，希望能認識更多同好 角色是（未來戰   萊卡、少前1  VIVI、妮姬 莉莉薇絲）\nA.K.A超級大法師",
+        "id": "1770050743405584384",
+        "is_identity_verified": false,
+        "location": "Taiwan、Taoyuan",
+        "most_recent_tweet_id": "2124893223831400932",
+        "name": "天竺鼠車車(大法)",
+        "pinned_tweet_id": "2093013845619212357",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1770050743405584384/1770523132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058412970120822784/GJHN3OT2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 840,
+          "following_count": 423,
+          "like_count": 584,
+          "listed_count": 10,
+          "media_count": 37,
+          "tweet_count": 437
+        },
+        "url": "",
+        "username": "teivwfxgg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-07T11:38:22.000Z",
+        "description": "大家好，我是2025年12月剛入坑kig的小羽，很高興認識大家\n除了kiger外，也可以幫忙攝影跟當小精靈~歡迎大家來找我玩\n\n目前角色：蓮華，珊瑚宮心海...",
+        "id": "1589582898931576835",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124889988949233933",
+        "name": "帶著蓮華到處拍照的小羽~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589582898931576835/1782479163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070489192883445760/T-Sr8F8__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 306,
+          "like_count": 2678,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 754
+        },
+        "url": "",
+        "username": "Yu_Ting_Xiao2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

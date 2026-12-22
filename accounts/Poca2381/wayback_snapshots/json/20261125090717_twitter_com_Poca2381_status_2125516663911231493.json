@@ -1,0 +1,536 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124734111072092160"
+      ],
+      "media_source_tweet_id": [
+        "2125416934820762064"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      }
+    ],
+    "conversation_id": "2125516663911231493",
+    "created_at": "2026-11-25T09:07:17.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:07:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125516663911231493"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1947131114969288704",
+          "start": 3,
+          "username": "self_mizumanj5"
+        },
+        {
+          "end": 64,
+          "id": "898709390441684997",
+          "start": 56,
+          "username": "RiohEQG"
+        },
+        {
+          "end": 78,
+          "id": "1788969566699397120",
+          "start": 67,
+          "username": "hatsunokig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WiQbZ3PoOV",
+          "end": 102,
+          "expanded_url": "https://x.com/self_mizumanj5/status/2125416934820762064/photo/1",
+          "media_key": "3_2124734111072092160",
+          "start": 79,
+          "url": "https://t.co/WiQbZ3PoOV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125516663911231493",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124734111072092160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125416934820762064",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @self_mizumanj5: 撮影している人ごと撮ってる写真が好きです。\nイベントらしい気がします☺\n@RiohEQG , @hatsunokig https://t.co/WiQbZ3PoOV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2124734111072092160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXySaqybgAAA6Pw.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124734111072092160"
+          ],
+          "media_source_tweet_id": [
+            "2125416934820762064"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2125516663911231493",
+        "created_at": "2026-11-25T09:07:17.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125516663911231493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1947131114969288704",
+              "start": 3,
+              "username": "self_mizumanj5"
+            },
+            {
+              "end": 64,
+              "id": "898709390441684997",
+              "start": 56,
+              "username": "RiohEQG"
+            },
+            {
+              "end": 78,
+              "id": "1788969566699397120",
+              "start": 67,
+              "username": "hatsunokig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WiQbZ3PoOV",
+              "end": 102,
+              "expanded_url": "https://x.com/self_mizumanj5/status/2125416934820762064/photo/1",
+              "media_key": "3_2124734111072092160",
+              "start": 79,
+              "url": "https://t.co/WiQbZ3PoOV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125516663911231493",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124734111072092160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125416934820762064",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @self_mizumanj5: 撮影している人ごと撮ってる写真が好きです。\nイベントらしい気がします☺\n@RiohEQG , @hatsunokig https://t.co/WiQbZ3PoOV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124734111072092160"
+          ]
+        },
+        "author_id": "1947131114969288704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2125416934820762064",
+        "created_at": "2026-11-25T02:31:00.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125416934820762064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 44,
+              "id": "898709390441684997",
+              "start": 36,
+              "username": "RiohEQG"
+            },
+            {
+              "end": 58,
+              "id": "1788969566699397120",
+              "start": 47,
+              "username": "hatsunokig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WiQbZ3PoOV",
+              "end": 82,
+              "expanded_url": "https://x.com/self_mizumanj5/status/2125416934820762064/photo/1",
+              "media_key": "3_2124734111072092160",
+              "start": 59,
+              "url": "https://t.co/WiQbZ3PoOV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125416934820762064",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124734111072092160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 1022,
+          "like_count": 116,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "撮影している人ごと撮ってる写真が好きです。\nイベントらしい気がします☺\n@RiohEQG , @hatsunokig https://t.co/WiQbZ3PoOV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "JP",
+              "full_name": "Katori-shi, Chiba, Japan",
+              "geo": {
+                "coordinates": [
+                  140.49943,
+                  35.89767
+                ],
+                "type": "Point"
+              },
+              "locality": "Katori-shi",
+              "region": "Chiba"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125516663911231493",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27495,
+          "following_count": 12548,
+          "like_count": 160936,
+          "listed_count": 58,
+          "media_count": 8586,
+          "tweet_count": 68964
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T03:07:03.000Z",
+        "description": "フェチでかわいい着ぐるみさんを目指しています。イラストも描いています。🔞→@self_soilwork2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 37,
+                "username": "self_soilwork2"
+              }
+            ]
+          }
+        },
+        "id": "1947131114969288704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125416934820762064",
+        "name": "水まんじゅう",
+        "pinned_tweet_id": "2015975547709620504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947131114969288704/1764415986",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967608161520742400/YyHyclXo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 61,
+          "like_count": 868,
+          "listed_count": 15,
+          "media_count": 75,
+          "tweet_count": 225
+        },
+        "url": "",
+        "username": "self_mizumanj5",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-19T00:53:10.000Z",
+        "description": "いろんな衣装を着るのがすきなJapanese kigurumi😋💕@RiohInv (鍵)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 33,
+                "username": "RiohInv"
+              }
+            ]
+          }
+        },
+        "id": "898709390441684997",
+        "is_identity_verified": false,
+        "location": "❤家系ラーメン🍜❤",
+        "most_recent_tweet_id": "2124816421519806884",
+        "name": "🦄りおうちゃん🦄",
+        "pinned_tweet_id": "1946566696505856273",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/898709390441684997/1761385761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1828357137980153856/xlXIYgur_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15890,
+          "following_count": 422,
+          "like_count": 20515,
+          "listed_count": 93,
+          "media_count": 2944,
+          "tweet_count": 16446
+        },
+        "url": "",
+        "username": "RiohEQG",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T16:29:53.000Z",
+        "description": "かわいくてフェチな着ぐるみさんを目指しています！(2024.05-) kigurumi / cross-dressing / cosplay / rubber / bodysuit etc.",
+        "id": "1788969566699397120",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2124876954390434291",
+        "name": "はのつ",
+        "pinned_tweet_id": "2103083123991085335",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788969566699397120/1719692983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119418646967857152/dDIyVfLL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6400,
+          "following_count": 494,
+          "like_count": 12796,
+          "listed_count": 34,
+          "media_count": 731,
+          "tweet_count": 3065
+        },
+        "url": "",
+        "username": "hatsunokig",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

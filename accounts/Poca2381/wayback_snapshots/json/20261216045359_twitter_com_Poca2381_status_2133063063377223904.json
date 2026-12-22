@@ -1,0 +1,502 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2100190967160795136"
+      ],
+      "media_source_tweet_id": [
+        "2100191380983394533"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2133063063377223904",
+    "created_at": "2026-12-16T04:53:59.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T05:53:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133063063377223904"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 53,
+          "tag": "绮趣"
+        },
+        {
+          "end": 60,
+          "start": 57,
+          "tag": "章趣"
+        },
+        {
+          "end": 66,
+          "start": 61,
+          "tag": "电动异形"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1290937590405726208",
+          "start": 3,
+          "username": "asork0721"
+        },
+        {
+          "end": 51,
+          "id": "1986048922272550912",
+          "start": 37,
+          "username": "DeanWtst84156"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IOsOO3uvOb",
+          "end": 90,
+          "expanded_url": "https://x.com/asork0721/status/2100191380983394533/video/1",
+          "media_key": "13_2100190967160795136",
+          "start": 67,
+          "url": "https://t.co/IOsOO3uvOb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133063063377223904",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2100190967160795136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100191380983394533",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @asork0721: 小狗今天吃什么～\n小狗今天吃章鱼～\n\n玩具 @DeanWtst84156 \n#绮趣 #章趣 #电动异形 https://t.co/IOsOO3uvOb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 44591,
+        "height": 1920,
+        "media_key": "13_2100190967160795136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2100190967160795136/img/VE0099Zw3NvQ2ky8.jpg",
+        "public_metrics": {
+          "view_count": 6465
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100190967160795136/vid/avc1/320x568/yMECiQ7tn3lUYGix.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100190967160795136/vid/avc1/480x852/uImVgS6WlIBjZGNM.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100190967160795136/vid/avc1/720x1280/k4fWVR_ze7tIZ4B4.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2100190967160795136/pl/K14YociX5-FHfGeQ.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "duration_ms": 76390,
+        "height": 720,
+        "media_key": "13_2100191272019619840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2100191272019619840/img/4VTAHsaaS_yieZwa.jpg",
+        "public_metrics": {
+          "view_count": 3199
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100191272019619840/vid/avc1/480x270/EL30xMHQr8A3QcYc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100191272019619840/vid/avc1/640x360/sZzXiB5azBNSH7rr.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100191272019619840/vid/avc1/1280x720/DGkesDO1WBDwxuJ3.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2100191272019619840/pl/otPCSNart45jbx3W.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100190967160795136"
+          ],
+          "media_source_tweet_id": [
+            "2100191380983394533"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2133063063377223904",
+        "created_at": "2026-12-16T04:53:59.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:53:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133063063377223904"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 53,
+              "tag": "绮趣"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "章趣"
+            },
+            {
+              "end": 66,
+              "start": 61,
+              "tag": "电动异形"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1290937590405726208",
+              "start": 3,
+              "username": "asork0721"
+            },
+            {
+              "end": 51,
+              "id": "1986048922272550912",
+              "start": 37,
+              "username": "DeanWtst84156"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IOsOO3uvOb",
+              "end": 90,
+              "expanded_url": "https://x.com/asork0721/status/2100191380983394533/video/1",
+              "media_key": "13_2100190967160795136",
+              "start": 67,
+              "url": "https://t.co/IOsOO3uvOb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133063063377223904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2100190967160795136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100191380983394533",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @asork0721: 小狗今天吃什么～\n小狗今天吃章鱼～\n\n玩具 @DeanWtst84156 \n#绮趣 #章趣 #电动异形 https://t.co/IOsOO3uvOb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2100190967160795136",
+            "13_2100191272019619840"
+          ]
+        },
+        "author_id": "1290937590405726208",
+        "conversation_id": "2100191380983394533",
+        "created_at": "2026-09-16T11:53:39.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T12:53:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100191380983394533"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 38,
+              "tag": "绮趣"
+            },
+            {
+              "end": 45,
+              "start": 42,
+              "tag": "章趣"
+            },
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "电动异形"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 36,
+              "id": "1986048922272550912",
+              "start": 22,
+              "username": "DeanWtst84156"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IOsOO3uvOb",
+              "end": 75,
+              "expanded_url": "https://x.com/asork0721/status/2100191380983394533/video/1",
+              "media_key": "13_2100190967160795136",
+              "start": 52,
+              "url": "https://t.co/IOsOO3uvOb"
+            },
+            {
+              "display_url": "pic.x.com/IOsOO3uvOb",
+              "end": 75,
+              "expanded_url": "https://x.com/asork0721/status/2100191380983394533/video/2",
+              "media_key": "13_2100191272019619840",
+              "start": 52,
+              "url": "https://t.co/IOsOO3uvOb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100191380983394533",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2100190967160795136"
+          },
+          {
+            "media_key": "13_2100191272019619840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 18561,
+          "like_count": 206,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "小狗今天吃什么～\n小狗今天吃章鱼～\n\n玩具 @DeanWtst84156 \n#绮趣 #章趣 #电动异形 https://t.co/IOsOO3uvOb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2133063063377223904",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28065,
+          "following_count": 13207,
+          "like_count": 163106,
+          "listed_count": 56,
+          "media_count": 9048,
+          "tweet_count": 72693
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-05T09:08:14.000Z",
+        "description": "阿巴阿巴巴\n只是只笨蛋啦",
+        "id": "1290937590405726208",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2133055385875738720",
+        "name": "笨蛋阿空",
+        "pinned_tweet_id": "1454824705702039560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290937590405726208/1596618634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906051649719934976/7jAZAKIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17717,
+          "following_count": 1614,
+          "like_count": 6246,
+          "listed_count": 70,
+          "media_count": 283,
+          "tweet_count": 1426
+        },
+        "url": "",
+        "username": "asork0721",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-05T12:32:31.000Z",
+        "description": "🍑购买入口👉：https://t.co/5sJbcMsovq\n京👉店：东方情彧官方旗舰店 \n🍑店：【绮趣成人用品】\n拼👉店：东方情彧成人用品旗舰店 \n 购买或合作私",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "s.tb.cn/c.0x6azp",
+                "end": 30,
+                "expanded_url": "https://s.tb.cn/c.0x6azp",
+                "start": 7,
+                "url": "https://t.co/5sJbcMsovq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "s.tb.cn/c.0x6azp",
+                "end": 23,
+                "expanded_url": "https://s.tb.cn/c.0x6azp",
+                "start": 0,
+                "url": "https://t.co/5sJbcMsovq"
+              }
+            ]
+          }
+        },
+        "id": "1986048922272550912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132901278011547982",
+        "name": "绮趣（官方）",
+        "pinned_tweet_id": "2111044100682379737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986048922272550912/1782302129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062410197881278464/dTJIhr_p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26824,
+          "following_count": 621,
+          "like_count": 24,
+          "listed_count": 50,
+          "media_count": 296,
+          "tweet_count": 1910
+        },
+        "url": "https://t.co/5sJbcMsovq",
+        "username": "DeanWtst84156",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

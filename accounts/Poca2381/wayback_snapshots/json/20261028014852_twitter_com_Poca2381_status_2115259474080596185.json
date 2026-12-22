@@ -1,0 +1,598 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_2115168655197806592"
+      ],
+      "media_source_tweet_id": [
+        "2115168746218352943"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1490376299675721729",
+          "name": "VRChat"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899469046054924",
+          "name": "Virtual reality games"
+        }
+      }
+    ],
+    "conversation_id": "2115259474080596185",
+    "created_at": "2026-10-28T01:48:52.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T02:48:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115259474080596185"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 40,
+          "start": 29,
+          "tag": "kigurumiㅤㅤ"
+        },
+        {
+          "end": 44,
+          "start": 41,
+          "tag": "男娘"
+        },
+        {
+          "end": 52,
+          "start": 45,
+          "tag": "VRChat"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1957137540701401088",
+          "start": 3,
+          "username": "DianFen24254"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2fOzABuHIk",
+          "end": 76,
+          "expanded_url": "https://x.com/DianFen24254/status/2115168746218352943/video/1",
+          "media_key": "7_2115168655197806592",
+          "start": 53,
+          "url": "https://t.co/2fOzABuHIk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115259474080596185",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "7_2115168655197806592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115168746218352943",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DianFen24254: 国庆还有没有发过的啊 #kigurumiㅤㅤ #男娘 #VRChat https://t.co/2fOzABuHIk"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 65171,
+        "height": 1280,
+        "media_key": "7_2115168655197806592",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2115168655197806592/pu/img/42LJpU_Cwa-vpTwg.jpg",
+        "public_metrics": {
+          "view_count": 994
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2115168655197806592/pu/vid/avc1/320x568/FfRcBNQ_jSEXC58X.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2115168655197806592/pu/vid/avc1/480x852/IcMwyQraEQH1M3pC.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2115168655197806592/pu/vid/avc1/720x1280/pj4GMlIYiT5mSJiZ.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2115168655197806592/pu/pl/4twk7bcSUAMBXXf5.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2115168655197806592"
+          ],
+          "media_source_tweet_id": [
+            "2115168746218352943"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2115259474080596185",
+        "created_at": "2026-10-28T01:48:52.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:48:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115259474080596185"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 29,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "男娘"
+            },
+            {
+              "end": 52,
+              "start": 45,
+              "tag": "VRChat"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1957137540701401088",
+              "start": 3,
+              "username": "DianFen24254"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2fOzABuHIk",
+              "end": 76,
+              "expanded_url": "https://x.com/DianFen24254/status/2115168746218352943/video/1",
+              "media_key": "7_2115168655197806592",
+              "start": 53,
+              "url": "https://t.co/2fOzABuHIk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115259474080596185",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2115168655197806592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115168746218352943",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DianFen24254: 国庆还有没有发过的啊 #kigurumiㅤㅤ #男娘 #VRChat https://t.co/2fOzABuHIk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2115168655197806592"
+          ]
+        },
+        "author_id": "1957137540701401088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2115168746218352943",
+        "created_at": "2026-10-27T19:48:21.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T20:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115168746218352943"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 11,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "男娘"
+            },
+            {
+              "end": 34,
+              "start": 27,
+              "tag": "VRChat"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2fOzABuHIk",
+              "end": 58,
+              "expanded_url": "https://x.com/DianFen24254/status/2115168746218352943/video/1",
+              "media_key": "7_2115168655197806592",
+              "start": 35,
+              "url": "https://t.co/2fOzABuHIk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115168746218352943",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_2115168655197806592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 1853,
+          "like_count": 187,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "国庆还有没有发过的啊 #kigurumiㅤㅤ #男娘 #VRChat https://t.co/2fOzABuHIk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115259474080596185",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26760,
+          "following_count": 12008,
+          "like_count": 159277,
+          "listed_count": 54,
+          "media_count": 7905,
+          "tweet_count": 65412
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-17T17:49:00.000Z",
+        "description": "喜欢瑟瑟的kiger，重庆娃，欢迎娃娃扩列\n接推广娃群：1036754209",
+        "id": "1957137540701401088",
+        "is_identity_verified": false,
+        "location": "Germany",
+        "most_recent_tweet_id": "2115168746218352943",
+        "name": "小红帽",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957137540701401088/1791743770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957158760486445056/eX-r2sw1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3826,
+          "following_count": 380,
+          "like_count": 82,
+          "listed_count": 16,
+          "media_count": 76,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "DianFen24254",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

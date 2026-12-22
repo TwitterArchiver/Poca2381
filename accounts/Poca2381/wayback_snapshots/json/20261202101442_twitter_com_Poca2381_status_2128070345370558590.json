@@ -1,0 +1,759 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127698940179169280"
+      ],
+      "media_source_tweet_id": [
+        "2127699445781553562"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1404909205924966400",
+          "name": "Doki Doki Literature Club"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1311309260597329921",
+          "name": "Visual novels"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1404909205924966400",
+          "name": "Doki Doki Literature Club"
+        }
+      }
+    ],
+    "conversation_id": "2128070345370558590",
+    "created_at": "2026-12-02T10:14:42.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T11:14:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128070345370558590"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 54,
+          "start": 45,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 60,
+          "start": 55,
+          "tag": "DDLC"
+        },
+        {
+          "end": 68,
+          "start": 61,
+          "tag": "Sayori"
+        },
+        {
+          "end": 80,
+          "start": 69,
+          "tag": "ddlcsayori"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1133702772350525442",
+          "start": 3,
+          "username": "AlkaidCore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vod5FkSRF9",
+          "end": 104,
+          "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/1",
+          "media_key": "3_2127698940179169280",
+          "start": 81,
+          "url": "https://t.co/vod5FkSRF9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128070345370558590",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127698940179169280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127699445781553562",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AlkaidCore: 是禁止垂钓的吗？\n纱纱今天可是想钓到你的心呢，欸嘿嘿～\n\n#kigurumi #DDLC #Sayori #ddlcsayori https://t.co/vod5FkSRF9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2127698940179169280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYca6b5awAArQ5h.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699151555313664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbGvVawAAnhql.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699163102228480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbHaWasAAAwtO.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699365716459520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbTNJagAAPgXx.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699378282573824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbT79aMAAyDqy.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699390966251520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbUrNbwAAFulr.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699403985346561",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbVbtbYAE9aYO.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699418199810048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbWQqa4AAA7Yw.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127699433030905856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcbXH6bcAA5-iI.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127698940179169280"
+          ],
+          "media_source_tweet_id": [
+            "2127699445781553562"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          }
+        ],
+        "conversation_id": "2128070345370558590",
+        "created_at": "2026-12-02T10:14:42.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:14:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128070345370558590"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 45,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 60,
+              "start": 55,
+              "tag": "DDLC"
+            },
+            {
+              "end": 68,
+              "start": 61,
+              "tag": "Sayori"
+            },
+            {
+              "end": 80,
+              "start": 69,
+              "tag": "ddlcsayori"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1133702772350525442",
+              "start": 3,
+              "username": "AlkaidCore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 104,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/1",
+              "media_key": "3_2127698940179169280",
+              "start": 81,
+              "url": "https://t.co/vod5FkSRF9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128070345370558590",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127698940179169280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127699445781553562",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AlkaidCore: 是禁止垂钓的吗？\n纱纱今天可是想钓到你的心呢，欸嘿嘿～\n\n#kigurumi #DDLC #Sayori #ddlcsayori https://t.co/vod5FkSRF9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127698940179169280",
+            "3_2127699151555313664",
+            "3_2127699163102228480",
+            "3_2127699365716459520",
+            "3_2127699378282573824",
+            "3_2127699390966251520",
+            "3_2127699403985346561",
+            "3_2127699418199810048",
+            "3_2127699433030905856"
+          ]
+        },
+        "author_id": "1133702772350525442",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          }
+        ],
+        "conversation_id": "2127699445781553562",
+        "created_at": "2026-12-01T09:40:53.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:40:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127699445781553562"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "DDLC"
+            },
+            {
+              "end": 52,
+              "start": 45,
+              "tag": "Sayori"
+            },
+            {
+              "end": 64,
+              "start": 53,
+              "tag": "ddlcsayori"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/1",
+              "media_key": "3_2127698940179169280",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/2",
+              "media_key": "3_2127699151555313664",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/3",
+              "media_key": "3_2127699163102228480",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/4",
+              "media_key": "3_2127699365716459520",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/5",
+              "media_key": "3_2127699378282573824",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/6",
+              "media_key": "3_2127699390966251520",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/7",
+              "media_key": "3_2127699403985346561",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/8",
+              "media_key": "3_2127699418199810048",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            },
+            {
+              "display_url": "pic.x.com/vod5FkSRF9",
+              "end": 88,
+              "expanded_url": "https://x.com/AlkaidCore/status/2127699445781553562/photo/9",
+              "media_key": "3_2127699433030905856",
+              "start": 65,
+              "url": "https://t.co/vod5FkSRF9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127699445781553562",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127698940179169280"
+          },
+          {
+            "media_key": "3_2127699151555313664"
+          },
+          {
+            "media_key": "3_2127699163102228480"
+          },
+          {
+            "media_key": "3_2127699365716459520"
+          },
+          {
+            "media_key": "3_2127699378282573824"
+          },
+          {
+            "media_key": "3_2127699390966251520"
+          },
+          {
+            "media_key": "3_2127699403985346561"
+          },
+          {
+            "media_key": "3_2127699418199810048"
+          },
+          {
+            "media_key": "3_2127699433030905856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 2746,
+          "like_count": 249,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "是禁止垂钓的吗？\n纱纱今天可是想钓到你的心呢，欸嘿嘿～\n\n#kigurumi #DDLC #Sayori #ddlcsayori https://t.co/vod5FkSRF9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128070345370558590",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27632,
+          "following_count": 12887,
+          "like_count": 162025,
+          "listed_count": 57,
+          "media_count": 8742,
+          "tweet_count": 70771
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-29T11:52:58.000Z",
+        "description": "cn 瑶光  是个 kiger！角色 Sayori（DDLC）/若叶睦（Ave Mujica）\n\n中文 / English\n\n最棒的魔法猫咪→ @Chihaya_EF",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 83,
+                "start": 72,
+                "username": "Chihaya_EF"
+              }
+            ]
+          }
+        },
+        "id": "1133702772350525442",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127731660234035376",
+        "name": "星海瑶光",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133702772350525442/1780914225",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082760678373478400/SeQ8KTaj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 567,
+          "following_count": 770,
+          "like_count": 4343,
+          "listed_count": 4,
+          "media_count": 19,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "AlkaidCore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

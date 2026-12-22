@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126119307117731841"
+      ],
+      "media_source_tweet_id": [
+        "2126119341053841409"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1884286926779191296",
+          "name": "DeepSeek"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2126150018231136753",
+    "created_at": "2026-11-27T03:04:00.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T04:04:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126150018231136753"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 23,
+          "tag": "奶龙"
+        },
+        {
+          "end": 36,
+          "start": 27,
+          "tag": "DeepSeek"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1929536282004443136",
+          "start": 3,
+          "username": "misaka_14377"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x0ZY7aGBtb",
+          "end": 60,
+          "expanded_url": "https://x.com/misaka_14377/status/2126119341053841409/video/1",
+          "media_key": "13_2126119307117731841",
+          "start": 37,
+          "url": "https://t.co/x0ZY7aGBtb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126150018231136753",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2126119307117731841"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126119341053841409",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @misaka_14377: 奶鲸大笑\n#奶龙\n#DeepSeek https://t.co/x0ZY7aGBtb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7987,
+        "height": 1280,
+        "media_key": "13_2126119307117731841",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126119307117731841/img/dmjsoSiC3dHjv0_O.jpg",
+        "public_metrics": {
+          "view_count": 91
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126119307117731841/vid/avc1/320x568/ztevjNLbg80ciRWj.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126119307117731841/vid/avc1/480x852/Z1z2irR7lgfzGXLz.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126119307117731841/vid/avc1/720x1280/K-WZVAXGVcJP9E9L.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126119307117731841/pl/Q4b9dsjoD4xi6QPt.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126119307117731841"
+          ],
+          "media_source_tweet_id": [
+            "2126119341053841409"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1884286926779191296",
+              "name": "DeepSeek"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2126150018231136753",
+        "created_at": "2026-11-27T03:04:00.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126150018231136753"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "奶龙"
+            },
+            {
+              "end": 36,
+              "start": 27,
+              "tag": "DeepSeek"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1929536282004443136",
+              "start": 3,
+              "username": "misaka_14377"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x0ZY7aGBtb",
+              "end": 60,
+              "expanded_url": "https://x.com/misaka_14377/status/2126119341053841409/video/1",
+              "media_key": "13_2126119307117731841",
+              "start": 37,
+              "url": "https://t.co/x0ZY7aGBtb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126150018231136753",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126119307117731841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126119341053841409",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @misaka_14377: 奶鲸大笑\n#奶龙\n#DeepSeek https://t.co/x0ZY7aGBtb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126119307117731841"
+          ]
+        },
+        "author_id": "1929536282004443136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1884286926779191296",
+              "name": "DeepSeek"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2126119341053841409",
+        "created_at": "2026-11-27T01:02:06.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:02:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126119341053841409"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 5,
+              "tag": "奶龙"
+            },
+            {
+              "end": 18,
+              "start": 9,
+              "tag": "DeepSeek"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x0ZY7aGBtb",
+              "end": 42,
+              "expanded_url": "https://x.com/misaka_14377/status/2126119341053841409/video/1",
+              "media_key": "13_2126119307117731841",
+              "start": 19,
+              "url": "https://t.co/x0ZY7aGBtb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126119341053841409",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126119307117731841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 309,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "奶鲸大笑\n#奶龙\n#DeepSeek https://t.co/x0ZY7aGBtb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2126150031879344638",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27514,
+          "following_count": 12612,
+          "like_count": 161211,
+          "listed_count": 58,
+          "media_count": 8620,
+          "tweet_count": 69369
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-02T13:51:37.000Z",
+        "description": "kiger 刻晴/荧/neuro（制作中）/DeepSeek娘（制作中）\n学地理吗？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "114514.com",
+                "end": 23,
+                "expanded_url": "http://www.114514.com",
+                "start": 0,
+                "url": "https://t.co/B2iCjipLE9"
+              }
+            ]
+          }
+        },
+        "id": "1929536282004443136",
+        "is_identity_verified": false,
+        "location": "虚假之天",
+        "most_recent_tweet_id": "2126142051532370056",
+        "name": "丹霞²",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929536282004443136/1774618298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037513224191639552/0HKmCLik_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1248,
+          "following_count": 572,
+          "like_count": 5219,
+          "listed_count": 9,
+          "media_count": 335,
+          "tweet_count": 2764
+        },
+        "url": "https://t.co/B2iCjipLE9",
+        "username": "misaka_14377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

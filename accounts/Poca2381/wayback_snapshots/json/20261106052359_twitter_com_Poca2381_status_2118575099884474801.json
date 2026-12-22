@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118433751520948224",
+        "3_2118433798019010560"
+      ],
+      "media_source_tweet_id": [
+        "2118433804838912473",
+        "2118433804838912473"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2118575099884474801",
+    "created_at": "2026-11-06T05:23:59.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:23:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118575099884474801"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 31,
+          "tag": "zentai"
+        },
+        {
+          "end": 48,
+          "start": 39,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1916306692880666625",
+          "start": 3,
+          "username": "luYuanChun7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nx5y08tObI",
+          "end": 72,
+          "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+          "media_key": "13_2118433751520948224",
+          "start": 49,
+          "url": "https://t.co/nx5y08tObI"
+        },
+        {
+          "display_url": "pic.x.com/nx5y08tObI",
+          "end": 72,
+          "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+          "media_key": "3_2118433798019010560",
+          "start": 49,
+          "url": "https://t.co/nx5y08tObI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118575099884474801",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2118433751520948224"
+      },
+      {
+        "media_key": "3_2118433798019010560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118433804838912473",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @luYuanChun7: 摸唧唧好舒服\n(p2有大🐷\n#zentai #kigurumi https://t.co/nx5y08tObI"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19611,
+        "height": 1280,
+        "media_key": "13_2118433751520948224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118433751520948224/img/parqZxR_CT-X1tw2.jpg",
+        "public_metrics": {
+          "view_count": 727
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118433751520948224/vid/avc1/320x568/7SpNKH-Wt7pLwI2F.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118433751520948224/vid/avc1/480x852/v80H9-BC21EMmQre.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118433751520948224/vid/avc1/720x1280/QLvIKtkxb3kXEkui.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118433751520948224/pl/nhCRWRiC2hQDxqYZ.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118433798019010560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYwULsa0AAp5al.jpg",
+        "width": 887
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118433751520948224",
+            "3_2118433798019010560"
+          ],
+          "media_source_tweet_id": [
+            "2118433804838912473",
+            "2118433804838912473"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2118575099884474801",
+        "created_at": "2026-11-06T05:23:59.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:23:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118575099884474801"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 31,
+              "tag": "zentai"
+            },
+            {
+              "end": 48,
+              "start": 39,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1916306692880666625",
+              "start": 3,
+              "username": "luYuanChun7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nx5y08tObI",
+              "end": 72,
+              "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+              "media_key": "13_2118433751520948224",
+              "start": 49,
+              "url": "https://t.co/nx5y08tObI"
+            },
+            {
+              "display_url": "pic.x.com/nx5y08tObI",
+              "end": 72,
+              "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+              "media_key": "3_2118433798019010560",
+              "start": 49,
+              "url": "https://t.co/nx5y08tObI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118575099884474801",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2118433751520948224"
+          },
+          {
+            "media_key": "3_2118433798019010560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118433804838912473",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @luYuanChun7: 摸唧唧好舒服\n(p2有大🐷\n#zentai #kigurumi https://t.co/nx5y08tObI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118433751520948224",
+            "3_2118433798019010560"
+          ]
+        },
+        "author_id": "1916306692880666625",
+        "conversation_id": "2118433804838912473",
+        "created_at": "2026-11-05T20:02:32.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:02:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118433804838912473"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "zentai"
+            },
+            {
+              "end": 31,
+              "start": 22,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nx5y08tObI",
+              "end": 55,
+              "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+              "media_key": "13_2118433751520948224",
+              "start": 32,
+              "url": "https://t.co/nx5y08tObI"
+            },
+            {
+              "display_url": "pic.x.com/nx5y08tObI",
+              "end": 55,
+              "expanded_url": "https://x.com/luYuanChun7/status/2118433804838912473/video/1",
+              "media_key": "3_2118433798019010560",
+              "start": 32,
+              "url": "https://t.co/nx5y08tObI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118433804838912473",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2118433751520948224"
+          },
+          {
+            "media_key": "3_2118433798019010560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 1204,
+          "like_count": 134,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "摸唧唧好舒服\n(p2有大🐷\n#zentai #kigurumi https://t.co/nx5y08tObI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2118575099884474801",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27071,
+          "following_count": 12231,
+          "like_count": 160007,
+          "listed_count": 56,
+          "media_count": 8147,
+          "tweet_count": 66884
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-27T01:43:46.000Z",
+        "description": "发点非正式内容。\n事某位不知名清水的里号(确信\n超级变娃低手\n各种涩涩都很想玩，全包感官剥夺suki❤️",
+        "id": "1916306692880666625",
+        "is_identity_verified": false,
+        "location": "Guangzhou",
+        "most_recent_tweet_id": "2118433804838912473",
+        "name": "纯七二号机~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916306692880666625/1745754189",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081140306670690304/V6b4i0TE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4198,
+          "following_count": 1160,
+          "like_count": 1427,
+          "listed_count": 23,
+          "media_count": 55,
+          "tweet_count": 184
+        },
+        "url": "",
+        "username": "luYuanChun7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

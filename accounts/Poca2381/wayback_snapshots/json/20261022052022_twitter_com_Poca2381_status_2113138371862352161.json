@@ -1,0 +1,518 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112968071770189826"
+      ],
+      "media_source_tweet_id": [
+        "2112968074802659717"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1104125539877412864",
+          "name": "Miku Hatsune"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2113138371862352161",
+    "created_at": "2026-10-22T05:20:22.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T06:20:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113138371862352161"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 21,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 37,
+          "start": 32,
+          "tag": "Miku"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "初音ミク"
+        },
+        {
+          "end": 51,
+          "start": 46,
+          "tag": "着ぐるみ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1810515046109458432",
+          "start": 3,
+          "username": "Xitai141"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IZnSMx2mpq",
+          "end": 75,
+          "expanded_url": "https://x.com/Xitai141/status/2112968074802659717/photo/1",
+          "media_key": "3_2112968071770189826",
+          "start": 52,
+          "url": "https://t.co/IZnSMx2mpq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113138371862352161",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112968071770189826"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112968074802659717",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xitai141: 兄弟，是尼康\n#kigurumi \n#Miku \n#初音ミク \n#着ぐるみ https://t.co/IZnSMx2mpq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1365,
+        "media_key": "3_2112968071770189826",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVLFRCuasAIkP74.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112968071770189826"
+          ],
+          "media_source_tweet_id": [
+            "2112968074802659717"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2113138371862352161",
+        "created_at": "2026-10-22T05:20:22.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:20:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113138371862352161"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 21,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "Miku"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "初音ミク"
+            },
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "着ぐるみ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1810515046109458432",
+              "start": 3,
+              "username": "Xitai141"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IZnSMx2mpq",
+              "end": 75,
+              "expanded_url": "https://x.com/Xitai141/status/2112968074802659717/photo/1",
+              "media_key": "3_2112968071770189826",
+              "start": 52,
+              "url": "https://t.co/IZnSMx2mpq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113138371862352161",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112968071770189826"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112968074802659717",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xitai141: 兄弟，是尼康\n#kigurumi \n#Miku \n#初音ミク \n#着ぐるみ https://t.co/IZnSMx2mpq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112968071770189826"
+          ]
+        },
+        "author_id": "1810515046109458432",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1104125539877412864",
+              "name": "Miku Hatsune"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2112968074802659717",
+        "created_at": "2026-10-21T18:03:40.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T19:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112968074802659717"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 7,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 23,
+              "start": 18,
+              "tag": "Miku"
+            },
+            {
+              "end": 30,
+              "start": 25,
+              "tag": "初音ミク"
+            },
+            {
+              "end": 37,
+              "start": 32,
+              "tag": "着ぐるみ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IZnSMx2mpq",
+              "end": 61,
+              "expanded_url": "https://x.com/Xitai141/status/2112968074802659717/photo/1",
+              "media_key": "3_2112968071770189826",
+              "start": 38,
+              "url": "https://t.co/IZnSMx2mpq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112968074802659717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112968071770189826"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 1100,
+          "like_count": 96,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟，是尼康\n#kigurumi \n#Miku \n#初音ミク \n#着ぐるみ https://t.co/IZnSMx2mpq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2113138371862352161",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26592,
+          "following_count": 11933,
+          "like_count": 159109,
+          "listed_count": 54,
+          "media_count": 7774,
+          "tweet_count": 64689
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-09T03:23:34.000Z",
+        "description": "𝓜𝓪𝔂 𝔂𝓸𝓾 𝓰𝓻𝓸𝔀 𝓼𝓪𝓿𝓮𝓵𝔂 𝓪𝓷𝓭 𝓼𝓱𝓲𝓷𝓮 𝓪𝓽 𝓵𝓪𝓼𝓽. \n“愿你野蛮生长，最终璀璨生光.”",
+        "id": "1810515046109458432",
+        "is_identity_verified": false,
+        "location": "葱小窝",
+        "most_recent_tweet_id": "2112968074802659717",
+        "name": "熙太☕【葱】",
+        "pinned_tweet_id": "2083393469767393633",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1810515046109458432/1789577376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100265858052534272/JnX4znUf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2002,
+          "following_count": 1081,
+          "like_count": 10208,
+          "listed_count": 11,
+          "media_count": 92,
+          "tweet_count": 450
+        },
+        "url": "",
+        "username": "Xitai141",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

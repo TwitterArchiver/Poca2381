@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118048650584596480"
+      ],
+      "media_source_tweet_id": [
+        "2118048673800265847"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2118340153748144337",
+    "created_at": "2026-11-05T13:50:24.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:50:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118340153748144337"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 49,
+          "start": 40,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1649303152674623488",
+          "start": 3,
+          "username": "aLIEzzzma"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/X8WOpVeiM2",
+          "end": 73,
+          "expanded_url": "https://x.com/aLIEzzzma/status/2118048673800265847/video/1",
+          "media_key": "13_2118048650584596480",
+          "start": 50,
+          "url": "https://t.co/X8WOpVeiM2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118340153748144337",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118048650584596480"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118048673800265847",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aLIEzzzma: 其实这身衣服背面比正面更戳我，没拍到背可惜了（）\n#kigurumi https://t.co/X8WOpVeiM2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6470,
+        "height": 1280,
+        "media_key": "13_2118048650584596480",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118048650584596480/img/OHjvKxjxFKbONAF6.jpg",
+        "public_metrics": {
+          "view_count": 167
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118048650584596480/vid/avc1/320x568/262frKZoisko39W3.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118048650584596480/vid/avc1/480x852/oQMxZxes85MVft6L.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118048650584596480/vid/avc1/720x1280/r2fcErazUYlPi9yt.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118048650584596480/pl/WE56eJ9H2RrfVdbt.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118048650584596480"
+          ],
+          "media_source_tweet_id": [
+            "2118048673800265847"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2118340153748144337",
+        "created_at": "2026-11-05T13:50:24.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:50:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118340153748144337"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 40,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1649303152674623488",
+              "start": 3,
+              "username": "aLIEzzzma"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X8WOpVeiM2",
+              "end": 73,
+              "expanded_url": "https://x.com/aLIEzzzma/status/2118048673800265847/video/1",
+              "media_key": "13_2118048650584596480",
+              "start": 50,
+              "url": "https://t.co/X8WOpVeiM2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118340153748144337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118048650584596480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118048673800265847",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aLIEzzzma: 其实这身衣服背面比正面更戳我，没拍到背可惜了（）\n#kigurumi https://t.co/X8WOpVeiM2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118048650584596480"
+          ]
+        },
+        "author_id": "1649303152674623488",
+        "conversation_id": "2118048673800265847",
+        "created_at": "2026-11-04T18:32:09.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T19:32:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118048673800265847"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 25,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X8WOpVeiM2",
+              "end": 58,
+              "expanded_url": "https://x.com/aLIEzzzma/status/2118048673800265847/video/1",
+              "media_key": "13_2118048650584596480",
+              "start": 35,
+              "url": "https://t.co/X8WOpVeiM2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118048673800265847",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118048650584596480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 570,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "其实这身衣服背面比正面更戳我，没拍到背可惜了（）\n#kigurumi https://t.co/X8WOpVeiM2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2118340153748144337",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27062,
+          "following_count": 12227,
+          "like_count": 159972,
+          "listed_count": 56,
+          "media_count": 8133,
+          "tweet_count": 66824
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-21T06:45:11.000Z",
+        "description": "萌新kiger‖角色：初音未来（收自白奈歆）‖等待梦梦和久远寺有珠的头壳制作ing‖不时出没随缘发图‖不清水但是不会涩涩（×）",
+        "id": "1649303152674623488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118048673800265847",
+        "name": "星を追う人Δ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649303152674623488/1793183280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115391713879408640/mFKbViLJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 276,
+          "like_count": 11,
+          "listed_count": 2,
+          "media_count": 2,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "aLIEzzzma",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

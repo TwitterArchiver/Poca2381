@@ -1,0 +1,519 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119599863134568449"
+      ],
+      "media_source_tweet_id": [
+        "2119599868352360490"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2119853658565406900",
+    "created_at": "2026-11-09T18:04:31.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T19:04:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119853658565406900"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 39,
+          "tag": "男娘"
+        },
+        {
+          "end": 51,
+          "start": 43,
+          "tag": "cosplay"
+        },
+        {
+          "end": 60,
+          "start": 52,
+          "tag": "男娘coser"
+        },
+        {
+          "end": 67,
+          "start": 61,
+          "tag": "超かぐや姫"
+        },
+        {
+          "end": 73,
+          "start": 68,
+          "tag": "駒沢乃依"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2044888746336616448",
+          "start": 3,
+          "username": "huajiangkig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VH8BS776K5",
+          "end": 97,
+          "expanded_url": "https://x.com/huajiangkig/status/2119599868352360490/photo/1",
+          "media_key": "3_2119599863134568449",
+          "start": 74,
+          "url": "https://t.co/VH8BS776K5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119853658565406900",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2119599863134568449"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119599868352360490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huajiangkig: 今天星期一\n推友返工又返校\n偷偷发扫照😋\n\n#男娘 #cosplay #男娘coser #超かぐや姫 #駒沢乃依 https://t.co/VH8BS776K5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1279,
+        "media_key": "3_2119599863134568449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpU2GwaQAEs0JP.jpg",
+        "width": 1702
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119599863134568449"
+          ],
+          "media_source_tweet_id": [
+            "2119599868352360490"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2119853658565406900",
+        "created_at": "2026-11-09T18:04:31.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:04:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119853658565406900"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 39,
+              "tag": "男娘"
+            },
+            {
+              "end": 51,
+              "start": 43,
+              "tag": "cosplay"
+            },
+            {
+              "end": 60,
+              "start": 52,
+              "tag": "男娘coser"
+            },
+            {
+              "end": 67,
+              "start": 61,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "駒沢乃依"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2044888746336616448",
+              "start": 3,
+              "username": "huajiangkig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VH8BS776K5",
+              "end": 97,
+              "expanded_url": "https://x.com/huajiangkig/status/2119599868352360490/photo/1",
+              "media_key": "3_2119599863134568449",
+              "start": 74,
+              "url": "https://t.co/VH8BS776K5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119853658565406900",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119599863134568449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119599868352360490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huajiangkig: 今天星期一\n推友返工又返校\n偷偷发扫照😋\n\n#男娘 #cosplay #男娘coser #超かぐや姫 #駒沢乃依 https://t.co/VH8BS776K5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119599863134568449"
+          ]
+        },
+        "author_id": "2044888746336616448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2119599868352360490",
+        "created_at": "2026-11-09T01:16:03.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:16:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119599868352360490"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "男娘"
+            },
+            {
+              "end": 34,
+              "start": 26,
+              "tag": "cosplay"
+            },
+            {
+              "end": 43,
+              "start": 35,
+              "tag": "男娘coser"
+            },
+            {
+              "end": 50,
+              "start": 44,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 56,
+              "start": 51,
+              "tag": "駒沢乃依"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VH8BS776K5",
+              "end": 80,
+              "expanded_url": "https://x.com/huajiangkig/status/2119599868352360490/photo/1",
+              "media_key": "3_2119599863134568449",
+              "start": 57,
+              "url": "https://t.co/VH8BS776K5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119599868352360490",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119599863134568449"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 835,
+          "like_count": 75,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "今天星期一\n推友返工又返校\n偷偷发扫照😋\n\n#男娘 #cosplay #男娘coser #超かぐや姫 #駒沢乃依 https://t.co/VH8BS776K5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2119853671903326474",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27177,
+          "following_count": 12279,
+          "like_count": 160180,
+          "listed_count": 56,
+          "media_count": 8254,
+          "tweet_count": 67277
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T21:20:54.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "gamesense.pub",
+                "end": 23,
+                "expanded_url": "http://gamesense.pub",
+                "start": 0,
+                "url": "https://t.co/EC691sQuLA"
+              }
+            ]
+          }
+        },
+        "id": "2044888746336616448",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2119809815019184178",
+        "name": "花酱",
+        "pinned_tweet_id": "2118564047876681979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044888746336616448/1793956699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118634071161221120/vKo-dczs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 220,
+          "like_count": 423,
+          "listed_count": 3,
+          "media_count": 10,
+          "tweet_count": 100
+        },
+        "url": "https://t.co/EC691sQuLA",
+        "username": "huajiangkig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

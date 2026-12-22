@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      }
+    ],
+    "conversation_id": "2132481513283629367",
+    "created_at": "2026-12-14T14:23:07.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T15:23:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132481513283629367"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2115709277281398784",
+          "start": 3,
+          "username": "MengHanQos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132481513283629367",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 226
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132332251870274002",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MengHanQos: 好像记得听过子非鱼老师的音声\n这一条视频倒是把我想说的都讲了呢\n简单说就是我讨厌小鸡巴\n滚的越远越好\n就像你们男生不喜欢一些身材不好的女生什么一样\n不要双标\n就是喜欢 BBC 怎么了\n就是讨厌小鸡巴怎么了\n还不让说嘛？\n真的是🤏🖕\n♠️♠️♠️…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 740902,
+        "height": 1080,
+        "media_key": "13_2132302464246521856",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132302464246521856/img/cPYjSUvYWVHbIlw2.jpg",
+        "public_metrics": {
+          "view_count": 32401
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132302464246521856/pl/nvHs5d65wv5b5nob.m3u8"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132302464246521856/vid/avc1/720x720/zbTyvDjDmoHgAJDl.mp4"
+          },
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132302464246521856/vid/avc1/320x320/9kBVa1GKgYUVie_5.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132302464246521856/vid/avc1/1080x1080/ZwNpOvB2sjRK8mum.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132302464246521856/vid/avc1/540x540/EhkofLVYUEJ73qwy.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2132481513283629367",
+        "created_at": "2026-12-14T14:23:07.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:23:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132481513283629367"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2115709277281398784",
+              "start": 3,
+              "username": "MengHanQos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132481513283629367",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 226
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132332251870274002",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MengHanQos: 好像记得听过子非鱼老师的音声\n这一条视频倒是把我想说的都讲了呢\n简单说就是我讨厌小鸡巴\n滚的越远越好\n就像你们男生不喜欢一些身材不好的女生什么一样\n不要双标\n就是喜欢 BBC 怎么了\n就是讨厌小鸡巴怎么了\n还不让说嘛？\n真的是🤏🖕\n♠️♠️♠️…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132302464246521856"
+          ]
+        },
+        "author_id": "2115709277281398784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2132332251870274002",
+        "created_at": "2026-12-14T04:30:00.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132332251870274002"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cgcRYZfES3",
+              "end": 146,
+              "expanded_url": "https://x.com/MengHanQos/status/2132332251870274002/video/1",
+              "media_key": "13_2132302464246521856",
+              "start": 123,
+              "url": "https://t.co/cgcRYZfES3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132332251870274002",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2132302464246521856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1154,
+          "impression_count": 54433,
+          "like_count": 2432,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 226
+        },
+        "reply_settings": "everyone",
+        "text": "好像记得听过子非鱼老师的音声\n这一条视频倒是把我想说的都讲了呢\n简单说就是我讨厌小鸡巴\n滚的越远越好\n就像你们男生不喜欢一些身材不好的女生什么一样\n不要双标\n就是喜欢 BBC 怎么了\n就是讨厌小鸡巴怎么了\n还不让说嘛？\n真的是🤏🖕\n♠️♠️♠️ https://t.co/cgcRYZfES3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2132481513283629367",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28023,
+          "following_count": 13142,
+          "like_count": 162951,
+          "listed_count": 55,
+          "media_count": 9015,
+          "tweet_count": 72484
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-29T07:37:14.000Z",
+        "description": "喜欢BBC ♠️♠️♠️\n互联网该溜子 种付位坚定支持者\n好闺闺@csgo667  \n帖子内容来自网络侵权请联系删帖（由于部分无水印的视频或图片的获取不来自于原作者账户所以无法标明出处提前为原作者致歉）搬运自原作者会标明出处\n小号@Menghanbbc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 32,
+                "username": "csgo667"
+              },
+              {
+                "end": 126,
+                "start": 115,
+                "username": "Menghanbbc"
+              }
+            ]
+          }
+        },
+        "id": "2115709277281398784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132469296869802019",
+        "name": "♠️梦寒♠️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115709277281398784/1796714084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129844009631956992/9macJ3i-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56692,
+          "following_count": 440,
+          "like_count": 2451,
+          "listed_count": 91,
+          "media_count": 609,
+          "tweet_count": 2090
+        },
+        "url": "",
+        "username": "MengHanQos",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

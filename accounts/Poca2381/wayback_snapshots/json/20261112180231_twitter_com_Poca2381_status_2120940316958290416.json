@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2120656704392089812",
+    "created_at": "2026-11-12T18:02:31.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T19:02:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120940316958290416"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1332477587399053313",
+          "start": 0,
+          "username": "SpencerHakimian"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120940316958290416",
+    "in_reply_to_user_id": "1332477587399053313",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120656704392089812",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SpencerHakimian 确实"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2120656704392089812",
+        "created_at": "2026-11-12T18:02:31.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T19:02:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120940316958290416"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1332477587399053313",
+              "start": 0,
+              "username": "SpencerHakimian"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120940316958290416",
+        "in_reply_to_user_id": "1332477587399053313",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120656704392089812",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SpencerHakimian 确实"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1332477587399053313",
+        "conversation_id": "2120656704392089812",
+        "created_at": "2026-11-11T23:15:32.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:15:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120656704392089812"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/psbassguide/st…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/psbassguide/status/2120189048950051112",
+              "start": 34,
+              "url": "https://t.co/jSVItkRvAS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120656704392089812",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1670,
+          "impression_count": 1387019,
+          "like_count": 12752,
+          "quote_count": 84,
+          "reply_count": 474,
+          "retweet_count": 667
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120189048950051112",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Chinese twitter is fucking insane https://t.co/jSVItkRvAS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2120940316958290416",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27207,
+          "following_count": 12321,
+          "like_count": 160318,
+          "listed_count": 57,
+          "media_count": 8325,
+          "tweet_count": 67530
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-28T00:13:14.000Z",
+        "description": "The Craziest Stories On The Internet, Every Day\nFounder Of Tolou Capital Management",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/spencerhakimia…",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/spencerhakimian1",
+                "start": 0,
+                "url": "https://t.co/PiAVyks2Ys"
+              }
+            ]
+          }
+        },
+        "id": "1332477587399053313",
+        "is_identity_verified": false,
+        "location": "New York, New York",
+        "most_recent_tweet_id": "2120934564290056282",
+        "name": "Spencer Hakimian",
+        "pinned_tweet_id": "2117040442202345695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1332477587399053313/1606523585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1710794919781031936/3Vvsb6QN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 233495,
+          "following_count": 14,
+          "like_count": 845,
+          "listed_count": 2592,
+          "media_count": 22930,
+          "tweet_count": 194275
+        },
+        "url": "https://t.co/PiAVyks2Ys",
+        "username": "SpencerHakimian",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

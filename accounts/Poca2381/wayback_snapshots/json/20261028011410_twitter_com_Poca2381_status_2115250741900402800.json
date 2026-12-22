@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114958195521380352"
+      ],
+      "media_source_tweet_id": [
+        "2114958255860650144"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2115250741900402800",
+    "created_at": "2026-10-28T01:14:10.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T02:14:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115250741900402800"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 24,
+          "tag": "後藤ひとり"
+        },
+        {
+          "end": 36,
+          "start": 31,
+          "tag": "喜多郁代"
+        },
+        {
+          "end": 41,
+          "start": 37,
+          "tag": "ぼ喜多"
+        },
+        {
+          "end": 47,
+          "start": 42,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 57,
+          "start": 48,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 70,
+          "start": 60,
+          "tag": "ぼっち·ざ·ろっく"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1515135189793402882",
+          "start": 3,
+          "username": "yuanfeibai3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZpLsC5UhLb",
+          "end": 94,
+          "expanded_url": "https://x.com/yuanfeibai3/status/2114958255860650144/video/1",
+          "media_key": "13_2114958195521380352",
+          "start": 71,
+          "url": "https://t.co/ZpLsC5UhLb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115250741900402800",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2114958195521380352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114958255860650144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuanfeibai3: 饱饱爱你🥰🥰\n#後藤ひとり #喜多郁代 #ぼ喜多\n#着ぐるみ #kigurumi  \n#ぼっち·ざ·ろっく https://t.co/ZpLsC5UhLb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31167,
+        "height": 1280,
+        "media_key": "13_2114958195521380352",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114958195521380352/img/AaGPQNQ0eJx69vst.jpg",
+        "public_metrics": {
+          "view_count": 1749
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114958195521380352/vid/avc1/320x568/4izwoEE-ZS5Ym0Mx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114958195521380352/vid/avc1/480x852/cwnQ8DGJxupxCP-5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114958195521380352/vid/avc1/720x1280/--S--Woz8GZwU6Hs.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114958195521380352/pl/mSlIp9l7j1YRQZVL.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114958195521380352"
+          ],
+          "media_source_tweet_id": [
+            "2114958255860650144"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115250741900402800",
+        "created_at": "2026-10-28T01:14:10.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:14:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115250741900402800"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 24,
+              "tag": "後藤ひとり"
+            },
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "喜多郁代"
+            },
+            {
+              "end": 41,
+              "start": 37,
+              "tag": "ぼ喜多"
+            },
+            {
+              "end": 47,
+              "start": 42,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 57,
+              "start": 48,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 70,
+              "start": 60,
+              "tag": "ぼっち·ざ·ろっく"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1515135189793402882",
+              "start": 3,
+              "username": "yuanfeibai3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZpLsC5UhLb",
+              "end": 94,
+              "expanded_url": "https://x.com/yuanfeibai3/status/2114958255860650144/video/1",
+              "media_key": "13_2114958195521380352",
+              "start": 71,
+              "url": "https://t.co/ZpLsC5UhLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115250741900402800",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114958195521380352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114958255860650144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuanfeibai3: 饱饱爱你🥰🥰\n#後藤ひとり #喜多郁代 #ぼ喜多\n#着ぐるみ #kigurumi  \n#ぼっち·ざ·ろっく https://t.co/ZpLsC5UhLb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114958195521380352"
+          ]
+        },
+        "author_id": "1515135189793402882",
+        "conversation_id": "2114958255860650144",
+        "created_at": "2026-10-27T05:51:56.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:51:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114958255860650144"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 7,
+              "tag": "後藤ひとり"
+            },
+            {
+              "end": 19,
+              "start": 14,
+              "tag": "喜多郁代"
+            },
+            {
+              "end": 24,
+              "start": 20,
+              "tag": "ぼ喜多"
+            },
+            {
+              "end": 30,
+              "start": 25,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 40,
+              "start": 31,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 53,
+              "start": 43,
+              "tag": "ぼっち·ざ·ろっく"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZpLsC5UhLb",
+              "end": 77,
+              "expanded_url": "https://x.com/yuanfeibai3/status/2114958255860650144/video/1",
+              "media_key": "13_2114958195521380352",
+              "start": 54,
+              "url": "https://t.co/ZpLsC5UhLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114958255860650144",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114958195521380352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 3811,
+          "like_count": 280,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "饱饱爱你🥰🥰\n#後藤ひとり #喜多郁代 #ぼ喜多\n#着ぐるみ #kigurumi  \n#ぼっち·ざ·ろっく https://t.co/ZpLsC5UhLb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115250741900402800",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26758,
+          "following_count": 12004,
+          "like_count": 159240,
+          "listed_count": 54,
+          "media_count": 7902,
+          "tweet_count": 65367
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-16T01:09:24.000Z",
+        "description": "嘛目前是个萌新kiger）目前目标是出k让看见的人感到开心）正在出的角色是东海帝皇 ）还有喜多郁代😘网络才是我的家）电子能量体非白）但我还是希望能认识多点好人！是特摄佬机战批音游低手（）❤️ @gtang_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 96,
+                "username": "gtang_"
+              }
+            ]
+          }
+        },
+        "id": "1515135189793402882",
+        "is_identity_verified": false,
+        "location": "中山",
+        "most_recent_tweet_id": "2115122681406525471",
+        "name": "Bocchi源☆非☆白Kita",
+        "pinned_tweet_id": "2095210628558553513",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1515135189793402882/1704124691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085100850368987136/2mMv3e-h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3155,
+          "following_count": 3192,
+          "like_count": 34749,
+          "listed_count": 19,
+          "media_count": 491,
+          "tweet_count": 14333
+        },
+        "url": "",
+        "username": "yuanfeibai3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

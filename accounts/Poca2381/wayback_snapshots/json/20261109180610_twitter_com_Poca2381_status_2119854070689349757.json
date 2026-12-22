@@ -1,0 +1,434 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119766930525757440",
+        "3_2119766940759801856"
+      ],
+      "media_source_tweet_id": [
+        "2119766948586381338",
+        "2119766948586381338"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1624925732722864129",
+          "name": "Temu"
+        }
+      }
+    ],
+    "conversation_id": "2119854070689349757",
+    "created_at": "2026-11-09T18:06:10.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T19:06:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119854070689349757"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 49,
+          "start": 44,
+          "tag": "東雲絵名"
+        },
+        {
+          "end": 59,
+          "start": 50,
+          "tag": "prsk_cos"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2066252944375472129",
+          "start": 3,
+          "username": "DouZhuanTT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/L3IYPJzBxa",
+          "end": 83,
+          "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+          "media_key": "3_2119766930525757440",
+          "start": 60,
+          "url": "https://t.co/L3IYPJzBxa"
+        },
+        {
+          "display_url": "pic.x.com/L3IYPJzBxa",
+          "end": 83,
+          "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+          "media_key": "3_2119766940759801856",
+          "start": 60,
+          "url": "https://t.co/L3IYPJzBxa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119854070689349757",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119766930525757440"
+      },
+      {
+        "media_key": "3_2119766940759801856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119766948586381338",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DouZhuanTT: 这个temu上买的便宜货外套版型很诡异穿着像一个老奶奶\n#東雲絵名 #prsk_cos https://t.co/L3IYPJzBxa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2119766930525757440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrsytSboAAJLb6.jpg",
+        "width": 2304
+      },
+      {
+        "height": 2764,
+        "media_key": "3_2119766940759801856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrszTaawAApwqC.jpg",
+        "width": 1554
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119766930525757440",
+            "3_2119766940759801856"
+          ],
+          "media_source_tweet_id": [
+            "2119766948586381338",
+            "2119766948586381338"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1624925732722864129",
+              "name": "Temu"
+            }
+          }
+        ],
+        "conversation_id": "2119854070689349757",
+        "created_at": "2026-11-09T18:06:10.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119854070689349757"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 44,
+              "tag": "東雲絵名"
+            },
+            {
+              "end": 59,
+              "start": 50,
+              "tag": "prsk_cos"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2066252944375472129",
+              "start": 3,
+              "username": "DouZhuanTT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L3IYPJzBxa",
+              "end": 83,
+              "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+              "media_key": "3_2119766930525757440",
+              "start": 60,
+              "url": "https://t.co/L3IYPJzBxa"
+            },
+            {
+              "display_url": "pic.x.com/L3IYPJzBxa",
+              "end": 83,
+              "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+              "media_key": "3_2119766940759801856",
+              "start": 60,
+              "url": "https://t.co/L3IYPJzBxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119854070689349757",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119766930525757440"
+          },
+          {
+            "media_key": "3_2119766940759801856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119766948586381338",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DouZhuanTT: 这个temu上买的便宜货外套版型很诡异穿着像一个老奶奶\n#東雲絵名 #prsk_cos https://t.co/L3IYPJzBxa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119766930525757440",
+            "3_2119766940759801856"
+          ]
+        },
+        "author_id": "2066252944375472129",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1624925732722864129",
+              "name": "Temu"
+            }
+          }
+        ],
+        "conversation_id": "2119766948586381338",
+        "created_at": "2026-11-09T12:19:58.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T13:19:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119766948586381338"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "東雲絵名"
+            },
+            {
+              "end": 43,
+              "start": 34,
+              "tag": "prsk_cos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L3IYPJzBxa",
+              "end": 67,
+              "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+              "media_key": "3_2119766930525757440",
+              "start": 44,
+              "url": "https://t.co/L3IYPJzBxa"
+            },
+            {
+              "display_url": "pic.x.com/L3IYPJzBxa",
+              "end": 67,
+              "expanded_url": "https://x.com/DouZhuanTT/status/2119766948586381338/photo/1",
+              "media_key": "3_2119766940759801856",
+              "start": 44,
+              "url": "https://t.co/L3IYPJzBxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119766948586381338",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119766930525757440"
+          },
+          {
+            "media_key": "3_2119766940759801856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1053,
+          "like_count": 52,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "这个temu上买的便宜货外套版型很诡异穿着像一个老奶奶\n#東雲絵名 #prsk_cos https://t.co/L3IYPJzBxa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2119854083645534674",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27177,
+          "following_count": 12280,
+          "like_count": 160185,
+          "listed_count": 56,
+          "media_count": 8254,
+          "tweet_count": 67282
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-14T20:16:30.000Z",
+        "description": "兜转/棠韶‖低学历社畜‖男的‖20↑‖瑞希推し‖🐧:1466424752 我的画不私改私截的话可随意转载 不可ai使用",
+        "id": "2066252944375472129",
+        "is_identity_verified": false,
+        "location": "無人的sekai",
+        "most_recent_tweet_id": "2119832163923484685",
+        "name": "兜转",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066252944375472129/1781657677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119774549852229633/Ho-jvqxW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 137,
+          "like_count": 849,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 332
+        },
+        "url": "",
+        "username": "DouZhuanTT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

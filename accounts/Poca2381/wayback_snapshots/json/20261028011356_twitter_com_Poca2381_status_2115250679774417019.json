@@ -1,0 +1,508 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115138256107081728",
+        "3_2115138270015406080",
+        "13_2115138319051112448"
+      ],
+      "media_source_tweet_id": [
+        "2115138477344031088",
+        "2115138477344031088",
+        "2115138477344031088"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115250679774417019",
+    "created_at": "2026-10-28T01:13:56.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T02:13:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115250679774417019"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 29,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 50,
+          "start": 45,
+          "tag": "伪装拘束"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1524641121334353920",
+          "start": 3,
+          "username": "xiaxiazhuangle1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ur31nmEeO3",
+          "end": 74,
+          "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+          "media_key": "3_2115138256107081728",
+          "start": 51,
+          "url": "https://t.co/Ur31nmEeO3"
+        },
+        {
+          "display_url": "pic.x.com/Ur31nmEeO3",
+          "end": 74,
+          "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+          "media_key": "3_2115138270015406080",
+          "start": 51,
+          "url": "https://t.co/Ur31nmEeO3"
+        },
+        {
+          "display_url": "pic.x.com/Ur31nmEeO3",
+          "end": 74,
+          "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+          "media_key": "13_2115138319051112448",
+          "start": 51,
+          "url": "https://t.co/Ur31nmEeO3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115250679774417019",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115138256107081728"
+      },
+      {
+        "media_key": "3_2115138270015406080"
+      },
+      {
+        "media_key": "13_2115138319051112448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115138477344031088",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaxiazhuangle1: 出门遛弯的广～\n#kigurumi #着ぐるみ #伪装拘束 https://t.co/Ur31nmEeO3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2115138256107081728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVp7CZYaEAA8qxb.jpg",
+        "width": 2250
+      },
+      {
+        "height": 3118,
+        "media_key": "3_2115138270015406080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVp7DNMaQAAiR6h.jpg",
+        "width": 2163
+      },
+      {
+        "duration_ms": 107044,
+        "height": 1280,
+        "media_key": "13_2115138319051112448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115138319051112448/img/qCNZTQ0DIetAZwBY.jpg",
+        "public_metrics": {
+          "view_count": 166
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115138319051112448/vid/avc1/320x568/bd74gsbP7UTYOHYp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115138319051112448/vid/avc1/480x852/sFgRm6gX3QYAmPU_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115138319051112448/vid/avc1/720x1280/8pJYyrt01nd8npSJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115138319051112448/pl/ndK0XQBZ1YgTQ-lr.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115138256107081728",
+            "3_2115138270015406080",
+            "13_2115138319051112448"
+          ],
+          "media_source_tweet_id": [
+            "2115138477344031088",
+            "2115138477344031088",
+            "2115138477344031088"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115250679774417019",
+        "created_at": "2026-10-28T01:13:56.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T02:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115250679774417019"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 50,
+              "start": 45,
+              "tag": "伪装拘束"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1524641121334353920",
+              "start": 3,
+              "username": "xiaxiazhuangle1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 74,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "3_2115138256107081728",
+              "start": 51,
+              "url": "https://t.co/Ur31nmEeO3"
+            },
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 74,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "3_2115138270015406080",
+              "start": 51,
+              "url": "https://t.co/Ur31nmEeO3"
+            },
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 74,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "13_2115138319051112448",
+              "start": 51,
+              "url": "https://t.co/Ur31nmEeO3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115250679774417019",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115138256107081728"
+          },
+          {
+            "media_key": "3_2115138270015406080"
+          },
+          {
+            "media_key": "13_2115138319051112448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115138477344031088",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaxiazhuangle1: 出门遛弯的广～\n#kigurumi #着ぐるみ #伪装拘束 https://t.co/Ur31nmEeO3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115138256107081728",
+            "3_2115138270015406080",
+            "13_2115138319051112448"
+          ]
+        },
+        "author_id": "1524641121334353920",
+        "conversation_id": "2115138477344031088",
+        "created_at": "2026-10-27T17:48:05.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:48:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115138477344031088"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 8,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 23,
+              "start": 18,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 29,
+              "start": 24,
+              "tag": "伪装拘束"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 53,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "3_2115138256107081728",
+              "start": 30,
+              "url": "https://t.co/Ur31nmEeO3"
+            },
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 53,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "3_2115138270015406080",
+              "start": 30,
+              "url": "https://t.co/Ur31nmEeO3"
+            },
+            {
+              "display_url": "pic.x.com/Ur31nmEeO3",
+              "end": 53,
+              "expanded_url": "https://x.com/xiaxiazhuangle1/status/2115138477344031088/video/1",
+              "media_key": "13_2115138319051112448",
+              "start": 30,
+              "url": "https://t.co/Ur31nmEeO3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115138477344031088",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115138256107081728"
+          },
+          {
+            "media_key": "3_2115138270015406080"
+          },
+          {
+            "media_key": "13_2115138319051112448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 1702,
+          "like_count": 120,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "出门遛弯的广～\n#kigurumi #着ぐるみ #伪装拘束 https://t.co/Ur31nmEeO3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115250679774417019",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26758,
+          "following_count": 12004,
+          "like_count": 159236,
+          "listed_count": 54,
+          "media_count": 7902,
+          "tweet_count": 65363
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-12T06:42:33.000Z",
+        "description": "我是……底边kiger\n内网同名",
+        "id": "1524641121334353920",
+        "is_identity_verified": false,
+        "location": "America",
+        "most_recent_tweet_id": "2115138477344031088",
+        "name": "共振导体",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1524641121334353920/1783522302",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057783771613782016/gUqPXnmS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5015,
+          "following_count": 898,
+          "like_count": 143,
+          "listed_count": 17,
+          "media_count": 84,
+          "tweet_count": 169
+        },
+        "url": "",
+        "username": "xiaxiazhuangle1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

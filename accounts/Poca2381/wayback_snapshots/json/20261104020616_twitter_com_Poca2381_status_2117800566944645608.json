@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117579393703047168"
+      ],
+      "media_source_tweet_id": [
+        "2117579399453376556"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247288073542463488",
+          "name": "Virtual YouTubers"
+        }
+      }
+    ],
+    "conversation_id": "2117800566944645608",
+    "created_at": "2026-11-04T02:06:16.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T03:06:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117800566944645608"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 20,
+          "tag": "まつりある"
+        },
+        {
+          "end": 33,
+          "start": 27,
+          "tag": "夏色まつり"
+        },
+        {
+          "end": 39,
+          "start": 34,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 56,
+          "start": 40,
+          "tag": "natsuiromatsuri"
+        },
+        {
+          "end": 66,
+          "start": 57,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1599426732020633600",
+          "start": 3,
+          "username": "takanashiao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/L4DaHo4Zns",
+          "end": 90,
+          "expanded_url": "https://x.com/takanashiao/status/2117579399453376556/photo/1",
+          "media_key": "3_2117579393703047168",
+          "start": 67,
+          "url": "https://t.co/L4DaHo4Zns"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117800566944645608",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2117579393703047168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117579399453376556",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @takanashiao: 🏮🤳\n#まつりある #夏色まつり #着ぐるみ\n#natsuiromatsuri #kigurumi https://t.co/L4DaHo4Zns"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1921,
+        "media_key": "3_2117579393703047168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMnPTlbcAAIAm-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117579393703047168"
+          ],
+          "media_source_tweet_id": [
+            "2117579399453376556"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2117800566944645608",
+        "created_at": "2026-11-04T02:06:16.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:06:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117800566944645608"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 20,
+              "tag": "まつりある"
+            },
+            {
+              "end": 33,
+              "start": 27,
+              "tag": "夏色まつり"
+            },
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 56,
+              "start": 40,
+              "tag": "natsuiromatsuri"
+            },
+            {
+              "end": 66,
+              "start": 57,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1599426732020633600",
+              "start": 3,
+              "username": "takanashiao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L4DaHo4Zns",
+              "end": 90,
+              "expanded_url": "https://x.com/takanashiao/status/2117579399453376556/photo/1",
+              "media_key": "3_2117579393703047168",
+              "start": 67,
+              "url": "https://t.co/L4DaHo4Zns"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117800566944645608",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117579393703047168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117579399453376556",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @takanashiao: 🏮🤳\n#まつりある #夏色まつり #着ぐるみ\n#natsuiromatsuri #kigurumi https://t.co/L4DaHo4Zns"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117579393703047168"
+          ]
+        },
+        "author_id": "1599426732020633600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2117579399453376556",
+        "created_at": "2026-11-03T11:27:26.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:27:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117579399453376556"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 3,
+              "tag": "まつりある"
+            },
+            {
+              "end": 16,
+              "start": 10,
+              "tag": "夏色まつり"
+            },
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 39,
+              "start": 23,
+              "tag": "natsuiromatsuri"
+            },
+            {
+              "end": 49,
+              "start": 40,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L4DaHo4Zns",
+              "end": 73,
+              "expanded_url": "https://x.com/takanashiao/status/2117579399453376556/photo/1",
+              "media_key": "3_2117579393703047168",
+              "start": 50,
+              "url": "https://t.co/L4DaHo4Zns"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117579399453376556",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117579393703047168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 765,
+          "like_count": 68,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "🏮🤳\n#まつりある #夏色まつり #着ぐるみ\n#natsuiromatsuri #kigurumi https://t.co/L4DaHo4Zns"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2117800566944645608",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27024,
+          "following_count": 12184,
+          "like_count": 159809,
+          "listed_count": 55,
+          "media_count": 8097,
+          "tweet_count": 66593
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-04T15:34:03.000Z",
+        "description": "ᴋɪɢᴇʀ  | @takanashiao ᴏɴ ɪɴꜱᴛᴀɢʀᴀᴍ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "takanashiao"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/takanashiao/",
+                "end": 23,
+                "expanded_url": "http://lit.link/takanashiao/",
+                "start": 0,
+                "url": "https://t.co/6yshcQ0TuF"
+              }
+            ]
+          }
+        },
+        "id": "1599426732020633600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117704702679003571",
+        "name": "あお",
+        "pinned_tweet_id": "2046882887321243702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599426732020633600/1734238770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002406180300468227/AikbYB9q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1112,
+          "following_count": 717,
+          "like_count": 4049,
+          "listed_count": 12,
+          "media_count": 152,
+          "tweet_count": 1954
+        },
+        "url": "https://t.co/6yshcQ0TuF",
+        "username": "takanashiao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

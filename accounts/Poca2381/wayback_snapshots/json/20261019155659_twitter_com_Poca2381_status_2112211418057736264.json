@@ -1,0 +1,638 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2089190914740912128",
+        "3_2089190914711543809"
+      ],
+      "media_source_tweet_id": [
+        "2089190919828546022",
+        "2089190919828546022"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1370143648776523779",
+          "name": "Arcaea"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1359647921210159105",
+          "name": "Rhythm games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1370143648776523779",
+          "name": "Arcaea"
+        }
+      }
+    ],
+    "conversation_id": "2112211418057736264",
+    "created_at": "2026-10-19T15:56:59.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T16:56:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112211418057736264"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 44,
+          "start": 36,
+          "tag": "cosplay"
+        },
+        {
+          "end": 52,
+          "start": 45,
+          "tag": "arcaea"
+        },
+        {
+          "end": 62,
+          "start": 53,
+          "tag": "tairitsu"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1928064821918060550",
+          "start": 3,
+          "username": "karunecalcium96"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x3Jeb3tIlI",
+          "end": 86,
+          "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+          "media_key": "3_2089190914740912128",
+          "start": 63,
+          "url": "https://t.co/x3Jeb3tIlI"
+        },
+        {
+          "display_url": "pic.x.com/x3Jeb3tIlI",
+          "end": 86,
+          "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+          "media_key": "3_2089190914711543809",
+          "start": 63,
+          "url": "https://t.co/x3Jeb3tIlI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112211418057736264",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2089190914740912128"
+      },
+      {
+        "media_key": "3_2089190914711543809"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089190919828546022",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @karunecalcium96: 求求你們了點個讚吧QAQQQ\n#cosplay #arcaea #tairitsu https://t.co/x3Jeb3tIlI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2089190914740912128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP5MEWUbAAAboFh.jpg",
+        "width": 789
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2089190914711543809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP5MEWNa4AEnLzB.jpg",
+        "width": 687
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089190914740912128",
+            "3_2089190914711543809"
+          ],
+          "media_source_tweet_id": [
+            "2089190919828546022",
+            "2089190919828546022"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          }
+        ],
+        "conversation_id": "2112211418057736264",
+        "created_at": "2026-10-19T15:56:59.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:56:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112211418057736264"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 44,
+              "start": 36,
+              "tag": "cosplay"
+            },
+            {
+              "end": 52,
+              "start": 45,
+              "tag": "arcaea"
+            },
+            {
+              "end": 62,
+              "start": 53,
+              "tag": "tairitsu"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1928064821918060550",
+              "start": 3,
+              "username": "karunecalcium96"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x3Jeb3tIlI",
+              "end": 86,
+              "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+              "media_key": "3_2089190914740912128",
+              "start": 63,
+              "url": "https://t.co/x3Jeb3tIlI"
+            },
+            {
+              "display_url": "pic.x.com/x3Jeb3tIlI",
+              "end": 86,
+              "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+              "media_key": "3_2089190914711543809",
+              "start": 63,
+              "url": "https://t.co/x3Jeb3tIlI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112211418057736264",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2089190914740912128"
+          },
+          {
+            "media_key": "3_2089190914711543809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089190919828546022",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @karunecalcium96: 求求你們了點個讚吧QAQQQ\n#cosplay #arcaea #tairitsu https://t.co/x3Jeb3tIlI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2089190914740912128",
+            "3_2089190914711543809"
+          ]
+        },
+        "author_id": "1928064821918060550",
+        "community_id": "1701917464140152891",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1359647921210159105",
+              "name": "Rhythm games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370143648776523779",
+              "name": "Arcaea"
+            }
+          }
+        ],
+        "conversation_id": "2089190919828546022",
+        "created_at": "2026-08-17T03:21:45.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T04:21:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2089190919828546022"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 15,
+              "tag": "cosplay"
+            },
+            {
+              "end": 31,
+              "start": 24,
+              "tag": "arcaea"
+            },
+            {
+              "end": 41,
+              "start": 32,
+              "tag": "tairitsu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x3Jeb3tIlI",
+              "end": 65,
+              "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+              "media_key": "3_2089190914740912128",
+              "start": 42,
+              "url": "https://t.co/x3Jeb3tIlI"
+            },
+            {
+              "display_url": "pic.x.com/x3Jeb3tIlI",
+              "end": 65,
+              "expanded_url": "https://x.com/karunecalcium96/status/2089190919828546022/photo/1",
+              "media_key": "3_2089190914711543809",
+              "start": 42,
+              "url": "https://t.co/x3Jeb3tIlI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089190919828546022",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2089190914740912128"
+          },
+          {
+            "media_key": "3_2089190914711543809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1119,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "求求你們了點個讚吧QAQQQ\n#cosplay #arcaea #tairitsu https://t.co/x3Jeb3tIlI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2112211427411058711",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26529,
+          "following_count": 11848,
+          "like_count": 158817,
+          "listed_count": 54,
+          "media_count": 7733,
+          "tweet_count": 64284
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T12:24:23.000Z",
+        "description": "HK 來看小男娘的uwu 也會發一些maimai或者幹話  #男娘 #femboy",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 33,
+                "start": 30,
+                "tag": "男娘"
+              },
+              {
+                "end": 41,
+                "start": 34,
+                "tag": "femboy"
+              }
+            ]
+          }
+        },
+        "id": "1928064821918060550",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2112182680762925553",
+        "name": "膠時林",
+        "pinned_tweet_id": "2089190919828546022",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928064821918060550/1756884327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058243341557587968/TpcVXXUk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 171,
+          "like_count": 5065,
+          "listed_count": 1,
+          "media_count": 151,
+          "tweet_count": 853
+        },
+        "url": "",
+        "username": "karunecalcium96",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

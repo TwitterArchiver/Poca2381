@@ -1,0 +1,564 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125510776362545152"
+      ],
+      "media_source_tweet_id": [
+        "2125510783975219410"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2125514375469597083",
+    "created_at": "2026-11-25T08:58:11.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T09:58:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125514375469597083"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 51,
+          "tag": "日野森雫"
+        },
+        {
+          "end": 60,
+          "start": 57,
+          "tag": "街拍"
+        },
+        {
+          "end": 69,
+          "start": 61,
+          "tag": "cosplay"
+        },
+        {
+          "end": 79,
+          "start": 70,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 93,
+          "start": 80,
+          "tag": "moremorejump"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1733963032160854016",
+          "start": 3,
+          "username": "DARKSTUDIOHK"
+        },
+        {
+          "end": 48,
+          "id": "1712792106572644352",
+          "start": 35,
+          "username": "yukine_hkkig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AH1kIGb9VM",
+          "end": 117,
+          "expanded_url": "https://x.com/DARKSTUDIOHK/status/2125510783975219410/photo/1",
+          "media_key": "3_2125510776362545152",
+          "start": 94,
+          "url": "https://t.co/AH1kIGb9VM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125514375469597083",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125510776362545152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125510783975219410",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DARKSTUDIOHK: 請你食雞髀，趁熱食啊～\n\n📷 ： @yukine_hkkig \n\n#日野森雫 #街拍 #cosplay #kigurumi #moremorejump https://t.co/AH1kIGb9VM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125510776362545152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9UyidasAAh1Si.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125510776362545152"
+          ],
+          "media_source_tweet_id": [
+            "2125510783975219410"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2125514375469597083",
+        "created_at": "2026-11-25T08:58:11.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:58:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125514375469597083"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 51,
+              "tag": "日野森雫"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "街拍"
+            },
+            {
+              "end": 69,
+              "start": 61,
+              "tag": "cosplay"
+            },
+            {
+              "end": 79,
+              "start": 70,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 93,
+              "start": 80,
+              "tag": "moremorejump"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1733963032160854016",
+              "start": 3,
+              "username": "DARKSTUDIOHK"
+            },
+            {
+              "end": 48,
+              "id": "1712792106572644352",
+              "start": 35,
+              "username": "yukine_hkkig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AH1kIGb9VM",
+              "end": 117,
+              "expanded_url": "https://x.com/DARKSTUDIOHK/status/2125510783975219410/photo/1",
+              "media_key": "3_2125510776362545152",
+              "start": 94,
+              "url": "https://t.co/AH1kIGb9VM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125514375469597083",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125510776362545152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125510783975219410",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DARKSTUDIOHK: 請你食雞髀，趁熱食啊～\n\n📷 ： @yukine_hkkig \n\n#日野森雫 #街拍 #cosplay #kigurumi #moremorejump https://t.co/AH1kIGb9VM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125510776362545152"
+          ]
+        },
+        "author_id": "1733963032160854016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2125510783975219410",
+        "created_at": "2026-11-25T08:43:55.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:43:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125510783975219410"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 33,
+              "tag": "日野森雫"
+            },
+            {
+              "end": 42,
+              "start": 39,
+              "tag": "街拍"
+            },
+            {
+              "end": 51,
+              "start": 43,
+              "tag": "cosplay"
+            },
+            {
+              "end": 61,
+              "start": 52,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 75,
+              "start": 62,
+              "tag": "moremorejump"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1712792106572644352",
+              "start": 17,
+              "username": "yukine_hkkig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AH1kIGb9VM",
+              "end": 99,
+              "expanded_url": "https://x.com/DARKSTUDIOHK/status/2125510783975219410/photo/1",
+              "media_key": "3_2125510776362545152",
+              "start": 76,
+              "url": "https://t.co/AH1kIGb9VM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125510783975219410",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125510776362545152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 106,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "請你食雞髀，趁熱食啊～\n\n📷 ： @yukine_hkkig \n\n#日野森雫 #街拍 #cosplay #kigurumi #moremorejump https://t.co/AH1kIGb9VM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125514375469597083",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27494,
+          "following_count": 12544,
+          "like_count": 160923,
+          "listed_count": 58,
+          "media_count": 8586,
+          "tweet_count": 68942
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-10T21:33:14.000Z",
+        "description": "DEAD",
+        "id": "1733963032160854016",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2125510783975219410",
+        "name": "K.S.",
+        "pinned_tweet_id": "2088182380326772812",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733963032160854016/1786724450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094749170951491584/O3I44lH5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2396,
+          "following_count": 367,
+          "like_count": 2314,
+          "listed_count": 21,
+          "media_count": 242,
+          "tweet_count": 2197
+        },
+        "url": "",
+        "username": "DARKSTUDIOHK",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-13T11:29:23.000Z",
+        "description": "來自香港🇭🇰的Kiger，偶爾會去其他地方的活動，最喜愛初音ミク，會不定時出現在event上(*≧∀≦*) DM📩 yukinehkkig@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/hatsunemiku_kig",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/hatsunemiku_kig",
+                "start": 0,
+                "url": "https://t.co/GPYcotVSaG"
+              }
+            ]
+          }
+        },
+        "id": "1712792106572644352",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125258138270290130",
+        "name": "雪音",
+        "pinned_tweet_id": "1896542971069419780",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1712792106572644352/1736579115",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799640807101935616/4maD5Pvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5923,
+          "following_count": 672,
+          "like_count": 12721,
+          "listed_count": 30,
+          "media_count": 1586,
+          "tweet_count": 9394
+        },
+        "url": "https://t.co/GPYcotVSaG",
+        "username": "yukine_hkkig",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

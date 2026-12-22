@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2133055385875738720",
+    "created_at": "2026-12-16T04:54:33.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T05:54:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133063206327423025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1290937590405726208",
+          "start": 0,
+          "username": "asork0721"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133063206327423025",
+    "in_reply_to_user_id": "1290937590405726208",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133055385875738720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@asork0721 可爱捏"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12004,
+        "height": 2880,
+        "media_key": "13_2133055223702892544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133055223702892544/img/I5tCqBZioDdLxfV_.jpg",
+        "public_metrics": {
+          "view_count": 88
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133055223702892544/vid/avc1/320x426/e7Lu51FulhWSuzcc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133055223702892544/vid/avc1/480x640/xhBqCoddCVhvozgn.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133055223702892544/vid/avc1/720x960/A3CjA5Q_2DafNrtQ.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133055223702892544/pl/18NZMTw6FBAhCpC2.m3u8?tag=14"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2133055385875738720",
+        "created_at": "2026-12-16T04:54:33.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:54:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133063206327423025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1290937590405726208",
+              "start": 0,
+              "username": "asork0721"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133063206327423025",
+        "in_reply_to_user_id": "1290937590405726208",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133055385875738720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@asork0721 可爱捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133055223702892544"
+          ]
+        },
+        "author_id": "1290937590405726208",
+        "conversation_id": "2133055385875738720",
+        "created_at": "2026-12-16T04:23:28.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133055385875738720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BKRBKMQI6Q",
+              "end": 49,
+              "expanded_url": "https://x.com/asork0721/status/2133055385875738720/video/1",
+              "media_key": "13_2133055223702892544",
+              "start": 26,
+              "url": "https://t.co/BKRBKMQI6Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133055385875738720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133055223702892544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 415,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "不知道发什么随便乱发一点低质小视频看看我还活着没有 https://t.co/BKRBKMQI6Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2133063221737332911",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28065,
+          "following_count": 13207,
+          "like_count": 163110,
+          "listed_count": 56,
+          "media_count": 9048,
+          "tweet_count": 72698
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-05T09:08:14.000Z",
+        "description": "阿巴阿巴巴\n只是只笨蛋啦",
+        "id": "1290937590405726208",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2133055385875738720",
+        "name": "笨蛋阿空",
+        "pinned_tweet_id": "1454824705702039560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290937590405726208/1596618634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906051649719934976/7jAZAKIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17717,
+          "following_count": 1614,
+          "like_count": 6246,
+          "listed_count": 70,
+          "media_count": 283,
+          "tweet_count": 1426
+        },
+        "url": "",
+        "username": "asork0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

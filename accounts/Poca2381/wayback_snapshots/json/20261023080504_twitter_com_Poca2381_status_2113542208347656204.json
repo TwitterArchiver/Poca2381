@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113539522030174208"
+      ],
+      "media_source_tweet_id": [
+        "2113539531672867014"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2113542208347656204",
+    "created_at": "2026-10-23T08:05:04.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:05:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113542208347656204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1730901022179262464",
+          "start": 3,
+          "username": "GuFengQwQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/90G6oekY7P",
+          "end": 46,
+          "expanded_url": "https://x.com/GuFengQwQ/status/2113539531672867014/photo/1",
+          "media_key": "3_2113539522030174208",
+          "start": 23,
+          "url": "https://t.co/90G6oekY7P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113542208347656204",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113539522030174208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113539531672867014",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GuFengQwQ: ＝隐形炸弹（？ https://t.co/90G6oekY7P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113539522030174208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTM_01bgAAKtbE.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113539522030174208"
+          ],
+          "media_source_tweet_id": [
+            "2113539531672867014"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2113542208347656204",
+        "created_at": "2026-10-23T08:05:04.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:05:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113542208347656204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1730901022179262464",
+              "start": 3,
+              "username": "GuFengQwQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/90G6oekY7P",
+              "end": 46,
+              "expanded_url": "https://x.com/GuFengQwQ/status/2113539531672867014/photo/1",
+              "media_key": "3_2113539522030174208",
+              "start": 23,
+              "url": "https://t.co/90G6oekY7P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113542208347656204",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113539522030174208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113539531672867014",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GuFengQwQ: ＝隐形炸弹（？ https://t.co/90G6oekY7P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113539522030174208"
+          ]
+        },
+        "author_id": "1730901022179262464",
+        "conversation_id": "2113539531672867014",
+        "created_at": "2026-10-23T07:54:26.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:54:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113539531672867014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/90G6oekY7P",
+              "end": 31,
+              "expanded_url": "https://x.com/GuFengQwQ/status/2113539531672867014/photo/1",
+              "media_key": "3_2113539522030174208",
+              "start": 8,
+              "url": "https://t.co/90G6oekY7P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113539531672867014",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113539522030174208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "＝隐形炸弹（？ https://t.co/90G6oekY7P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2113542220330778969",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26628,
+          "following_count": 11958,
+          "like_count": 159283,
+          "listed_count": 54,
+          "media_count": 7807,
+          "tweet_count": 64925
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-02T10:46:00.000Z",
+        "description": "萌新kiger \n随机掉落日常owo\n免责声明：性别男，取向女，不会创作任何色情内容/清水，不鉴证",
+        "id": "1730901022179262464",
+        "is_identity_verified": false,
+        "location": "arcaea",
+        "most_recent_tweet_id": "2113541683686375465",
+        "name": "笨比小枫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1730901022179262464/1737748860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1865433492764655616/zte6e3Kf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1250,
+          "following_count": 641,
+          "like_count": 8991,
+          "listed_count": 10,
+          "media_count": 164,
+          "tweet_count": 2163
+        },
+        "url": "",
+        "username": "GuFengQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

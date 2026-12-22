@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2096152206202503168"
+      ],
+      "media_source_tweet_id": [
+        "2096152274384965647"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2124512003750494501",
+    "created_at": "2026-11-22T14:35:07.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:35:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124512003750494501"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1102902157106241541",
+          "start": 3,
+          "username": "QUQU_kigg"
+        },
+        {
+          "end": 42,
+          "id": "791598447400882176",
+          "start": 26,
+          "username": "ug1ryMc1nph3PoC"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PdPQBi90uX",
+          "end": 66,
+          "expanded_url": "https://x.com/QUQU_kigg/status/2096152274384965647/video/1",
+          "media_key": "13_2096152206202503168",
+          "start": 43,
+          "url": "https://t.co/PdPQBi90uX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124512003750494501",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2096152206202503168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096152274384965647",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QUQU_kigg: 🈶坏蛋，呜呜呜\n坏人：@ug1ryMc1nph3PoC https://t.co/PdPQBi90uX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20360,
+        "height": 1280,
+        "media_key": "13_2096152206202503168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2096152206202503168/img/73mXz9A-nn_6A0pe.jpg",
+        "public_metrics": {
+          "view_count": 81748
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2096152206202503168/vid/avc1/320x568/-Qfj7BAQ9A2C9sI5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2096152206202503168/vid/avc1/480x852/VUf2uesVpGEVjv-H.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2096152206202503168/vid/avc1/720x1280/SOBmIWm1GsHu0pd-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2096152206202503168/pl/iSTdPvccYDauNIwf.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2096152206202503168"
+          ],
+          "media_source_tweet_id": [
+            "2096152274384965647"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2124512003750494501",
+        "created_at": "2026-11-22T14:35:07.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124512003750494501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1102902157106241541",
+              "start": 3,
+              "username": "QUQU_kigg"
+            },
+            {
+              "end": 42,
+              "id": "791598447400882176",
+              "start": 26,
+              "username": "ug1ryMc1nph3PoC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PdPQBi90uX",
+              "end": 66,
+              "expanded_url": "https://x.com/QUQU_kigg/status/2096152274384965647/video/1",
+              "media_key": "13_2096152206202503168",
+              "start": 43,
+              "url": "https://t.co/PdPQBi90uX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124512003750494501",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2096152206202503168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096152274384965647",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QUQU_kigg: 🈶坏蛋，呜呜呜\n坏人：@ug1ryMc1nph3PoC https://t.co/PdPQBi90uX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2096152206202503168"
+          ]
+        },
+        "author_id": "1102902157106241541",
+        "conversation_id": "2096152274384965647",
+        "created_at": "2026-09-05T08:23:41.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-05T09:23:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096152274384965647"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 27,
+              "id": "791598447400882176",
+              "start": 11,
+              "username": "ug1ryMc1nph3PoC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PdPQBi90uX",
+              "end": 51,
+              "expanded_url": "https://x.com/QUQU_kigg/status/2096152274384965647/video/1",
+              "media_key": "13_2096152206202503168",
+              "start": 28,
+              "url": "https://t.co/PdPQBi90uX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096152274384965647",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2096152206202503168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 858,
+          "impression_count": 138457,
+          "like_count": 1924,
+          "quote_count": 4,
+          "reply_count": 40,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "🈶坏蛋，呜呜呜\n坏人：@ug1ryMc1nph3PoC https://t.co/PdPQBi90uX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2124512003750494501",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27357,
+          "following_count": 12438,
+          "like_count": 160649,
+          "listed_count": 58,
+          "media_count": 8527,
+          "tweet_count": 68501
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-05T12:02:19.000Z",
+        "description": "摄影萌新，角色是优菈和空银子，咖啡续命☕☕，得闲喝茶🍵🍵，变娃怎么变的来着，忘记了",
+        "id": "1102902157106241541",
+        "is_identity_verified": false,
+        "location": "Kowloon City District",
+        "most_recent_tweet_id": "2115329671114199479",
+        "name": "咖啡☕屈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1102902157106241541/1775033224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890335939635081217/gqzjmsw6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2362,
+          "following_count": 1593,
+          "like_count": 2113,
+          "listed_count": 14,
+          "media_count": 86,
+          "tweet_count": 330
+        },
+        "url": "",
+        "username": "QUQU_kigg",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-27T11:12:31.000Z",
+        "description": "短腿废宅/无情瑟图点赞bot/好康正片转发bot/七咕噜米互fo bot/营业懒狗/无情表情包bot\n\n👇点击《帖子》欣赏精选娃照\n点击《媒体》一键鉴定推主成分👇\n点击《关注》一键同化信息流    ☝",
+        "id": "791598447400882176",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124172177985745304",
+        "name": "堡堡🍔",
+        "pinned_tweet_id": "2103042161344491851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/791598447400882176/1704081695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1640868161787666432/K17Zscdi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2276,
+          "following_count": 3579,
+          "like_count": 41567,
+          "listed_count": 15,
+          "media_count": 264,
+          "tweet_count": 16198
+        },
+        "url": "",
+        "username": "ug1ryMc1nph3PoC",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

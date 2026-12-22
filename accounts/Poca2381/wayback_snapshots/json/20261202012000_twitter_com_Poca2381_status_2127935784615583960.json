@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127750628445425664"
+      ],
+      "media_source_tweet_id": [
+        "2127750640093020372"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2127935784615583960",
+    "created_at": "2026-12-02T01:20:00.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T02:20:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127935784615583960"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1529658600649539584",
+          "start": 3,
+          "username": "DrSunan2022422"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IRGgGDUPUr",
+          "end": 70,
+          "expanded_url": "https://x.com/DrSunan2022422/status/2127750640093020372/photo/1",
+          "media_key": "3_2127750628445425664",
+          "start": 47,
+          "url": "https://t.co/IRGgGDUPUr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127935784615583960",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127750628445425664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127750640093020372",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @DrSunan2022422: 操你妈的麦麦怎么现在出的双层吉士堡还没老子半个奶子大 https://t.co/IRGgGDUPUr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127750628445425664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdJ7FsakAAjE2h.jpg",
+        "width": 1401
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127750628445425664"
+          ],
+          "media_source_tweet_id": [
+            "2127750640093020372"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127935784615583960",
+        "created_at": "2026-12-02T01:20:00.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127935784615583960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1529658600649539584",
+              "start": 3,
+              "username": "DrSunan2022422"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRGgGDUPUr",
+              "end": 70,
+              "expanded_url": "https://x.com/DrSunan2022422/status/2127750640093020372/photo/1",
+              "media_key": "3_2127750628445425664",
+              "start": 47,
+              "url": "https://t.co/IRGgGDUPUr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127935784615583960",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127750628445425664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127750640093020372",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @DrSunan2022422: 操你妈的麦麦怎么现在出的双层吉士堡还没老子半个奶子大 https://t.co/IRGgGDUPUr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127750628445425664"
+          ]
+        },
+        "author_id": "1529658600649539584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127750640093020372",
+        "created_at": "2026-12-01T13:04:18.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:04:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127750640093020372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRGgGDUPUr",
+              "end": 50,
+              "expanded_url": "https://x.com/DrSunan2022422/status/2127750640093020372/photo/1",
+              "media_key": "3_2127750628445425664",
+              "start": 27,
+              "url": "https://t.co/IRGgGDUPUr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127750640093020372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127750628445425664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1640,
+          "like_count": 82,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 4
+        },
+        "reply_settings": "other",
+        "text": "操你妈的麦麦怎么现在出的双层吉士堡还没老子半个奶子大 https://t.co/IRGgGDUPUr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127935784615583960",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27625,
+          "following_count": 12869,
+          "like_count": 161926,
+          "listed_count": 57,
+          "media_count": 8735,
+          "tweet_count": 70617
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-26T03:00:24.000Z",
+        "description": "现役已过期jk/土豆地雷系中的土豆皇帝/喜欢油豆腐的神奇狐狸 | 要素过多啥都能聊 | 我还真是les（纯种ppl | 日语英语学习中 |睿智的P社玩家｜看到有趣的人会回关｜最闹麻的主任@CnDiode｜里号@DrSunan_SCP 只过熟人，会发日常照",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 93,
+                "username": "CnDiode"
+              },
+              {
+                "end": 116,
+                "start": 104,
+                "username": "DrSunan_SCP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4UuaJG8eYodjO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4UuaJG8eYodjOTRl",
+                "start": 0,
+                "url": "https://t.co/chVB6fbTQC"
+              }
+            ]
+          }
+        },
+        "id": "1529658600649539584",
+        "is_identity_verified": false,
+        "location": "SCP基金会中国分部34号站点",
+        "most_recent_tweet_id": "2127819155642761623",
+        "name": "SCP-Dr.Sunan🐾",
+        "pinned_tweet_id": "1977929373727834336",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529658600649539584/1657876570",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1530385867826556928/p_rx1WWI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4082,
+          "following_count": 1161,
+          "like_count": 79548,
+          "listed_count": 12,
+          "media_count": 426,
+          "tweet_count": 8207
+        },
+        "url": "https://t.co/chVB6fbTQC",
+        "username": "DrSunan2022422",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2109198553633685934",
+    "created_at": "2026-10-11T12:33:49.000Z",
+    "display_text_range": [
+      21,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:33:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109261186470686833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1969670166423228416",
+          "start": 0,
+          "username": "h2o2333"
+        },
+        {
+          "end": 20,
+          "id": "1873197968570077184",
+          "start": 9,
+          "username": "pulsex_top"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109261186470686833",
+    "in_reply_to_user_id": "1969670166423228416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109246997140213773",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@h2o2333 @pulsex_top 什么叫原来（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2109198553633685934",
+        "created_at": "2026-10-11T12:33:49.000Z",
+        "display_text_range": [
+          21,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109261186470686833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1969670166423228416",
+              "start": 0,
+              "username": "h2o2333"
+            },
+            {
+              "end": 20,
+              "id": "1873197968570077184",
+              "start": 9,
+              "username": "pulsex_top"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109261186470686833",
+        "in_reply_to_user_id": "1969670166423228416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109246997140213773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@h2o2333 @pulsex_top 什么叫原来（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1969670166423228416",
+        "conversation_id": "2109198553633685934",
+        "created_at": "2026-10-11T11:37:26.000Z",
+        "display_text_range": [
+          22,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:37:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109246997140213773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1280001743162609664",
+              "start": 0,
+              "username": "Poca2381"
+            },
+            {
+              "end": 21,
+              "id": "1873197968570077184",
+              "start": 10,
+              "username": "pulsex_top"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109246997140213773",
+        "in_reply_to_user_id": "1280001743162609664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109198553633685934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poca2381 @pulsex_top 你原来带把吗（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2109261199871521102",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26406,
+          "following_count": 11697,
+          "like_count": 158198,
+          "listed_count": 53,
+          "media_count": 7506,
+          "tweet_count": 63177
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-21T07:49:04.000Z",
+        "description": "Wish you were here\nsteam1278061168 加了私信说声",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/h2o16689",
+                "end": 23,
+                "expanded_url": "https://ngl.link/h2o16689",
+                "start": 0,
+                "url": "https://t.co/vLpx3AYoTA"
+              }
+            ]
+          }
+        },
+        "id": "1969670166423228416",
+        "is_identity_verified": false,
+        "location": "level 790",
+        "most_recent_tweet_id": "2109246997140213773",
+        "name": "一氧化二氢",
+        "pinned_tweet_id": "2085584792461132007",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094985055911473152/orOihCgu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 1226,
+          "like_count": 3829,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 5876
+        },
+        "url": "https://t.co/vLpx3AYoTA",
+        "username": "h2o2333",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-29T02:43:07.000Z",
+        "description": "所有产品，已申请全球外观专利！\n抄袭必起诉，不和解，不撤诉\n\n购买地址：https://t.co/3qsH47i1qR\n交流群：https://t.co/QBNQoFN6Zt\n\n寄拍，送测，欢迎私信!\n\n工作机会:https://t.co/IhYmOrB7Vv",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pulsexlab.com",
+                "end": 59,
+                "expanded_url": "https://www.pulsexlab.com/",
+                "start": 36,
+                "url": "https://t.co/3qsH47i1qR"
+              },
+              {
+                "display_url": "t.me/pulsex_top",
+                "end": 87,
+                "expanded_url": "https://t.me/pulsex_top",
+                "start": 64,
+                "url": "https://t.co/QBNQoFN6Zt"
+              },
+              {
+                "display_url": "pulsexlab.com/team-blog/join…",
+                "end": 130,
+                "expanded_url": "https://www.pulsexlab.com/team-blog/join_us.html",
+                "start": 107,
+                "url": "https://t.co/IhYmOrB7Vv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pulsexlab.com",
+                "end": 23,
+                "expanded_url": "https://www.pulsexlab.com/",
+                "start": 0,
+                "url": "https://t.co/3qsH47i1qR"
+              }
+            ]
+          }
+        },
+        "id": "1873197968570077184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109193868155703578",
+        "name": "Pulse X",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1873197968570077184/1776263960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873198032566796289/O4RrBux3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14143,
+          "following_count": 775,
+          "like_count": 644,
+          "listed_count": 45,
+          "media_count": 107,
+          "tweet_count": 925
+        },
+        "url": "https://t.co/3qsH47i1qR",
+        "username": "pulsex_top",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

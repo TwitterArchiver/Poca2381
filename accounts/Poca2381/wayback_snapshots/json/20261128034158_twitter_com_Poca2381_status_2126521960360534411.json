@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2126521960360534411",
+    "created_at": "2026-11-28T03:41:58.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T04:41:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126521960360534411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1932023264357859328",
+          "start": 3,
+          "username": "HUAmbv5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126521960360534411",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 162
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124755082508202177",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HUAmbv5: 好吧其实我很喜欢几把套子 肉便器 精盆这样的称呼…但是敢在床下这么叫我你死定了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2126521960360534411",
+        "created_at": "2026-11-28T03:41:58.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:41:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126521960360534411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1932023264357859328",
+              "start": 3,
+              "username": "HUAmbv5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126521960360534411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 162
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124755082508202177",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HUAmbv5: 好吧其实我很喜欢几把套子 肉便器 精盆这样的称呼…但是敢在床下这么叫我你死定了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932023264357859328",
+        "conversation_id": "2124755082508202177",
+        "created_at": "2026-11-23T06:41:02.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:41:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124755082508202177"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124755082508202177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 250,
+          "impression_count": 165362,
+          "like_count": 3744,
+          "quote_count": 10,
+          "reply_count": 43,
+          "retweet_count": 162
+        },
+        "reply_settings": "everyone",
+        "text": "好吧其实我很喜欢几把套子 肉便器 精盆这样的称呼…但是敢在床下这么叫我你死定了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2126521960360534411",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27523,
+          "following_count": 12665,
+          "like_count": 161329,
+          "listed_count": 58,
+          "media_count": 8642,
+          "tweet_count": 69563
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T10:33:47.000Z",
+        "description": "不约 只当这里是释放性欲的地方",
+        "id": "1932023264357859328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126509481244971437",
+        "name": "HUA",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932023264357859328/1785169269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108490573816688640/0nMJdXWP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 49,
+          "like_count": 1403,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 158
+        },
+        "url": "",
+        "username": "HUAmbv5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

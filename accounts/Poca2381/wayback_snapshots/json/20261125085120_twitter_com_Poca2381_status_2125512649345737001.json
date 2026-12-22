@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2121109345199161493",
+    "created_at": "2026-11-25T08:51:20.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T09:51:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125512649345737001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1259507449825902592",
+          "start": 0,
+          "username": "cn_2045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125512649345737001",
+    "in_reply_to_user_id": "1259507449825902592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121109345199161493",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cn_2045 抱抱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1346,
+        "media_key": "3_2121109318934380544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-xr_zawAAhbS5.jpg",
+        "width": 659
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2121109345199161493",
+        "created_at": "2026-11-25T08:51:20.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125512649345737001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1259507449825902592",
+              "start": 0,
+              "username": "cn_2045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125512649345737001",
+        "in_reply_to_user_id": "1259507449825902592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121109345199161493",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cn_2045 抱抱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121109318934380544"
+          ]
+        },
+        "author_id": "1259507449825902592",
+        "conversation_id": "2121109345199161493",
+        "created_at": "2026-11-13T05:14:10.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:14:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121109345199161493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AI7rtm5fxP",
+              "end": 33,
+              "expanded_url": "https://x.com/cn_2045/status/2121109345199161493/photo/1",
+              "media_key": "3_2121109318934380544",
+              "start": 10,
+              "url": "https://t.co/AI7rtm5fxP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121109345199161493",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121109318934380544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 601,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "要删除我早期的推文 https://t.co/AI7rtm5fxP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125512649345737001",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27494,
+          "following_count": 12539,
+          "like_count": 160905,
+          "listed_count": 58,
+          "media_count": 8585,
+          "tweet_count": 68924
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-10T15:36:09.000Z",
+        "description": "‖友好‖平权主义‖本号不讲政治除了可能评论自由亚洲‖\n恋爱是不可能的，这辈子都不可能恋爱的\n美少女@kurokosenbai2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 49,
+                "username": "kurokosenbai2"
+              }
+            ]
+          }
+        },
+        "id": "1259507449825902592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125467424195813764",
+        "name": "水月⚜",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1259507449825902592/1725531074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069507352076951552/BY2ulw3C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1990,
+          "following_count": 522,
+          "like_count": 38250,
+          "listed_count": 30,
+          "media_count": 576,
+          "tweet_count": 24471
+        },
+        "url": "",
+        "username": "cn_2045",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

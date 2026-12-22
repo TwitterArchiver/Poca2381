@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110626798837149697"
+      ],
+      "media_source_tweet_id": [
+        "2110626819598893251"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2110721416937234677",
+    "created_at": "2026-10-15T13:16:15.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T14:16:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110721416937234677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1531087822471323648",
+          "start": 3,
+          "username": "YaeTeaParty"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Zp2xPlLJpk",
+          "end": 58,
+          "expanded_url": "https://x.com/YaeTeaParty/status/2110626819598893251/video/1",
+          "media_key": "13_2110626798837149697",
+          "start": 35,
+          "url": "https://t.co/Zp2xPlLJpk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110721416937234677",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2110626798837149697"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110626819598893251",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YaeTeaParty: 你！对！就是你！乖乖过来rua咱！ https://t.co/Zp2xPlLJpk"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5732,
+        "height": 1280,
+        "media_key": "13_2110626798837149697",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110626798837149697/img/ADCFLs98Ht1zCdMX.jpg",
+        "public_metrics": {
+          "view_count": 1215
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110626798837149697/vid/avc1/320x568/xUPWj0-EOH_ePHpu.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110626798837149697/vid/avc1/480x852/pCCEnq51lOATpg1j.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110626798837149697/vid/avc1/720x1280/TJ2BKuGCAGR-CyKu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110626798837149697/pl/m5cHWtMhEDSiSnQG.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110626798837149697"
+          ],
+          "media_source_tweet_id": [
+            "2110626819598893251"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2110721416937234677",
+        "created_at": "2026-10-15T13:16:15.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T14:16:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110721416937234677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1531087822471323648",
+              "start": 3,
+              "username": "YaeTeaParty"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zp2xPlLJpk",
+              "end": 58,
+              "expanded_url": "https://x.com/YaeTeaParty/status/2110626819598893251/video/1",
+              "media_key": "13_2110626798837149697",
+              "start": 35,
+              "url": "https://t.co/Zp2xPlLJpk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110721416937234677",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110626798837149697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110626819598893251",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YaeTeaParty: 你！对！就是你！乖乖过来rua咱！ https://t.co/Zp2xPlLJpk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110626798837149697"
+          ]
+        },
+        "author_id": "1531087822471323648",
+        "conversation_id": "2110626819598893251",
+        "created_at": "2026-10-15T07:00:21.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T08:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110626819598893251"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zp2xPlLJpk",
+              "end": 41,
+              "expanded_url": "https://x.com/YaeTeaParty/status/2110626819598893251/video/1",
+              "media_key": "13_2110626798837149697",
+              "start": 18,
+              "url": "https://t.co/Zp2xPlLJpk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110626819598893251",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110626798837149697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 4201,
+          "like_count": 365,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "你！对！就是你！乖乖过来rua咱！ https://t.co/Zp2xPlLJpk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2110721427255206136",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26452,
+          "following_count": 11766,
+          "like_count": 158577,
+          "listed_count": 54,
+          "media_count": 7627,
+          "tweet_count": 63810
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-30T01:40:03.000Z",
+        "description": "嗨～这里八重崎椿，可以叫我八重，也可以叫我小椿～随你喜欢，哪个都行w是个有点奇怪xp的kiger！目前角色是爱莉希雅～会不定时更新自己的娃照，希望大家喜欢！对了现居湖北武汉w",
+        "id": "1531087822471323648",
+        "is_identity_verified": false,
+        "location": "Hubei",
+        "most_recent_tweet_id": "2110626819598893251",
+        "name": "八重崎椿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1531087822471323648/1681802497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952590602673303552/tFCosDpS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31914,
+          "following_count": 339,
+          "like_count": 1896,
+          "listed_count": 152,
+          "media_count": 287,
+          "tweet_count": 743
+        },
+        "url": "",
+        "username": "YaeTeaParty",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

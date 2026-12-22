@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116902009274335232"
+      ],
+      "media_source_tweet_id": [
+        "2116902118393315537"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2116924037830201582",
+    "created_at": "2026-11-01T16:03:15.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T17:03:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116924037830201582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1882507274956005376",
+          "start": 3,
+          "username": "pikdOvO"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/okjPc3Gh1R",
+          "end": 64,
+          "expanded_url": "https://x.com/pikdOvO/status/2116902118393315537/video/1",
+          "media_key": "13_2116902009274335232",
+          "start": 41,
+          "url": "https://t.co/okjPc3Gh1R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116924037830201582",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116902009274335232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116902118393315537",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pikdOvO: 是万圣节晚上拍的，没有糖了所以只能给路过推油飞吻一下😘 https://t.co/okjPc3Gh1R"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5666,
+        "height": 1278,
+        "media_key": "13_2116902009274335232",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116902009274335232/img/CHojpTy_KLln9szH.jpg",
+        "public_metrics": {
+          "view_count": 119
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116902009274335232/vid/avc1/320x692/DI9N87X78yv0SkzZ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116902009274335232/vid/avc1/480x1038/jiYQijI8-d6fUg2D.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116902009274335232/vid/avc1/590x1278/Qp5QzkNHnn6VAPfG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116902009274335232/pl/OW3QQ7mUkZslVP6g.m3u8"
+          }
+        ],
+        "width": 590
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116902009274335232"
+          ],
+          "media_source_tweet_id": [
+            "2116902118393315537"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2116924037830201582",
+        "created_at": "2026-11-01T16:03:15.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:03:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116924037830201582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1882507274956005376",
+              "start": 3,
+              "username": "pikdOvO"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/okjPc3Gh1R",
+              "end": 64,
+              "expanded_url": "https://x.com/pikdOvO/status/2116902118393315537/video/1",
+              "media_key": "13_2116902009274335232",
+              "start": 41,
+              "url": "https://t.co/okjPc3Gh1R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116924037830201582",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116902009274335232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116902118393315537",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pikdOvO: 是万圣节晚上拍的，没有糖了所以只能给路过推油飞吻一下😘 https://t.co/okjPc3Gh1R"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116902009274335232"
+          ]
+        },
+        "author_id": "1882507274956005376",
+        "conversation_id": "2116902118393315537",
+        "created_at": "2026-11-01T14:36:09.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:36:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116902118393315537"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/okjPc3Gh1R",
+              "end": 51,
+              "expanded_url": "https://x.com/pikdOvO/status/2116902118393315537/video/1",
+              "media_key": "13_2116902009274335232",
+              "start": 28,
+              "url": "https://t.co/okjPc3Gh1R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116902118393315537",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116902009274335232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 415,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "是万圣节晚上拍的，没有糖了所以只能给路过推油飞吻一下😘 https://t.co/okjPc3Gh1R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116924037830201582",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26973,
+          "following_count": 12107,
+          "like_count": 159522,
+          "listed_count": 55,
+          "media_count": 8035,
+          "tweet_count": 66163
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T19:14:54.000Z",
+        "description": "🇨🇳 我一直都是陕西人啊！\n假期随机刷新于西安成都重庆以及附近地区。\n老社畜，工作内容是白天当jk晚上当魔法少女，有的时候还要兼职地下偶像。\n成分：東方project/vocaloid/SEGA系街机和PC游戏。\n新人kiger，头的角色是结月缘雫，欢迎同好来找我扩列贴贴！",
+        "id": "1882507274956005376",
+        "is_identity_verified": true,
+        "location": "魔法少女指挥部",
+        "most_recent_tweet_id": "2116903748966756487",
+        "name": "PikdOvO",
+        "pinned_tweet_id": "2116903748966756487",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882507274956005376/1749189378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1927928215252914177/M6Qu01-6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 1107,
+          "like_count": 40520,
+          "listed_count": 8,
+          "media_count": 81,
+          "tweet_count": 3455
+        },
+        "url": "",
+        "username": "pikdOvO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

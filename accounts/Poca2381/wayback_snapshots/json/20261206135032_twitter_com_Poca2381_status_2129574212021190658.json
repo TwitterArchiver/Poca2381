@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129572620526096384"
+      ],
+      "media_source_tweet_id": [
+        "2129572780530442321"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2129574212021190658",
+    "created_at": "2026-12-06T13:50:32.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T14:50:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129574212021190658"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "777422268850774016",
+          "start": 3,
+          "username": "xiaoyujiang6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O1NTqFqJ2s",
+          "end": 55,
+          "expanded_url": "https://x.com/xiaoyujiang6/status/2129572780530442321/video/1",
+          "media_key": "13_2129572620526096384",
+          "start": 32,
+          "url": "https://t.co/O1NTqFqJ2s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129574212021190658",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2129572620526096384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129572780530442321",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyujiang6: 被金主爸爸站起来蹬✌️👅🙄 https://t.co/O1NTqFqJ2s"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 111943,
+        "height": 720,
+        "media_key": "13_2129572620526096384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129572620526096384/img/ERZLDSZVUKIGmkE2.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129572620526096384/vid/avc1/480x270/q31tls38kZvPYWX-.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129572620526096384/vid/avc1/640x360/iU7czdkKDyHCHj6q.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129572620526096384/vid/avc1/1280x720/rfQS79wGn55Z5pUA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129572620526096384/pl/Ig-7GICuHEcmbk55.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129572620526096384"
+          ],
+          "media_source_tweet_id": [
+            "2129572780530442321"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2129574212021190658",
+        "created_at": "2026-12-06T13:50:32.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:50:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129574212021190658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "777422268850774016",
+              "start": 3,
+              "username": "xiaoyujiang6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O1NTqFqJ2s",
+              "end": 55,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2129572780530442321/video/1",
+              "media_key": "13_2129572620526096384",
+              "start": 32,
+              "url": "https://t.co/O1NTqFqJ2s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129574212021190658",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129572620526096384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129572780530442321",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyujiang6: 被金主爸爸站起来蹬✌️👅🙄 https://t.co/O1NTqFqJ2s"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129572620526096384"
+          ]
+        },
+        "author_id": "777422268850774016",
+        "conversation_id": "2129572780530442321",
+        "created_at": "2026-12-06T13:44:51.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:44:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129572780530442321"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/O1NTqFqJ2s",
+              "end": 37,
+              "expanded_url": "https://x.com/xiaoyujiang6/status/2129572780530442321/video/1",
+              "media_key": "13_2129572620526096384",
+              "start": 14,
+              "url": "https://t.co/O1NTqFqJ2s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129572780530442321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129572620526096384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 44,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "被金主爸爸站起来蹬✌️👅🙄 https://t.co/O1NTqFqJ2s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2129574212021190658",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27679,
+          "following_count": 12984,
+          "like_count": 162344,
+          "listed_count": 57,
+          "media_count": 8841,
+          "tweet_count": 71475
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-18T08:21:27.000Z",
+        "description": "此账号完全遵守x规则/ mtf/身高165cm,60kg/可线下/东莞、深圳、广州、佛山可约/QQ：2870143273\n过们52支付宝口令红包/不卖图包、视频，过们就视频全发",
+        "id": "777422268850774016",
+        "is_identity_verified": false,
+        "location": "深圳→东莞→广州",
+        "most_recent_tweet_id": "2129573230717612496",
+        "name": "小玉酱♥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117702190420877312/KGhO7NfS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4635,
+          "following_count": 75,
+          "like_count": 253,
+          "listed_count": 17,
+          "media_count": 58,
+          "tweet_count": 226
+        },
+        "url": "",
+        "username": "xiaoyujiang6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

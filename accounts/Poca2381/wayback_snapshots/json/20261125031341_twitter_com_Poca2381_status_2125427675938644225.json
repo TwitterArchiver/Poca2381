@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2125399688233005172",
+    "created_at": "2026-11-25T03:13:41.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T04:13:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125427675938644225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "4230155178",
+          "start": 0,
+          "username": "xueyc19"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125427675938644225",
+    "in_reply_to_user_id": "4230155178",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125399688233005172",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xueyc19 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4036,
+        "media_key": "3_2125399677277528064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7vvuHbYAAhdUz.jpg",
+        "width": 1942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2125399688233005172",
+        "created_at": "2026-11-25T03:13:41.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:13:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125427675938644225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "4230155178",
+              "start": 0,
+              "username": "xueyc19"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125427675938644225",
+        "in_reply_to_user_id": "4230155178",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125399688233005172",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xueyc19 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125399677277528064"
+          ]
+        },
+        "author_id": "4230155178",
+        "conversation_id": "2125399688233005172",
+        "created_at": "2026-11-25T01:22:28.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:21:47.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125399515033485379",
+          "2125399688233005172"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/trO64NzEMm",
+              "end": 46,
+              "expanded_url": "https://x.com/xueyc19/status/2125399688233005172/photo/1",
+              "media_key": "3_2125399677277528064",
+              "start": 23,
+              "url": "https://t.co/trO64NzEMm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125399688233005172",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125399677277528064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 811,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "happy birthday to me 🍰 https://t.co/trO64NzEMm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125427675938644225",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27487,
+          "following_count": 12525,
+          "like_count": 160885,
+          "listed_count": 58,
+          "media_count": 8584,
+          "tweet_count": 68893
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-11-14T03:18:17.000Z",
+        "description": "Welcome to my world よろしく / 原绘绘 / ISFJ /一个过气不有趣的推主 / 我永远爱Pusheen cat！/LOVELIVE厨🌈/魔法小绘 /东方厨/恋爱小行星",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nvidia.com",
+                "end": 23,
+                "expanded_url": "http://nvidia.com",
+                "start": 0,
+                "url": "https://t.co/vTyp1NjbKi"
+              }
+            ]
+          }
+        },
+        "id": "4230155178",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125427674118266986",
+        "name": "樱雪沫🌂🌧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4230155178/1749545185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121603430422884352/ZmWGkAZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3078,
+          "following_count": 1440,
+          "like_count": 147900,
+          "listed_count": 15,
+          "media_count": 2729,
+          "tweet_count": 20708
+        },
+        "url": "https://t.co/vTyp1NjbKi",
+        "username": "xueyc19",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

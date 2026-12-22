@@ -1,0 +1,549 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130122911419944960"
+      ],
+      "media_source_tweet_id": [
+        "2130122971520090284"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2130131494232609163",
+    "created_at": "2026-12-08T02:44:58.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T03:44:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130131494232609163"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 32,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 50,
+          "start": 42,
+          "tag": "cosplay"
+        },
+        {
+          "end": 56,
+          "start": 52,
+          "tag": "kig"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2124739134787145729",
+          "start": 3,
+          "username": "StaticBell512"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jQce4OLM5X",
+          "end": 80,
+          "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/1",
+          "media_key": "3_2130122911419944960",
+          "start": 57,
+          "url": "https://t.co/jQce4OLM5X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130131494232609163",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130122911419944960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130122971520090284",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @StaticBell512: 当一群kiger来到公园 #kigurumi #cosplay  #kig https://t.co/jQce4OLM5X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2940,
+        "media_key": "3_2130122911419944960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-3gIcbUAA52Zp.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2730,
+        "media_key": "3_2130122931359698944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-3hSub0AAPwA5.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2730,
+        "media_key": "3_2130122948354904064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-3iSCaEAAGUXS.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1902,
+        "media_key": "3_2130122962712068097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-3jHhbAAEk7e7.jpg",
+        "width": 2536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130122911419944960"
+          ],
+          "media_source_tweet_id": [
+            "2130122971520090284"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2130131494232609163",
+        "created_at": "2026-12-08T02:44:58.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:44:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130131494232609163"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 32,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 50,
+              "start": 42,
+              "tag": "cosplay"
+            },
+            {
+              "end": 56,
+              "start": 52,
+              "tag": "kig"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2124739134787145729",
+              "start": 3,
+              "username": "StaticBell512"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jQce4OLM5X",
+              "end": 80,
+              "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/1",
+              "media_key": "3_2130122911419944960",
+              "start": 57,
+              "url": "https://t.co/jQce4OLM5X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130131494232609163",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130122911419944960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130122971520090284",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @StaticBell512: 当一群kiger来到公园 #kigurumi #cosplay  #kig https://t.co/jQce4OLM5X"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130122911419944960",
+            "3_2130122931359698944",
+            "3_2130122948354904064",
+            "3_2130122962712068097"
+          ]
+        },
+        "author_id": "2124739134787145729",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2130122971520090284",
+        "created_at": "2026-12-08T02:11:06.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:11:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130122971520090284"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 13,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 31,
+              "start": 23,
+              "tag": "cosplay"
+            },
+            {
+              "end": 37,
+              "start": 33,
+              "tag": "kig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jQce4OLM5X",
+              "end": 61,
+              "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/1",
+              "media_key": "3_2130122911419944960",
+              "start": 38,
+              "url": "https://t.co/jQce4OLM5X"
+            },
+            {
+              "display_url": "pic.x.com/jQce4OLM5X",
+              "end": 61,
+              "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/2",
+              "media_key": "3_2130122931359698944",
+              "start": 38,
+              "url": "https://t.co/jQce4OLM5X"
+            },
+            {
+              "display_url": "pic.x.com/jQce4OLM5X",
+              "end": 61,
+              "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/3",
+              "media_key": "3_2130122948354904064",
+              "start": 38,
+              "url": "https://t.co/jQce4OLM5X"
+            },
+            {
+              "display_url": "pic.x.com/jQce4OLM5X",
+              "end": 61,
+              "expanded_url": "https://x.com/StaticBell512/status/2130122971520090284/photo/4",
+              "media_key": "3_2130122962712068097",
+              "start": 38,
+              "url": "https://t.co/jQce4OLM5X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130122971520090284",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130122911419944960"
+          },
+          {
+            "media_key": "3_2130122931359698944"
+          },
+          {
+            "media_key": "3_2130122948354904064"
+          },
+          {
+            "media_key": "3_2130122962712068097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 67,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "当一群kiger来到公园 #kigurumi #cosplay  #kig https://t.co/jQce4OLM5X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2130131494232609163",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27722,
+          "following_count": 13031,
+          "like_count": 162544,
+          "listed_count": 57,
+          "media_count": 8881,
+          "tweet_count": 71784
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-23T05:38:11.000Z",
+        "description": "A kiger who often go to many places. \nMainly upload videos on Bilibili.一个喜欢到处跑的kiger。目前角色：时雨绮罗（圣痕）、流萤、荧。主要在b站上发视频。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/1cbk6en",
+                "end": 23,
+                "expanded_url": "https://b23.tv/1cbk6en",
+                "start": 0,
+                "url": "https://t.co/ddOha77ACD"
+              }
+            ]
+          }
+        },
+        "id": "2124739134787145729",
+        "is_identity_verified": false,
+        "location": "Cikarang, Indonesia",
+        "most_recent_tweet_id": "2130122971520090284",
+        "name": "停定の钟Static Bell",
+        "pinned_tweet_id": "2126272276865929549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124739134787145729/1796543838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129488529340481536/g6H3mMUs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 46,
+          "like_count": 22,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 17
+        },
+        "url": "https://t.co/ddOha77ACD",
+        "username": "StaticBell512",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

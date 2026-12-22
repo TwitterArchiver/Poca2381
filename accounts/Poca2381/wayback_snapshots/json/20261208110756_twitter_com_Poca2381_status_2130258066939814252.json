@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129992602619645952"
+      ],
+      "media_source_tweet_id": [
+        "2129992620193784246"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2130258066939814252",
+    "created_at": "2026-12-08T11:07:56.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T12:07:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130258066939814252"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2102319081714302976",
+          "start": 3,
+          "username": "barkbark_922"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RMTF0KJLJg",
+          "end": 41,
+          "expanded_url": "https://x.com/barkbark_922/status/2129992620193784246/photo/1",
+          "media_key": "3_2129992602619645952",
+          "start": 18,
+          "url": "https://t.co/RMTF0KJLJg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130258066939814252",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2129992602619645952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 224
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129992620193784246",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @barkbark_922: https://t.co/RMTF0KJLJg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1804,
+        "media_key": "3_2129992602619645952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9A_KVakAAAnoZ.jpg",
+        "width": 2086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129992602619645952"
+          ],
+          "media_source_tweet_id": [
+            "2129992620193784246"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2130258066939814252",
+        "created_at": "2026-12-08T11:07:56.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:07:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130258066939814252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2102319081714302976",
+              "start": 3,
+              "username": "barkbark_922"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RMTF0KJLJg",
+              "end": 41,
+              "expanded_url": "https://x.com/barkbark_922/status/2129992620193784246/photo/1",
+              "media_key": "3_2129992602619645952",
+              "start": 18,
+              "url": "https://t.co/RMTF0KJLJg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130258066939814252",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129992602619645952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 224
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129992620193784246",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @barkbark_922: https://t.co/RMTF0KJLJg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129992602619645952"
+          ]
+        },
+        "author_id": "2102319081714302976",
+        "conversation_id": "2129992620193784246",
+        "created_at": "2026-12-07T17:33:08.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129992620193784246"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RMTF0KJLJg",
+              "end": 23,
+              "expanded_url": "https://x.com/barkbark_922/status/2129992620193784246/photo/1",
+              "media_key": "3_2129992602619645952",
+              "start": 0,
+              "url": "https://t.co/RMTF0KJLJg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129992620193784246",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129992602619645952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 13091,
+          "like_count": 1904,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 224
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/RMTF0KJLJg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2130258066939814252",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27731,
+          "following_count": 13045,
+          "like_count": 162630,
+          "listed_count": 57,
+          "media_count": 8886,
+          "tweet_count": 71871
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T08:49:45.000Z",
+        "description": "명빵을해야합니다\n동물화많음🐾\n커미션은 이쪽 https://t.co/9k2aPY9U3Y",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kre.pe/umsc",
+                "end": 47,
+                "expanded_url": "https://kre.pe/umsc",
+                "start": 24,
+                "url": "https://t.co/9k2aPY9U3Y"
+              }
+            ]
+          }
+        },
+        "id": "2102319081714302976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129993660557377997",
+        "name": "바크바쿠",
+        "pinned_tweet_id": "2115820686489100295",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102319081714302976/1790572016",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102320379461267456/T_ofEkf2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 381,
+          "following_count": 20,
+          "like_count": 319,
+          "listed_count": 3,
+          "media_count": 92,
+          "tweet_count": 505
+        },
+        "url": "",
+        "username": "barkbark_922",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

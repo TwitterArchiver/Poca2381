@@ -1,0 +1,548 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122168990369976320"
+      ],
+      "media_source_tweet_id": [
+        "2122169000381833392"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2122280087618031628",
+    "created_at": "2026-11-16T10:46:17.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T11:46:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122280087618031628"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 52,
+          "start": 38,
+          "tag": "GenshinImpact"
+        },
+        {
+          "end": 60,
+          "start": 54,
+          "tag": "夢見月瑞希"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "3812448918",
+          "start": 3,
+          "username": "Tukimi_Dango823"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VTfe0Vt5gK",
+          "end": 84,
+          "expanded_url": "https://x.com/Tukimi_Dango823/status/2122169000381833392/photo/1",
+          "media_key": "3_2122168990369976320",
+          "start": 61,
+          "url": "https://t.co/VTfe0Vt5gK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122280087618031628",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122168990369976320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122169000381833392",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tukimi_Dango823: さあ、夢の幕開けでございます✨\n\n#GenshinImpact \n#夢見月瑞希 https://t.co/VTfe0Vt5gK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122168990369976320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN1c_haEAAWexa.jpg",
+        "width": 2831
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122168990369976320"
+          ],
+          "media_source_tweet_id": [
+            "2122169000381833392"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2122280087618031628",
+        "created_at": "2026-11-16T10:46:17.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T11:46:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122280087618031628"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 38,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 60,
+              "start": 54,
+              "tag": "夢見月瑞希"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "3812448918",
+              "start": 3,
+              "username": "Tukimi_Dango823"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VTfe0Vt5gK",
+              "end": 84,
+              "expanded_url": "https://x.com/Tukimi_Dango823/status/2122169000381833392/photo/1",
+              "media_key": "3_2122168990369976320",
+              "start": 61,
+              "url": "https://t.co/VTfe0Vt5gK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122280087618031628",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122168990369976320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122169000381833392",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tukimi_Dango823: さあ、夢の幕開けでございます✨\n\n#GenshinImpact \n#夢見月瑞希 https://t.co/VTfe0Vt5gK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122168990369976320"
+          ]
+        },
+        "author_id": "3812448918",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2122169000381833392",
+        "created_at": "2026-11-16T03:24:52.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122169000381833392"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 31,
+              "start": 17,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 39,
+              "start": 33,
+              "tag": "夢見月瑞希"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VTfe0Vt5gK",
+              "end": 63,
+              "expanded_url": "https://x.com/Tukimi_Dango823/status/2122169000381833392/photo/1",
+              "media_key": "3_2122168990369976320",
+              "start": 40,
+              "url": "https://t.co/VTfe0Vt5gK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122169000381833392",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122168990369976320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 2103,
+          "like_count": 153,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "さあ、夢の幕開けでございます✨\n\n#GenshinImpact \n#夢見月瑞希 https://t.co/VTfe0Vt5gK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122280087618031628",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27263,
+          "following_count": 12378,
+          "like_count": 160360,
+          "listed_count": 58,
+          "media_count": 8396,
+          "tweet_count": 67896
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-10-07T08:52:02.000Z",
+        "description": "趣味で着ぐるみ活動してます🐾 \n最近は写真のお勉強中…📸✨ \n仲良くしてくれたら嬉しいですっ！ サブ垢( @_NULL_D )",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 53,
+                "username": "_NULL_D"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/Tukimi_Dango823",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/Tukimi_Dango823",
+                "start": 0,
+                "url": "https://t.co/jO4s3IiDgh"
+              }
+            ]
+          }
+        },
+        "id": "3812448918",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122269261368582549",
+        "name": "だんご 🍡",
+        "pinned_tweet_id": "2062851930456494208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3812448918/1790241794",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093347025022824448/mlH9DXjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11087,
+          "following_count": 2892,
+          "like_count": 188822,
+          "listed_count": 110,
+          "media_count": 1672,
+          "tweet_count": 40519
+        },
+        "url": "https://t.co/jO4s3IiDgh",
+        "username": "Tukimi_Dango823",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

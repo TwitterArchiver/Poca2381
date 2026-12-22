@@ -1,0 +1,548 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123560304634417152"
+      ],
+      "media_source_tweet_id": [
+        "2123560314017083761"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2123853029090918799",
+    "created_at": "2026-11-20T18:56:36.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T19:56:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123853029090918799"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 58,
+          "start": 50,
+          "tag": "cosplay"
+        },
+        {
+          "end": 65,
+          "start": 59,
+          "tag": "超かぐや姫"
+        },
+        {
+          "end": 69,
+          "start": 66,
+          "tag": "男娘"
+        },
+        {
+          "end": 73,
+          "start": 70,
+          "tag": "k9"
+        },
+        {
+          "end": 77,
+          "start": 74,
+          "tag": "拘束"
+        },
+        {
+          "end": 82,
+          "start": 78,
+          "tag": "アヘ顔"
+        },
+        {
+          "end": 88,
+          "start": 83,
+          "tag": "駒沢乃依"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2044888746336616448",
+          "start": 3,
+          "username": "huajiangkig"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rosJd6jqyu",
+          "end": 112,
+          "expanded_url": "https://x.com/huajiangkig/status/2123560314017083761/photo/1",
+          "media_key": "3_2123560304634417152",
+          "start": 89,
+          "url": "https://t.co/rosJd6jqyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123853029090918799",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123560304634417152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123560314017083761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huajiangkig: 最后一张图了()\n\n手快图发完\n导致现在没图发\n谁能摄摄我😭😭\n\n#cosplay #超かぐや姫 #男娘 #k9 #拘束 #アヘ顔 #駒沢乃依 https://t.co/rosJd6jqyu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2880,
+        "media_key": "3_2123560304634417152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXhm2JDa0AAdPoT.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123560304634417152"
+          ],
+          "media_source_tweet_id": [
+            "2123560314017083761"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123853029090918799",
+        "created_at": "2026-11-20T18:56:36.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:56:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123853029090918799"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 58,
+              "start": 50,
+              "tag": "cosplay"
+            },
+            {
+              "end": 65,
+              "start": 59,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 69,
+              "start": 66,
+              "tag": "男娘"
+            },
+            {
+              "end": 73,
+              "start": 70,
+              "tag": "k9"
+            },
+            {
+              "end": 77,
+              "start": 74,
+              "tag": "拘束"
+            },
+            {
+              "end": 82,
+              "start": 78,
+              "tag": "アヘ顔"
+            },
+            {
+              "end": 88,
+              "start": 83,
+              "tag": "駒沢乃依"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2044888746336616448",
+              "start": 3,
+              "username": "huajiangkig"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rosJd6jqyu",
+              "end": 112,
+              "expanded_url": "https://x.com/huajiangkig/status/2123560314017083761/photo/1",
+              "media_key": "3_2123560304634417152",
+              "start": 89,
+              "url": "https://t.co/rosJd6jqyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123853029090918799",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123560304634417152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123560314017083761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huajiangkig: 最后一张图了()\n\n手快图发完\n导致现在没图发\n谁能摄摄我😭😭\n\n#cosplay #超かぐや姫 #男娘 #k9 #拘束 #アヘ顔 #駒沢乃依 https://t.co/rosJd6jqyu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123560304634417152"
+          ]
+        },
+        "author_id": "2044888746336616448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123560314017083761",
+        "created_at": "2026-11-19T23:33:27.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:33:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123560314017083761"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 33,
+              "tag": "cosplay"
+            },
+            {
+              "end": 48,
+              "start": 42,
+              "tag": "超かぐや姫"
+            },
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "男娘"
+            },
+            {
+              "end": 56,
+              "start": 53,
+              "tag": "k9"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "拘束"
+            },
+            {
+              "end": 65,
+              "start": 61,
+              "tag": "アヘ顔"
+            },
+            {
+              "end": 71,
+              "start": 66,
+              "tag": "駒沢乃依"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rosJd6jqyu",
+              "end": 95,
+              "expanded_url": "https://x.com/huajiangkig/status/2123560314017083761/photo/1",
+              "media_key": "3_2123560304634417152",
+              "start": 72,
+              "url": "https://t.co/rosJd6jqyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123560314017083761",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123560304634417152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 8063,
+          "like_count": 500,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "最后一张图了()\n\n手快图发完\n导致现在没图发\n谁能摄摄我😭😭\n\n#cosplay #超かぐや姫 #男娘 #k9 #拘束 #アヘ顔 #駒沢乃依 https://t.co/rosJd6jqyu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2123853045276803077",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27355,
+          "following_count": 12409,
+          "like_count": 160539,
+          "listed_count": 57,
+          "media_count": 8504,
+          "tweet_count": 68314
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T21:20:54.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "neverlose.cc",
+                "end": 23,
+                "expanded_url": "http://neverlose.cc",
+                "start": 0,
+                "url": "https://t.co/63PdJtzNDE"
+              }
+            ]
+          }
+        },
+        "id": "2044888746336616448",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2123776479750394255",
+        "name": "花酱",
+        "pinned_tweet_id": "2118564047876681979",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044888746336616448/1793956699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118634071161221120/vKo-dczs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 285,
+          "like_count": 576,
+          "listed_count": 4,
+          "media_count": 13,
+          "tweet_count": 184
+        },
+        "url": "https://t.co/63PdJtzNDE",
+        "username": "huajiangkig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

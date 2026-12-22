@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2115371548156805365",
+    "created_at": "2026-10-28T16:21:19.000Z",
+    "display_text_range": [
+      37,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:21:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115479029872840860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1604687020286423040",
+          "start": 0,
+          "username": "shiyueyueshi"
+        },
+        {
+          "end": 25,
+          "id": "1151241563420397568",
+          "start": 14,
+          "username": "yunbing123"
+        },
+        {
+          "end": 36,
+          "id": "1191345050317312000",
+          "start": 26,
+          "username": "Criss1573"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115479029872840860",
+    "in_reply_to_user_id": "1604687020286423040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115371548156805365",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shiyueyueshi @yunbing123 @Criss1573 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38475,
+        "height": 1280,
+        "media_key": "13_2115370371902054400",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115370371902054400/img/td37VZrM6oJTedcN.jpg",
+        "public_metrics": {
+          "view_count": 5415
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115370371902054400/vid/avc1/320x568/AhSkx4T1q97jugvQ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115370371902054400/vid/avc1/480x852/WLY4Tx6tYRyrR7PZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115370371902054400/vid/avc1/720x1280/3Oue2NXaHlN2YvIG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115370371902054400/pl/YwpVOllNv2jcK5jT.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115371536534429696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtPNGsbYAABJ3H.jpg",
+        "width": 1879
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2115371548156805365",
+        "created_at": "2026-10-28T16:21:19.000Z",
+        "display_text_range": [
+          37,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:21:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115479029872840860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1604687020286423040",
+              "start": 0,
+              "username": "shiyueyueshi"
+            },
+            {
+              "end": 25,
+              "id": "1151241563420397568",
+              "start": 14,
+              "username": "yunbing123"
+            },
+            {
+              "end": 36,
+              "id": "1191345050317312000",
+              "start": 26,
+              "username": "Criss1573"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115479029872840860",
+        "in_reply_to_user_id": "1604687020286423040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115371548156805365",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shiyueyueshi @yunbing123 @Criss1573 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115370371902054400",
+            "3_2115371536534429696"
+          ]
+        },
+        "author_id": "1604687020286423040",
+        "conversation_id": "2115371548156805365",
+        "created_at": "2026-10-28T09:14:13.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:14:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115371548156805365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1151241563420397568",
+              "start": 8,
+              "username": "yunbing123"
+            },
+            {
+              "end": 36,
+              "id": "1191345050317312000",
+              "start": 26,
+              "username": "Criss1573"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ty0dFUiHWp",
+              "end": 120,
+              "expanded_url": "https://x.com/shiyueyueshi/status/2115371548156805365/video/1",
+              "media_key": "13_2115370371902054400",
+              "start": 97,
+              "url": "https://t.co/Ty0dFUiHWp"
+            },
+            {
+              "display_url": "pic.x.com/Ty0dFUiHWp",
+              "end": 120,
+              "expanded_url": "https://x.com/shiyueyueshi/status/2115371548156805365/video/1",
+              "media_key": "3_2115371536534429696",
+              "start": 97,
+              "url": "https://t.co/Ty0dFUiHWp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115371548156805365",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115370371902054400"
+          },
+          {
+            "media_key": "3_2115371536534429696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 110,
+          "impression_count": 7371,
+          "like_count": 288,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "坏比红牛地牢主 @yunbing123  把妃姬杯 @Criss1573  锁起来还栽赃诬陷钥匙在我这。刚biu完的妃姬杯兜着满是石楠花味的内裤就骑我脸😡😡😡还故意扇裙子给我闻，总之非常bt。 https://t.co/Ty0dFUiHWp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115479029872840860",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26792,
+          "following_count": 12035,
+          "like_count": 159454,
+          "listed_count": 54,
+          "media_count": 7919,
+          "tweet_count": 65624
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-19T03:56:27.000Z",
+        "description": "INTP-T|抖M|看见可爱的会变得S|XP复合体,清水摄摄捆绑拘束全包tk胶衣kig三坑各种小裙子，全都喜欢，拒绝脏、残、伤害性.kig角色：甘雨绫华梦梦符玄刻晴神子今汐千织深渊荧女漂丝柯克知更鸟",
+        "id": "1604687020286423040",
+        "is_identity_verified": false,
+        "location": "深圳",
+        "most_recent_tweet_id": "2115371548156805365",
+        "name": "时月",
+        "pinned_tweet_id": "2114973188270751752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1604687020286423040/1700720914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1629386052447395840/HWXPq8-9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61812,
+          "following_count": 689,
+          "like_count": 3347,
+          "listed_count": 227,
+          "media_count": 529,
+          "tweet_count": 2398
+        },
+        "url": "",
+        "username": "shiyueyueshi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-16T21:25:53.000Z",
+        "description": "头壳角色有喜多川海梦的黑江雫形态，明日方舟的能天使、水月，和刀剑神域的亚丝娜，鸣潮的椿（目前只在X和qq群活动，只有一个号，其他地方看到的都不是我）",
+        "id": "1151241563420397568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115456888594964910",
+        "name": "云冰",
+        "pinned_tweet_id": "2114701113207435692",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083859685837623296/TMll3ZB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25757,
+          "following_count": 2701,
+          "like_count": 26424,
+          "listed_count": 123,
+          "media_count": 292,
+          "tweet_count": 7674
+        },
+        "url": "",
+        "username": "yunbing123",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T13:22:56.000Z",
+        "description": "emm...162/47 年龄与自身不符 别问 问就18 超级内向 没有话题 拒绝任何性骚扰的问题哦 可能选择性无视 严重的话直接屏蔽哦 喜欢可爱的男孩纸/阔爱jiojio/白袜/裤袜/捆绑/女装(继续发掘)...",
+        "id": "1191345050317312000",
+        "is_identity_verified": false,
+        "location": "Shenzhen",
+        "most_recent_tweet_id": "2113270820349133199",
+        "name": "Criss",
+        "pinned_tweet_id": "1807860187166040185",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191345050317312000/1611908812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827930216267739137/a7_eR_ws_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25398,
+          "following_count": 2590,
+          "like_count": 14903,
+          "listed_count": 94,
+          "media_count": 508,
+          "tweet_count": 4082
+        },
+        "url": "",
+        "username": "Criss1573",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

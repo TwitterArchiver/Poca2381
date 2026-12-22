@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106245902331686912"
+      ],
+      "media_source_tweet_id": [
+        "2106245934489444407"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2106577662169014326",
+    "created_at": "2026-10-04T02:50:27.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T03:50:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106577662169014326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1343812869335347200",
+          "start": 3,
+          "username": "TinaAslan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mcu6inBOby",
+          "end": 54,
+          "expanded_url": "https://x.com/TinaAslan/status/2106245934489444407/photo/1",
+          "media_key": "3_2106245902331686912",
+          "start": 31,
+          "url": "https://t.co/mcu6inBOby"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106577662169014326",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106245902331686912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106245934489444407",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TinaAslan: 一張相執幾耐\n你眼裏都只係幾秒 https://t.co/mcu6inBOby"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106245902331686912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTrjfSIaMAAUao8.jpg",
+        "width": 1151
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106245902331686912"
+          ],
+          "media_source_tweet_id": [
+            "2106245934489444407"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2106577662169014326",
+        "created_at": "2026-10-04T02:50:27.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T03:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106577662169014326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1343812869335347200",
+              "start": 3,
+              "username": "TinaAslan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mcu6inBOby",
+              "end": 54,
+              "expanded_url": "https://x.com/TinaAslan/status/2106245934489444407/photo/1",
+              "media_key": "3_2106245902331686912",
+              "start": 31,
+              "url": "https://t.co/mcu6inBOby"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106577662169014326",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106245902331686912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106245934489444407",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TinaAslan: 一張相執幾耐\n你眼裏都只係幾秒 https://t.co/mcu6inBOby"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106245902331686912"
+          ]
+        },
+        "author_id": "1343812869335347200",
+        "conversation_id": "2106245934489444407",
+        "created_at": "2026-10-03T04:52:17.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T05:52:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106245934489444407"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mcu6inBOby",
+              "end": 39,
+              "expanded_url": "https://x.com/TinaAslan/status/2106245934489444407/photo/1",
+              "media_key": "3_2106245902331686912",
+              "start": 16,
+              "url": "https://t.co/mcu6inBOby"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106245934489444407",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106245902331686912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 1964,
+          "like_count": 185,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "一張相執幾耐\n你眼裏都只係幾秒 https://t.co/mcu6inBOby"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2106577662169014326",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26036,
+          "following_count": 11537,
+          "like_count": 157782,
+          "listed_count": 53,
+          "media_count": 7304,
+          "tweet_count": 62353
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-29T06:56:18.000Z",
+        "description": "香港 Kigurumi \n香港人 Hong Kong\"er\" | Kigurumi Player | 中文/English | 事故系 \n#HKKiger",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 77,
+                "start": 69,
+                "tag": "HKKiger"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@tinaaslan?si=…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@tinaaslan?si=awcR4zEy69RYMbAT",
+                "start": 0,
+                "url": "https://t.co/SKkGenHkDd"
+              }
+            ]
+          }
+        },
+        "id": "1343812869335347200",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2106423455738663016",
+        "name": "Tina Aslan （水姐）",
+        "pinned_tweet_id": "2082408486097535486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1343812869335347200/1764140339",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1421365725898231810/019D1wKk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9751,
+          "following_count": 2431,
+          "like_count": 90850,
+          "listed_count": 51,
+          "media_count": 1696,
+          "tweet_count": 32451
+        },
+        "url": "https://t.co/SKkGenHkDd",
+        "username": "TinaAslan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

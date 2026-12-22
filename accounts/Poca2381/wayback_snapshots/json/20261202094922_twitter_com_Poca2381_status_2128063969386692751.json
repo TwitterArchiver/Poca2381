@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2126599082106065136",
+    "created_at": "2026-12-02T09:49:22.000Z",
+    "display_text_range": [
+      20,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:49:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128063969386692751"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1538518815381897216",
+          "start": 0,
+          "username": "1zhiguo"
+        },
+        {
+          "end": 19,
+          "id": "1589286588172750849",
+          "start": 9,
+          "username": "Subpneuma"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128063969386692751",
+    "in_reply_to_user_id": "1538518815381897216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126599082106065136",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1zhiguo @Subpneuma 这样子"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2125989383824392199",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEIFKMawAcKGTK.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2126599082106065136",
+        "created_at": "2026-12-02T09:49:22.000Z",
+        "display_text_range": [
+          20,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:49:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128063969386692751"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1538518815381897216",
+              "start": 0,
+              "username": "1zhiguo"
+            },
+            {
+              "end": 19,
+              "id": "1589286588172750849",
+              "start": 9,
+              "username": "Subpneuma"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128063969386692751",
+        "in_reply_to_user_id": "1538518815381897216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126599082106065136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1zhiguo @Subpneuma 这样子"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125989383824392199"
+          ]
+        },
+        "author_id": "1538518815381897216",
+        "conversation_id": "2126599082106065136",
+        "created_at": "2026-11-28T08:48:26.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:48:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126599082106065136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 74,
+              "id": "1589286588172750849",
+              "start": 64,
+              "username": "Subpneuma"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Algorithm powering the For You feed on X. Contribute to xai-org/x-algorithm development by creating an account on GitHub.",
+              "display_url": "github.com/xai-org/x-algo…",
+              "end": 161,
+              "expanded_url": "https://github.com/xai-org/x-algorithm",
+              "images": [
+                {
+                  "height": 400,
+                  "url": "https://pbs.twimg.com/news_img/2127835027845054464/6LVAAyNF?format=png&name=orig",
+                  "width": 400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127835027845054464/6LVAAyNF?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 138,
+              "status": 200,
+              "title": "GitHub - xai-org/x-algorithm: Algorithm powering the For You feed on X",
+              "unwound_url": "https://github.com/xai-org/x-algorithm",
+              "url": "https://t.co/zesOHVsOV1"
+            },
+            {
+              "display_url": "pic.x.com/kH0FoVo0Pu",
+              "end": 185,
+              "expanded_url": "https://x.com/1zhiguo/status/2126599082106065136/photo/1",
+              "media_key": "3_2125989383824392199",
+              "start": 162,
+              "url": "https://t.co/kH0FoVo0Pu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126599082106065136",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125989383824392199"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 90,
+          "impression_count": 56930,
+          "like_count": 131,
+          "quote_count": 11,
+          "reply_count": 18,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "看到很多擦边博主都不明白为什么会被限流, 在研究x推荐算法代码之后, 果果这里给大家把擦边涩涩(NSFW)的规则讲明白:\n\n就拿@Subpneuma作例子, 魂老师会在涩涩/捆绑视频中间穿插很多猪猪表情包的post, 这样就可以避免被高频擦边导致账号被上tag\n\n证据来源: https://t.co/zesOHVsOV1 https://t.co/kH0FoVo0Pu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128063969386692751",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27632,
+          "following_count": 12887,
+          "like_count": 162015,
+          "listed_count": 57,
+          "media_count": 8742,
+          "tweet_count": 70761
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T13:52:05.000Z",
+        "description": "m/❤️ cos&女装&绳/170&61/北美cs读博ing/🌈宅系小南梁/US&上海/🍬无糖不锁不后/🌟优雅&反差\n✨谢谢你发现了我不为人知的一面✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dglab-x-game.web.app",
+                "end": 23,
+                "expanded_url": "https://dglab-x-game.web.app/",
+                "start": 0,
+                "url": "https://t.co/dkjmM9T9lA"
+              }
+            ]
+          }
+        },
+        "id": "1538518815381897216",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2127382913218228307",
+        "name": "一只果",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538518815381897216/1790522399",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1675702182023409664/6tGMFI8N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22472,
+          "following_count": 548,
+          "like_count": 1288,
+          "listed_count": 81,
+          "media_count": 79,
+          "tweet_count": 398
+        },
+        "url": "https://t.co/dkjmM9T9lA",
+        "username": "1zhiguo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T16:00:30.000Z",
+        "description": "友猪顺人",
+        "id": "1589286588172750849",
+        "is_identity_verified": false,
+        "location": "会员制猪圈",
+        "most_recent_tweet_id": "2127206199527649555",
+        "name": "魂隐",
+        "pinned_tweet_id": "2119251021298114704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589286588172750849/1742185008",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051321448002965504/qlOaozco_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16695,
+          "following_count": 554,
+          "like_count": 14292,
+          "listed_count": 31,
+          "media_count": 792,
+          "tweet_count": 1766
+        },
+        "url": "",
+        "username": "Subpneuma",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

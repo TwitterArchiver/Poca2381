@@ -1,0 +1,505 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2128803845883261353",
+    "created_at": "2026-12-04T10:49:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:49:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128803845883261353"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 118,
+          "start": 115,
+          "tag": "男娘"
+        },
+        {
+          "end": 122,
+          "start": 119,
+          "tag": "药娘"
+        },
+        {
+          "end": 126,
+          "start": 123,
+          "tag": "伪娘"
+        },
+        {
+          "end": 135,
+          "start": 127,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2097135355854245888",
+          "start": 3,
+          "username": "liangnai1423"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128803845883261353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128481511548854460",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liangnai1423: 原来你们私底下都有小团体早就认识了我就说怎么聊不进去?加了好友没有一个理我的，QQ里插话也插不进去。每天上线，一打开公屏聊天，就看到大家在左边说话，只有我一个人孤零零的在右边被孤立。欸.....#男娘 #药娘 #伪娘 #cosplay htt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3060,
+        "media_key": "3_2128480928335101952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYniIIybgAAX6ms.jpg",
+        "width": 4080
+      },
+      {
+        "height": 3060,
+        "media_key": "3_2128481057473458176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYniPp3acAAnjtp.jpg",
+        "width": 4080
+      },
+      {
+        "height": 3060,
+        "media_key": "3_2128481408276660224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnikEtagAAlD5s.jpg",
+        "width": 4080
+      },
+      {
+        "height": 3060,
+        "media_key": "3_2128481451222155264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnimksawAAIyFr.jpg",
+        "width": 4080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128803845883261353",
+        "created_at": "2026-12-04T10:49:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:49:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128803845883261353"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 118,
+              "start": 115,
+              "tag": "男娘"
+            },
+            {
+              "end": 122,
+              "start": 119,
+              "tag": "药娘"
+            },
+            {
+              "end": 126,
+              "start": 123,
+              "tag": "伪娘"
+            },
+            {
+              "end": 135,
+              "start": 127,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2097135355854245888",
+              "start": 3,
+              "username": "liangnai1423"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128803845883261353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128481511548854460",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liangnai1423: 原来你们私底下都有小团体早就认识了我就说怎么聊不进去?加了好友没有一个理我的，QQ里插话也插不进去。每天上线，一打开公屏聊天，就看到大家在左边说话，只有我一个人孤零零的在右边被孤立。欸.....#男娘 #药娘 #伪娘 #cosplay htt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128480928335101952",
+            "3_2128481057473458176",
+            "3_2128481408276660224",
+            "3_2128481451222155264"
+          ]
+        },
+        "author_id": "2097135355854245888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2128481511548854460",
+        "created_at": "2026-12-03T13:28:32.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128481511548854460"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "男娘"
+            },
+            {
+              "end": 104,
+              "start": 101,
+              "tag": "药娘"
+            },
+            {
+              "end": 108,
+              "start": 105,
+              "tag": "伪娘"
+            },
+            {
+              "end": 117,
+              "start": 109,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JZ1OK6sR7R",
+              "end": 141,
+              "expanded_url": "https://x.com/liangnai1423/status/2128481511548854460/photo/1",
+              "media_key": "3_2128480928335101952",
+              "start": 118,
+              "url": "https://t.co/JZ1OK6sR7R"
+            },
+            {
+              "display_url": "pic.x.com/JZ1OK6sR7R",
+              "end": 141,
+              "expanded_url": "https://x.com/liangnai1423/status/2128481511548854460/photo/2",
+              "media_key": "3_2128481057473458176",
+              "start": 118,
+              "url": "https://t.co/JZ1OK6sR7R"
+            },
+            {
+              "display_url": "pic.x.com/JZ1OK6sR7R",
+              "end": 141,
+              "expanded_url": "https://x.com/liangnai1423/status/2128481511548854460/photo/3",
+              "media_key": "3_2128481408276660224",
+              "start": 118,
+              "url": "https://t.co/JZ1OK6sR7R"
+            },
+            {
+              "display_url": "pic.x.com/JZ1OK6sR7R",
+              "end": 141,
+              "expanded_url": "https://x.com/liangnai1423/status/2128481511548854460/photo/4",
+              "media_key": "3_2128481451222155264",
+              "start": 118,
+              "url": "https://t.co/JZ1OK6sR7R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128481511548854460",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128480928335101952"
+          },
+          {
+            "media_key": "3_2128481057473458176"
+          },
+          {
+            "media_key": "3_2128481408276660224"
+          },
+          {
+            "media_key": "3_2128481451222155264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1572,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "原来你们私底下都有小团体早就认识了我就说怎么聊不进去?加了好友没有一个理我的，QQ里插话也插不进去。每天上线，一打开公屏聊天，就看到大家在左边说话，只有我一个人孤零零的在右边被孤立。欸.....#男娘 #药娘 #伪娘 #cosplay https://t.co/JZ1OK6sR7R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128803845883261353",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27660,
+          "following_count": 12946,
+          "like_count": 162190,
+          "listed_count": 57,
+          "media_count": 8794,
+          "tweet_count": 71196
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T01:31:43.000Z",
+        "description": "",
+        "id": "2097135355854245888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128544546506301460",
+        "name": "凉乃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097135355854245888/1788831750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097135911415021568/TFFCKplJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 15,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "liangnai1423",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

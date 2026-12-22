@@ -1,0 +1,483 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122675989637701633"
+      ],
+      "media_source_tweet_id": [
+        "2122676019601818082"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      }
+    ],
+    "conversation_id": "2122941156422304254",
+    "created_at": "2026-11-18T06:33:08.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:33:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122941156422304254"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 65,
+          "start": 60,
+          "tag": "プロセカ"
+        },
+        {
+          "end": 71,
+          "start": 66,
+          "tag": "天馬咲希"
+        },
+        {
+          "end": 79,
+          "start": 72,
+          "tag": "小豆沢こはね"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1672801987115753472",
+          "start": 3,
+          "username": "chinosan_dn"
+        },
+        {
+          "end": 58,
+          "id": "1717899880222572544",
+          "start": 50,
+          "username": "rymazia"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S51iZa4d3y",
+          "end": 103,
+          "expanded_url": "https://x.com/chinosan_dn/status/2122676019601818082/photo/1",
+          "media_key": "3_2122675989637701633",
+          "start": 80,
+          "url": "https://t.co/S51iZa4d3y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122941156422304254",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122675989637701633"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122676019601818082",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chinosan_dn: 方向盘！？\n\nsaki - Eldarian\nkhn - 我\n📸 @rymazia \n#プロセカ #天馬咲希 #小豆沢こはね https://t.co/S51iZa4d3y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122675989637701633",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVCkO-bIAE52ci.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122675989637701633"
+          ],
+          "media_source_tweet_id": [
+            "2122676019601818082"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2122941156422304254",
+        "created_at": "2026-11-18T06:33:08.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:33:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122941156422304254"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 65,
+              "start": 60,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 71,
+              "start": 66,
+              "tag": "天馬咲希"
+            },
+            {
+              "end": 79,
+              "start": 72,
+              "tag": "小豆沢こはね"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1672801987115753472",
+              "start": 3,
+              "username": "chinosan_dn"
+            },
+            {
+              "end": 58,
+              "id": "1717899880222572544",
+              "start": 50,
+              "username": "rymazia"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S51iZa4d3y",
+              "end": 103,
+              "expanded_url": "https://x.com/chinosan_dn/status/2122676019601818082/photo/1",
+              "media_key": "3_2122675989637701633",
+              "start": 80,
+              "url": "https://t.co/S51iZa4d3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122941156422304254",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122675989637701633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122676019601818082",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chinosan_dn: 方向盘！？\n\nsaki - Eldarian\nkhn - 我\n📸 @rymazia \n#プロセカ #天馬咲希 #小豆沢こはね https://t.co/S51iZa4d3y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122675989637701633"
+          ]
+        },
+        "author_id": "1672801987115753472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2122676019601818082",
+        "created_at": "2026-11-17T12:59:35.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122676019601818082"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 43,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 54,
+              "start": 49,
+              "tag": "天馬咲希"
+            },
+            {
+              "end": 62,
+              "start": 55,
+              "tag": "小豆沢こはね"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 41,
+              "id": "1717899880222572544",
+              "start": 33,
+              "username": "rymazia"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S51iZa4d3y",
+              "end": 86,
+              "expanded_url": "https://x.com/chinosan_dn/status/2122676019601818082/photo/1",
+              "media_key": "3_2122675989637701633",
+              "start": 63,
+              "url": "https://t.co/S51iZa4d3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122676019601818082",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122675989637701633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 3044,
+          "like_count": 287,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "方向盘！？\n\nsaki - Eldarian\nkhn - 我\n📸 @rymazia \n#プロセカ #天馬咲希 #小豆沢こはね https://t.co/S51iZa4d3y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122941168619253895",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27298,
+          "following_count": 12394,
+          "like_count": 160450,
+          "listed_count": 57,
+          "media_count": 8440,
+          "tweet_count": 68083
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T03:01:04.000Z",
+        "description": "这里是小诺 笨笨小萌新 遇见你真的很开心 💕 \n扩扩贴贴~",
+        "id": "1672801987115753472",
+        "is_identity_verified": false,
+        "location": "Ithaka",
+        "most_recent_tweet_id": "2122676019601818082",
+        "name": "chinosan",
+        "pinned_tweet_id": "2098382687115632731",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672801987115753472/1794225806",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2021181226036711424/sH3oHAOj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1060,
+          "following_count": 508,
+          "like_count": 1802,
+          "listed_count": 6,
+          "media_count": 26,
+          "tweet_count": 58
+        },
+        "url": "",
+        "username": "chinosan_dn",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-27T13:43:50.000Z",
+        "description": "样样都不精通的六边形选手",
+        "id": "1717899880222572544",
+        "is_identity_verified": false,
+        "location": "下水道",
+        "most_recent_tweet_id": "2122676771732763035",
+        "name": "Saofan",
+        "pinned_tweet_id": "1972154519862820970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1717899880222572544/1775580892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932786162898530304/pr-b2DT0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 741,
+          "like_count": 4590,
+          "listed_count": 9,
+          "media_count": 21,
+          "tweet_count": 292
+        },
+        "url": "",
+        "username": "rymazia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

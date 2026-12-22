@@ -1,0 +1,646 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "Paddy McGuinness hosts the classic light-hearted quiz show that sees two teams of sporting celebrities pit their wits against each other in a number of entertaining rounds. Led by two resident captains, the teams must combine all of their sporting knowledge in order to successfully answer a series of questions. Classic rounds include What Happened Next?, Mystery Guest, and Home or Away. The contestants also play a quick-fire round named On The Buzzer, and clips from famous sporting events and achievements feature throughout each episode.",
+          "id": "10027335829",
+          "name": "A Question of Sport"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      }
+    ],
+    "conversation_id": "2126363159690936420",
+    "created_at": "2026-11-27T17:10:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:10:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126363159690936420"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 69,
+          "start": 65,
+          "tag": "QoS"
+        },
+        {
+          "end": 78,
+          "start": 70,
+          "tag": "blacked"
+        },
+        {
+          "end": 82,
+          "start": 79,
+          "tag": "媚黑"
+        },
+        {
+          "end": 96,
+          "start": 83,
+          "tag": "Blackedwaifu"
+        },
+        {
+          "end": 101,
+          "start": 97,
+          "tag": "bbc"
+        },
+        {
+          "end": 117,
+          "start": 102,
+          "tag": "WutheringWaves"
+        },
+        {
+          "end": 122,
+          "start": 118,
+          "tag": "爱弥斯"
+        },
+        {
+          "end": 132,
+          "start": 123,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1621183010619142144",
+          "start": 3,
+          "username": "AWA_Blacked"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126363159690936420",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121308681178595661",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AWA_Blacked: 晚上好哦，漂泊者~怎么用这种眼神看小爱，诶，你说我身上吗？嗯...嗯...是我不小心蹭上的啦🖤\n#QoS #blacked #媚黑 #Blackedwaifu #bbc #WutheringWaves #爱弥斯 #kigurumi https:…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2121305552693411841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBkKThawAEokx9.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2121304926072745985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBjl1LaMAE3Ihp.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2121305570951176192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBkLXiaIAARnAt.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2121305515053772800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBkIHTbcAALRmm.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Paddy McGuinness hosts the classic light-hearted quiz show that sees two teams of sporting celebrities pit their wits against each other in a number of entertaining rounds. Led by two resident captains, the teams must combine all of their sporting knowledge in order to successfully answer a series of questions. Classic rounds include What Happened Next?, Mystery Guest, and Home or Away. The contestants also play a quick-fire round named On The Buzzer, and clips from famous sporting events and achievements feature throughout each episode.",
+              "id": "10027335829",
+              "name": "A Question of Sport"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2126363159690936420",
+        "created_at": "2026-11-27T17:10:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:10:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126363159690936420"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 65,
+              "tag": "QoS"
+            },
+            {
+              "end": 78,
+              "start": 70,
+              "tag": "blacked"
+            },
+            {
+              "end": 82,
+              "start": 79,
+              "tag": "媚黑"
+            },
+            {
+              "end": 96,
+              "start": 83,
+              "tag": "Blackedwaifu"
+            },
+            {
+              "end": 101,
+              "start": 97,
+              "tag": "bbc"
+            },
+            {
+              "end": 117,
+              "start": 102,
+              "tag": "WutheringWaves"
+            },
+            {
+              "end": 122,
+              "start": 118,
+              "tag": "爱弥斯"
+            },
+            {
+              "end": 132,
+              "start": 123,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1621183010619142144",
+              "start": 3,
+              "username": "AWA_Blacked"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126363159690936420",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121308681178595661",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AWA_Blacked: 晚上好哦，漂泊者~怎么用这种眼神看小爱，诶，你说我身上吗？嗯...嗯...是我不小心蹭上的啦🖤\n#QoS #blacked #媚黑 #Blackedwaifu #bbc #WutheringWaves #爱弥斯 #kigurumi https:…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121305552693411841",
+            "3_2121304926072745985",
+            "3_2121305570951176192",
+            "3_2121305515053772800"
+          ]
+        },
+        "author_id": "1621183010619142144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Paddy McGuinness hosts the classic light-hearted quiz show that sees two teams of sporting celebrities pit their wits against each other in a number of entertaining rounds. Led by two resident captains, the teams must combine all of their sporting knowledge in order to successfully answer a series of questions. Classic rounds include What Happened Next?, Mystery Guest, and Home or Away. The contestants also play a quick-fire round named On The Buzzer, and clips from famous sporting events and achievements feature throughout each episode.",
+              "id": "10027335829",
+              "name": "A Question of Sport"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2121308681178595661",
+        "created_at": "2026-11-13T18:26:16.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121308681178595661"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 48,
+              "tag": "QoS"
+            },
+            {
+              "end": 61,
+              "start": 53,
+              "tag": "blacked"
+            },
+            {
+              "end": 65,
+              "start": 62,
+              "tag": "媚黑"
+            },
+            {
+              "end": 79,
+              "start": 66,
+              "tag": "Blackedwaifu"
+            },
+            {
+              "end": 84,
+              "start": 80,
+              "tag": "bbc"
+            },
+            {
+              "end": 100,
+              "start": 85,
+              "tag": "WutheringWaves"
+            },
+            {
+              "end": 105,
+              "start": 101,
+              "tag": "爱弥斯"
+            },
+            {
+              "end": 115,
+              "start": 106,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5Vpiid7gwi",
+              "end": 139,
+              "expanded_url": "https://x.com/Rainlit_Rz/status/2121308681178595661/photo/1",
+              "media_key": "3_2121305552693411841",
+              "start": 116,
+              "url": "https://t.co/5Vpiid7gwi"
+            },
+            {
+              "display_url": "pic.x.com/5Vpiid7gwi",
+              "end": 139,
+              "expanded_url": "https://x.com/Rainlit_Rz/status/2121308681178595661/photo/2",
+              "media_key": "3_2121304926072745985",
+              "start": 116,
+              "url": "https://t.co/5Vpiid7gwi"
+            },
+            {
+              "display_url": "pic.x.com/5Vpiid7gwi",
+              "end": 139,
+              "expanded_url": "https://x.com/Rainlit_Rz/status/2121308681178595661/photo/3",
+              "media_key": "3_2121305570951176192",
+              "start": 116,
+              "url": "https://t.co/5Vpiid7gwi"
+            },
+            {
+              "display_url": "pic.x.com/5Vpiid7gwi",
+              "end": 139,
+              "expanded_url": "https://x.com/Rainlit_Rz/status/2121308681178595661/photo/4",
+              "media_key": "3_2121305515053772800",
+              "start": 116,
+              "url": "https://t.co/5Vpiid7gwi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121308681178595661",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121305552693411841"
+          },
+          {
+            "media_key": "3_2121304926072745985"
+          },
+          {
+            "media_key": "3_2121305570951176192"
+          },
+          {
+            "media_key": "3_2121305515053772800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 6115,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "晚上好哦，漂泊者~怎么用这种眼神看小爱，诶，你说我身上吗？嗯...嗯...是我不小心蹭上的啦🖤\n#QoS #blacked #媚黑 #Blackedwaifu #bbc #WutheringWaves #爱弥斯 #kigurumi https://t.co/5Vpiid7gwi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2126363159690936420",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27525,
+          "following_count": 12652,
+          "like_count": 161308,
+          "listed_count": 58,
+          "media_count": 8639,
+          "tweet_count": 69526
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-02T16:25:32.000Z",
+        "description": "唔，已经坏掉了呢🖤被黑潮侵蚀的无法思考了🖤\n好女孩➡️@orzomo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 27,
+                "username": "orzomo"
+              }
+            ]
+          }
+        },
+        "id": "1621183010619142144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126315768178713038",
+        "name": "AWA",
+        "pinned_tweet_id": "2123997736387432567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1621183010619142144/1794546022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120424097092186112/abVp_oLf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1876,
+          "following_count": 133,
+          "like_count": 183,
+          "listed_count": 5,
+          "media_count": 15,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "AWA_Blacked",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

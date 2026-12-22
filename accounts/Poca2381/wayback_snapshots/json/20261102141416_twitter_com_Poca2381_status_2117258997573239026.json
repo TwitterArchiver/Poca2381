@@ -1,0 +1,606 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Halloween for all years",
+          "id": "1301463450099482625",
+          "name": "Halloween "
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296394094009151488",
+          "name": "Halloween"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      }
+    ],
+    "conversation_id": "2117258997573239026",
+    "created_at": "2026-11-02T14:14:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T15:14:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117258997573239026"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 114,
+          "start": 103,
+          "tag": "Arlecchino"
+        },
+        {
+          "end": 123,
+          "start": 115,
+          "tag": "アルレッキーノ"
+        },
+        {
+          "end": 134,
+          "start": 124,
+          "tag": "halloween"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1329814332075438081",
+          "start": 3,
+          "username": "Leina_Arrkaize"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117258997573239026",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116893395226689748",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Leina_Arrkaize: 今回のハロウィーンはただのお父様。\n\nCasual leather version arlechinno \nIn Hongdae 31.10.26(홍대 할로윈)\n\n#Arlecchino\n#アルレッキーノ\n#halloween\n#아를레…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116893373886025728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWC3Tsna0AADG1I.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116893385701330944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWC3UYoaEAAoP0a.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2117258997573239026",
+        "created_at": "2026-11-02T14:14:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T15:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117258997573239026"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 114,
+              "start": 103,
+              "tag": "Arlecchino"
+            },
+            {
+              "end": 123,
+              "start": 115,
+              "tag": "アルレッキーノ"
+            },
+            {
+              "end": 134,
+              "start": 124,
+              "tag": "halloween"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1329814332075438081",
+              "start": 3,
+              "username": "Leina_Arrkaize"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117258997573239026",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116893395226689748",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Leina_Arrkaize: 今回のハロウィーンはただのお父様。\n\nCasual leather version arlechinno \nIn Hongdae 31.10.26(홍대 할로윈)\n\n#Arlecchino\n#アルレッキーノ\n#halloween\n#아를레…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116893373886025728",
+            "3_2116893385701330944"
+          ]
+        },
+        "author_id": "1329814332075438081",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2116893395226689748",
+        "created_at": "2026-11-01T14:01:30.000Z",
+        "display_text_range": [
+          0,
+          195
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:01:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116893395226689748"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 94,
+              "start": 83,
+              "tag": "Arlecchino"
+            },
+            {
+              "end": 103,
+              "start": 95,
+              "tag": "アルレッキーノ"
+            },
+            {
+              "end": 114,
+              "start": 104,
+              "tag": "halloween"
+            },
+            {
+              "end": 121,
+              "start": 115,
+              "tag": "아를레키노"
+            },
+            {
+              "end": 128,
+              "start": 122,
+              "tag": "홍대할로윈"
+            },
+            {
+              "end": 137,
+              "start": 129,
+              "tag": "hondgae"
+            },
+            {
+              "end": 141,
+              "start": 138,
+              "tag": "홍대"
+            },
+            {
+              "end": 146,
+              "start": 142,
+              "tag": "ホンデ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 160,
+              "id": "1926070456857096193",
+              "start": 150,
+              "username": "PixxSoulR"
+            },
+            {
+              "end": 181,
+              "id": "1575680635028779009",
+              "start": 167,
+              "username": "freesia_sekai"
+            },
+            {
+              "end": 195,
+              "id": "2035679711435894784",
+              "start": 182,
+              "username": "nyeddi140366"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RV7GdW5qyl",
+              "end": 219,
+              "expanded_url": "https://x.com/Leina_Arrkaize/status/2116893395226689748/photo/1",
+              "media_key": "3_2116893373886025728",
+              "start": 196,
+              "url": "https://t.co/RV7GdW5qyl"
+            },
+            {
+              "display_url": "pic.x.com/RV7GdW5qyl",
+              "end": 219,
+              "expanded_url": "https://x.com/Leina_Arrkaize/status/2116893395226689748/photo/1",
+              "media_key": "3_2116893385701330944",
+              "start": 196,
+              "url": "https://t.co/RV7GdW5qyl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116893395226689748",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116893373886025728"
+          },
+          {
+            "media_key": "3_2116893385701330944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 2322,
+          "like_count": 182,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "今回のハロウィーンはただのお父様。\n\nCasual leather version arlechinno \nIn Hongdae 31.10.26(홍대 할로윈)\n\n#Arlecchino\n#アルレッキーノ\n#halloween\n#아를레키노 #홍대할로윈\n#hondgae #홍대 #ホンデ\n\n📸 @PixxSoulR \nWith @freesia_sekai @nyeddi140366 https://t.co/RV7GdW5qyl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2117258997573239026",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26984,
+          "following_count": 12137,
+          "like_count": 159592,
+          "listed_count": 55,
+          "media_count": 8058,
+          "tweet_count": 66278
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-20T15:50:35.000Z",
+        "description": "🇰🇷方。着ぐるみさん/コスプレイヤー/\nspeak🆗️(🇯🇵🇺🇲)翻訳機(🇨🇳)\n顔面認識障害多少有り\n🏳️‍⚧️EN(T60/F40)P/📸A7M2/🎛DDJ-FLX6/\n❤️DnB,Hardstyle\n(🚫NSFW 🚫Political issue)\n🐧QQ:3879789048",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "leina-arrkaize.tistory.com/m/4",
+                "end": 23,
+                "expanded_url": "https://leina-arrkaize.tistory.com/m/4",
+                "start": 0,
+                "url": "https://t.co/ZnGGwLgIjQ"
+              }
+            ]
+          }
+        },
+        "id": "1329814332075438081",
+        "is_identity_verified": false,
+        "location": "4号線 競馬公園駅",
+        "most_recent_tweet_id": "2116893395226689748",
+        "name": "Leina 麗奈 (レイナ)",
+        "pinned_tweet_id": "2110331140141977855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1329814332075438081/1789303672",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060779109618499584/JG_hX0Y8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3624,
+          "following_count": 1927,
+          "like_count": 86771,
+          "listed_count": 33,
+          "media_count": 888,
+          "tweet_count": 5749
+        },
+        "url": "https://t.co/ZnGGwLgIjQ",
+        "username": "Leina_Arrkaize",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

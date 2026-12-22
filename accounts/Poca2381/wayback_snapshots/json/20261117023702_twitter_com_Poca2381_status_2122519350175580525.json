@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102336274690609152"
+      ],
+      "media_source_tweet_id": [
+        "2102336280503947631"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1370105546607534081",
+          "name": "Project Sekai"
+        }
+      }
+    ],
+    "conversation_id": "2122519350175580525",
+    "created_at": "2026-11-17T02:37:02.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T03:37:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122519350175580525"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 31,
+          "tag": "prsk"
+        },
+        {
+          "end": 46,
+          "start": 37,
+          "tag": "prsk_cos"
+        },
+        {
+          "end": 52,
+          "start": 47,
+          "tag": "プロセカ"
+        },
+        {
+          "end": 56,
+          "start": 53,
+          "tag": "男娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1538892793426288640",
+          "start": 3,
+          "username": "Kanade_978"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8ztllYZIDs",
+          "end": 80,
+          "expanded_url": "https://x.com/Kanade_978/status/2102336280503947631/photo/1",
+          "media_key": "3_2102336274690609152",
+          "start": 57,
+          "url": "https://t.co/8ztllYZIDs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122519350175580525",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2102336274690609152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102336280503947631",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kanade_978: If宵￼崎奏唔玩音樂玩攝影？\n#prsk #prsk_cos #プロセカ #男娘 https://t.co/8ztllYZIDs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2102336274690609152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSz_tANaEAApmvb.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102336274690609152"
+          ],
+          "media_source_tweet_id": [
+            "2102336280503947631"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2122519350175580525",
+        "created_at": "2026-11-17T02:37:02.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:37:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122519350175580525"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "prsk"
+            },
+            {
+              "end": 46,
+              "start": 37,
+              "tag": "prsk_cos"
+            },
+            {
+              "end": 52,
+              "start": 47,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 56,
+              "start": 53,
+              "tag": "男娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1538892793426288640",
+              "start": 3,
+              "username": "Kanade_978"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8ztllYZIDs",
+              "end": 80,
+              "expanded_url": "https://x.com/Kanade_978/status/2102336280503947631/photo/1",
+              "media_key": "3_2102336274690609152",
+              "start": 57,
+              "url": "https://t.co/8ztllYZIDs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122519350175580525",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102336274690609152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102336280503947631",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kanade_978: If宵￼崎奏唔玩音樂玩攝影？\n#prsk #prsk_cos #プロセカ #男娘 https://t.co/8ztllYZIDs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102336274690609152"
+          ]
+        },
+        "author_id": "1538892793426288640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1370105546607534081",
+              "name": "Project Sekai"
+            }
+          }
+        ],
+        "conversation_id": "2102336280503947631",
+        "created_at": "2026-09-22T09:56:43.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T10:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102336280503947631"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "prsk"
+            },
+            {
+              "end": 30,
+              "start": 21,
+              "tag": "prsk_cos"
+            },
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "プロセカ"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8ztllYZIDs",
+              "end": 64,
+              "expanded_url": "https://x.com/Kanade_978/status/2102336280503947631/photo/1",
+              "media_key": "3_2102336274690609152",
+              "start": 41,
+              "url": "https://t.co/8ztllYZIDs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102336280503947631",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102336274690609152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 278,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "If宵￼崎奏唔玩音樂玩攝影？\n#prsk #prsk_cos #プロセカ #男娘 https://t.co/8ztllYZIDs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122519358815772675",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27276,
+          "following_count": 12386,
+          "like_count": 160382,
+          "listed_count": 57,
+          "media_count": 8424,
+          "tweet_count": 67957
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-20T14:33:47.000Z",
+        "description": "Idk\n+852人です",
+        "id": "1538892793426288640",
+        "is_identity_verified": false,
+        "location": "上水轉車站-上水總站",
+        "most_recent_tweet_id": "2121058615071264915",
+        "name": "我家的宵崎奏坐978去上課",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538892793426288640/1789311278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099149757956673536/FutxFg2v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 6,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "Kanade_978",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

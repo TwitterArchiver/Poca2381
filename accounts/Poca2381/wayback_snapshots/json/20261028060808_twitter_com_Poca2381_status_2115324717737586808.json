@@ -1,0 +1,701 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2115324717737586808",
+    "created_at": "2026-10-28T06:08:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:08:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115324717737586808"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 95,
+          "start": 84,
+          "tag": "kigurumiㅤㅤ"
+        },
+        {
+          "end": 101,
+          "start": 96,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 110,
+          "start": 102,
+          "tag": "Firefly"
+        },
+        {
+          "end": 119,
+          "start": 111,
+          "tag": "cosplay"
+        },
+        {
+          "end": 124,
+          "start": 120,
+          "tag": "cos"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1556856405843329025",
+          "start": 3,
+          "username": "ruwuth"
+        },
+        {
+          "end": 63,
+          "id": "1004366669613940737",
+          "start": 52,
+          "username": "Kurrai6095"
+        },
+        {
+          "end": 81,
+          "id": "1499286077110030342",
+          "start": 68,
+          "username": "KittyNuzzles"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Redirect to @Habib02. -- Profile link: https://t.‍co/h",
+          "display_url": "x.com/yukifartlek",
+          "end": 139,
+          "expanded_url": "https://x.com/yukifartlek",
+          "images": [
+            {
+              "height": 240,
+              "url": "https://pbs.twimg.com/news_img/2104400031818420224/Rr_zaa-8?format=jpg&name=orig",
+              "width": 720
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2104400031818420224/Rr_zaa-8?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 125,
+          "status": 200,
+          "title": ". (@yukifartlek) on X",
+          "unwound_url": "https://x.com/yukifartlek",
+          "url": "https://t.co/h"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115324717737586808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115187008629035424",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ruwuth: ✨ lost among the stars~ ✨\n\n迷失在星海之间 \n\n📸: @Kurrai6095 \n🏠💡 @KittyNuzzles \n\n#kigurumiㅤㅤ #着ぐるみ #Firefly #cosplay #cos https://t.co/h…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1086,
+        "media_key": "3_2115183357114171392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqkDnubwAAoa9u.jpg",
+        "width": 724
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2115183535711739906",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqkOBDaYAI2wLx.jpg",
+        "width": 724
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2115183627214651392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVqkTV7aAAAkEf0.jpg",
+        "width": 724
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2115324717737586808",
+        "created_at": "2026-10-28T06:08:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115324717737586808"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 95,
+              "start": 84,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 101,
+              "start": 96,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 110,
+              "start": 102,
+              "tag": "Firefly"
+            },
+            {
+              "end": 119,
+              "start": 111,
+              "tag": "cosplay"
+            },
+            {
+              "end": 124,
+              "start": 120,
+              "tag": "cos"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1556856405843329025",
+              "start": 3,
+              "username": "ruwuth"
+            },
+            {
+              "end": 63,
+              "id": "1004366669613940737",
+              "start": 52,
+              "username": "Kurrai6095"
+            },
+            {
+              "end": 81,
+              "id": "1499286077110030342",
+              "start": 68,
+              "username": "KittyNuzzles"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Redirect to @Habib02. -- Profile link: https://t.‍co/h",
+              "display_url": "x.com/yukifartlek",
+              "end": 139,
+              "expanded_url": "https://x.com/yukifartlek",
+              "images": [
+                {
+                  "height": 240,
+                  "url": "https://pbs.twimg.com/news_img/2104400031818420224/Rr_zaa-8?format=jpg&name=orig",
+                  "width": 720
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2104400031818420224/Rr_zaa-8?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 125,
+              "status": 200,
+              "title": ". (@yukifartlek) on X",
+              "unwound_url": "https://x.com/yukifartlek",
+              "url": "https://t.co/h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115324717737586808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115187008629035424",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ruwuth: ✨ lost among the stars~ ✨\n\n迷失在星海之间 \n\n📸: @Kurrai6095 \n🏠💡 @KittyNuzzles \n\n#kigurumiㅤㅤ #着ぐるみ #Firefly #cosplay #cos https://t.co/h…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115183357114171392",
+            "3_2115183535711739906",
+            "3_2115183627214651392"
+          ]
+        },
+        "author_id": "1556856405843329025",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2115187008629035424",
+        "created_at": "2026-10-27T21:00:55.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T22:00:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115187008629035424"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 83,
+              "start": 72,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 89,
+              "start": 84,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 98,
+              "start": 90,
+              "tag": "Firefly"
+            },
+            {
+              "end": 107,
+              "start": 99,
+              "tag": "cosplay"
+            },
+            {
+              "end": 112,
+              "start": 108,
+              "tag": "cos"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 51,
+              "id": "1004366669613940737",
+              "start": 40,
+              "username": "Kurrai6095"
+            },
+            {
+              "end": 69,
+              "id": "1499286077110030342",
+              "start": 56,
+              "username": "KittyNuzzles"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hw7V0AIDK7",
+              "end": 136,
+              "expanded_url": "https://x.com/ruwuth/status/2115187008629035424/photo/1",
+              "media_key": "3_2115183357114171392",
+              "start": 113,
+              "url": "https://t.co/hw7V0AIDK7"
+            },
+            {
+              "display_url": "pic.x.com/hw7V0AIDK7",
+              "end": 136,
+              "expanded_url": "https://x.com/ruwuth/status/2115187008629035424/photo/1",
+              "media_key": "3_2115183535711739906",
+              "start": 113,
+              "url": "https://t.co/hw7V0AIDK7"
+            },
+            {
+              "display_url": "pic.x.com/hw7V0AIDK7",
+              "end": 136,
+              "expanded_url": "https://x.com/ruwuth/status/2115187008629035424/photo/1",
+              "media_key": "3_2115183627214651392",
+              "start": 113,
+              "url": "https://t.co/hw7V0AIDK7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115187008629035424",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115183357114171392"
+          },
+          {
+            "media_key": "3_2115183535711739906"
+          },
+          {
+            "media_key": "3_2115183627214651392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 860,
+          "like_count": 62,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "✨ lost among the stars~ ✨\n\n迷失在星海之间 \n\n📸: @Kurrai6095 \n🏠💡 @KittyNuzzles \n\n#kigurumiㅤㅤ #着ぐるみ #Firefly #cosplay #cos https://t.co/hw7V0AIDK7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2115324727300616453",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26766,
+          "following_count": 12021,
+          "like_count": 159361,
+          "listed_count": 54,
+          "media_count": 7910,
+          "tweet_count": 65503
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-09T04:14:35.000Z",
+        "description": "dolls",
+        "id": "1556856405843329025",
+        "is_identity_verified": false,
+        "location": "Seattle, WA",
+        "most_recent_tweet_id": "2115196190174360060",
+        "name": "ruth🔜KumoriCon26",
+        "pinned_tweet_id": "2019256808016359772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1556856405843329025/1792554556",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112753051958431744/fjvdMuFn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 789,
+          "like_count": 7097,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "ruwuth",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-06T14:17:29.000Z",
+        "description": "resident 23-year old filipino kig !! || PFP 📸: @YinCollie || characters - Marie 🌱🦑 @Mzdodo599, and Agnes Tachyon 🧪💉 @jsensei3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 47,
+                "username": "YinCollie"
+              },
+              {
+                "end": 93,
+                "start": 83,
+                "username": "Mzdodo599"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "jsensei3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kurrai.straw.page",
+                "end": 23,
+                "expanded_url": "https://kurrai.straw.page",
+                "start": 0,
+                "url": "https://t.co/Wq5fzCVb5C"
+              }
+            ]
+          }
+        },
+        "id": "1004366669613940737",
+        "is_identity_verified": false,
+        "location": "North of Seattle, WA",
+        "most_recent_tweet_id": "2115242005332889874",
+        "name": "kurrai🌱🧪",
+        "pinned_tweet_id": "2115076618410705049",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1004366669613940737/1782095465",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102810812490645504/8OriMx0a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1224,
+          "following_count": 4928,
+          "like_count": 113274,
+          "listed_count": 3,
+          "media_count": 679,
+          "tweet_count": 3863
+        },
+        "url": "https://t.co/Wq5fzCVb5C",
+        "username": "Kurrai6095",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-03T07:30:35.000Z",
+        "description": "✨ Masker ✨ \nFurry Acc: @YinCollie\nLatex Acc: @PhoebeFurry \nENG/中文 | NSFW",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "YinCollie"
+              },
+              {
+                "end": 57,
+                "start": 45,
+                "username": "PhoebeFurry"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yincollie.com",
+                "end": 23,
+                "expanded_url": "http://yincollie.com",
+                "start": 0,
+                "url": "https://t.co/aZs3tYcSMw"
+              }
+            ]
+          }
+        },
+        "id": "1499286077110030342",
+        "is_identity_verified": false,
+        "location": "Seattle, WA",
+        "most_recent_tweet_id": "2115188552044777579",
+        "name": "✨ Princess Kitty ✨",
+        "pinned_tweet_id": "1775787284161581529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1499286077110030342/1721967697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816690182932045824/lf6FKecY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12337,
+          "following_count": 1807,
+          "like_count": 20792,
+          "listed_count": 51,
+          "media_count": 59,
+          "tweet_count": 2137
+        },
+        "url": "https://t.co/aZs3tYcSMw",
+        "username": "KittyNuzzles",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117923038197116928"
+      ],
+      "media_source_tweet_id": [
+        "2117923216010137912"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118341261065384367",
+    "created_at": "2026-11-05T13:54:48.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:54:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118341261065384367"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 71,
+          "start": 59,
+          "tag": "first_klass"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1323156771087605760",
+          "start": 3,
+          "username": "ts_reona"
+        },
+        {
+          "end": 37,
+          "id": "728998006930825217",
+          "start": 28,
+          "username": "sk42_kig"
+        },
+        {
+          "end": 56,
+          "id": "1606695204035039232",
+          "start": 42,
+          "username": "firstklass_jp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Mzc9QUW7R1",
+          "end": 95,
+          "expanded_url": "https://x.com/ts_reona/status/2117923216010137912/video/1",
+          "media_key": "13_2117923038197116928",
+          "start": 72,
+          "url": "https://t.co/Mzc9QUW7R1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118341261065384367",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2117923038197116928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117923216010137912",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ts_reona: 撮影の合間に！🎯\n\n📸 : @sk42_kig\n🏠 : @firstklass_jp \n\n#first_klass https://t.co/Mzc9QUW7R1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28092,
+        "height": 1194,
+        "media_key": "13_2117923038197116928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117923038197116928/img/qeki3KwQCPexQFia.jpg",
+        "public_metrics": {
+          "view_count": 2389
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117923038197116928/vid/avc1/320x530/MT3b2HSOC975AZ7z.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117923038197116928/vid/avc1/480x796/eCR8vAb3F0DBB3z5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117923038197116928/vid/avc1/720x1194/aDl-FURcT9J8AH3z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117923038197116928/pl/UvzwwmW-dnj_vhdb.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117923038197116928"
+          ],
+          "media_source_tweet_id": [
+            "2117923216010137912"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118341261065384367",
+        "created_at": "2026-11-05T13:54:48.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:54:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118341261065384367"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 71,
+              "start": 59,
+              "tag": "first_klass"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1323156771087605760",
+              "start": 3,
+              "username": "ts_reona"
+            },
+            {
+              "end": 37,
+              "id": "728998006930825217",
+              "start": 28,
+              "username": "sk42_kig"
+            },
+            {
+              "end": 56,
+              "id": "1606695204035039232",
+              "start": 42,
+              "username": "firstklass_jp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mzc9QUW7R1",
+              "end": 95,
+              "expanded_url": "https://x.com/ts_reona/status/2117923216010137912/video/1",
+              "media_key": "13_2117923038197116928",
+              "start": 72,
+              "url": "https://t.co/Mzc9QUW7R1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118341261065384367",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2117923038197116928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117923216010137912",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ts_reona: 撮影の合間に！🎯\n\n📸 : @sk42_kig\n🏠 : @firstklass_jp \n\n#first_klass https://t.co/Mzc9QUW7R1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117923038197116928"
+          ]
+        },
+        "author_id": "1323156771087605760",
+        "conversation_id": "2117923216010137912",
+        "created_at": "2026-11-04T10:13:38.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:13:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117923216010137912"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 57,
+              "start": 45,
+              "tag": "first_klass"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 23,
+              "id": "728998006930825217",
+              "start": 14,
+              "username": "sk42_kig"
+            },
+            {
+              "end": 42,
+              "id": "1606695204035039232",
+              "start": 28,
+              "username": "firstklass_jp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mzc9QUW7R1",
+              "end": 81,
+              "expanded_url": "https://x.com/ts_reona/status/2117923216010137912/video/1",
+              "media_key": "13_2117923038197116928",
+              "start": 58,
+              "url": "https://t.co/Mzc9QUW7R1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117923216010137912",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2117923038197116928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 95,
+          "impression_count": 6120,
+          "like_count": 419,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "撮影の合間に！🎯\n\n📸 : @sk42_kig\n🏠 : @firstklass_jp \n\n#first_klass https://t.co/Mzc9QUW7R1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2118341269529444784",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27062,
+          "following_count": 12227,
+          "like_count": 159993,
+          "listed_count": 56,
+          "media_count": 8133,
+          "tweet_count": 66847
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-02T06:55:44.000Z",
+        "description": "温泉とサウナと着ぐるみさんがあれば生きていける\n澪音奈(2020/11/2),渡辺曜(2022/3/1),中野五月(2024/6/14),ユキ(あみこみちゃん)(2024/12/10),杏山カズサ(2025/8/5),常闇トワ(2025/8/29),ユーベル(2026/6/17)",
+        "id": "1323156771087605760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117923216010137912",
+        "name": "TK_2(タク)",
+        "pinned_tweet_id": "1961262649007833212",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1323156771087605760/1757080861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1961378982080991232/Y7VhHXbu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6708,
+          "following_count": 1993,
+          "like_count": 48967,
+          "listed_count": 35,
+          "media_count": 1188,
+          "tweet_count": 9767
+        },
+        "url": "",
+        "username": "ts_reona",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-07T17:20:43.000Z",
+        "description": "JP kigurumi cosplayer | photographer | streamer | YouTube:https://t.co/gjpTpFdWCM sub:@sk42_sub",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 86,
+                "username": "sk42_sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/c/@skrm42",
+                "end": 81,
+                "expanded_url": "http://youtube.com/c/@skrm42",
+                "start": 58,
+                "url": "https://t.co/gjpTpFdWCM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twpf.jp/sk42_kig",
+                "end": 23,
+                "expanded_url": "http://twpf.jp/sk42_kig",
+                "start": 0,
+                "url": "https://t.co/qJHc3R4K4m"
+              }
+            ]
+          }
+        },
+        "id": "728998006930825217",
+        "is_identity_verified": false,
+        "location": "Saitama, Japan",
+        "most_recent_tweet_id": "2117936536725671984",
+        "name": "sk42_kig",
+        "pinned_tweet_id": "2108860091072151579",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/728998006930825217/1791628986",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108870932727271425/dlNfcTnc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5627,
+          "following_count": 482,
+          "like_count": 39110,
+          "listed_count": 43,
+          "media_count": 304,
+          "tweet_count": 44219
+        },
+        "url": "https://t.co/qJHc3R4K4m",
+        "username": "sk42_kig",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-24T16:56:08.000Z",
+        "description": "With adorable kigs, embark on an adventurous journey! Smiles and excitement await!\n与可爱的kig一起踏上冒险的旅程! 笑容和兴奋在等着你!\n#kigurumi",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 121,
+                "start": 112,
+                "tag": "kigurumi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCNmR9…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/channel/UCNmR9NNMLlJsLsqBdjgfD8Q",
+                "start": 0,
+                "url": "https://t.co/sWSfdUdFJ1"
+              }
+            ]
+          }
+        },
+        "id": "1606695204035039232",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2118176233133654458",
+        "name": "First Klass",
+        "pinned_tweet_id": "1935306502220431456",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1606695204035039232/1720856444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1721913908137717760/6MrYXC3p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2631,
+          "following_count": 68,
+          "like_count": 351,
+          "listed_count": 13,
+          "media_count": 80,
+          "tweet_count": 412
+        },
+        "url": "https://t.co/sWSfdUdFJ1",
+        "username": "firstklass_jp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

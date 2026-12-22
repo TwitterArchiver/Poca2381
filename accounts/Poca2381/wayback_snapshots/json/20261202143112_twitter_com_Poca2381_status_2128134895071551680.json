@@ -1,0 +1,518 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2127919870457323791",
+    "created_at": "2026-12-02T14:31:12.000Z",
+    "display_text_range": [
+      38,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T15:31:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128134895071551680"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1242427279386394625",
+          "start": 0,
+          "username": "Ml10000official"
+        },
+        {
+          "end": 27,
+          "id": "1557662041548079104",
+          "start": 17,
+          "username": "4rohaCyan"
+        },
+        {
+          "end": 37,
+          "id": "1537832063117586435",
+          "start": 28,
+          "username": "ilya_c4t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128134895071551680",
+    "in_reply_to_user_id": "1242427279386394625",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127919870457323791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ml10000official @4rohaCyan @ilya_c4t 可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2730,
+        "media_key": "3_2127919864300105729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYfj16Ya8AEp-Oe.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2127919870457323791",
+        "created_at": "2026-12-02T14:31:12.000Z",
+        "display_text_range": [
+          38,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T15:31:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128134895071551680"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1242427279386394625",
+              "start": 0,
+              "username": "Ml10000official"
+            },
+            {
+              "end": 27,
+              "id": "1557662041548079104",
+              "start": 17,
+              "username": "4rohaCyan"
+            },
+            {
+              "end": 37,
+              "id": "1537832063117586435",
+              "start": 28,
+              "username": "ilya_c4t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128134895071551680",
+        "in_reply_to_user_id": "1242427279386394625",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127919870457323791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ml10000official @4rohaCyan @ilya_c4t 可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127919864300105729"
+          ]
+        },
+        "author_id": "1242427279386394625",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2127919870457323791",
+        "created_at": "2026-12-02T00:16:46.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T01:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127919870457323791"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 33,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 48,
+              "start": 43,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 59,
+              "start": 49,
+              "tag": "BanGDream"
+            },
+            {
+              "end": 71,
+              "start": 61,
+              "tag": "AveMujica"
+            },
+            {
+              "end": 77,
+              "start": 72,
+              "tag": "三角初華"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1557662041548079104",
+              "start": 4,
+              "username": "4rohaCyan"
+            },
+            {
+              "end": 30,
+              "id": "1537832063117586435",
+              "start": 21,
+              "username": "ilya_c4t"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BEia6Iy2QV",
+              "end": 101,
+              "expanded_url": "https://x.com/Ml10000official/status/2127919870457323791/photo/1",
+              "media_key": "3_2127919864300105729",
+              "start": 78,
+              "url": "https://t.co/BEia6Iy2QV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127919870457323791",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127919864300105729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1154,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "📷/🎨:@4rohaCyan \n祥ちゃん:@ilya_c4t \n\n#kigurumi #着ぐるみ #BanGDream  #AveMujica #三角初華 https://t.co/BEia6Iy2QV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128134895071551680",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27637,
+          "following_count": 12892,
+          "like_count": 162047,
+          "listed_count": 57,
+          "media_count": 8752,
+          "tweet_count": 70820
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-24T12:26:23.000Z",
+        "description": "日本留学中/黒舘ハルナ、 三角初華、(?) /扩列大欢迎！                                                                                        ❤️@ilya_c4t",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 128,
+                "start": 119,
+                "username": "ilya_c4t"
+              }
+            ]
+          }
+        },
+        "id": "1242427279386394625",
+        "is_identity_verified": false,
+        "location": "キヴォトス",
+        "most_recent_tweet_id": "2127919870457323791",
+        "name": "ml10000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1242427279386394625/1758467484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854546697093025792/fzX2CcgZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2152,
+          "following_count": 622,
+          "like_count": 5774,
+          "listed_count": 20,
+          "media_count": 68,
+          "tweet_count": 1954
+        },
+        "url": "",
+        "username": "Ml10000official",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T09:35:59.000Z",
+        "description": "新人kig，大概是旮旯厨？👻成分复杂（）角色是🍉西瓜冰棒爱好者&🍳🍚爱好者 非常可爱的小识🍙:@4KeyCyan 非常可爱的妹妹🥒:@Asuka000728",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 47,
+                "username": "4KeyCyan"
+              },
+              {
+                "end": 78,
+                "start": 66,
+                "username": "Asuka000728"
+              }
+            ]
+          }
+        },
+        "id": "1557662041548079104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128035088382439548",
+        "name": "千夜",
+        "pinned_tweet_id": "1955606833697316875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557662041548079104/1743498392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1988160038423457794/YAIr2Wtr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1377,
+          "following_count": 281,
+          "like_count": 844,
+          "listed_count": 9,
+          "media_count": 36,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "4rohaCyan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-17T16:18:40.000Z",
+        "description": "这里是伊莉雅 我是清水嘛？我觉得我是 我最爱的宝宝@Ml10000official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 25,
+                "username": "Ml10000official"
+              }
+            ]
+          }
+        },
+        "id": "1537832063117586435",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127946436499440044",
+        "name": "ilya伊莉雅ilya",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1537832063117586435/1767860064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980214211566313472/05oofs_P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5099,
+          "following_count": 681,
+          "like_count": 10269,
+          "listed_count": 33,
+          "media_count": 133,
+          "tweet_count": 803
+        },
+        "url": "",
+        "username": "ilya_c4t",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

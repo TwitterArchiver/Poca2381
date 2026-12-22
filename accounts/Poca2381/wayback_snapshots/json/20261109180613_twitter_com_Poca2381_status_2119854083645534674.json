@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119762671759413249"
+      ],
+      "media_source_tweet_id": [
+        "2119762745977716840"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2119854083645534674",
+    "created_at": "2026-11-09T18:06:13.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T19:06:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119854083645534674"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 80,
+          "start": 71,
+          "tag": "kigurumi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1711285815408820224",
+          "start": 3,
+          "username": "ZincSunrise"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6ooj8WV27I",
+          "end": 104,
+          "expanded_url": "https://x.com/ZincSunrise/status/2119762745977716840/video/1",
+          "media_key": "13_2119762671759413249",
+          "start": 81,
+          "url": "https://t.co/6ooj8WV27I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119854083645534674",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119762671759413249"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119762745977716840",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ZincSunrise: 沉迷于水声的娃娃…\n这样的呼吸，让我很舒服哦❤️\n\n虽然很笨拙..\n但这才更像是娃娃嘛～\n真想一口吃掉呢\n\n#kigurumi https://t.co/6ooj8WV27I"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17418,
+        "height": 1920,
+        "media_key": "13_2119762671759413249",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119762671759413249/img/LoCUtBuD_W0N5Ejw.jpg",
+        "public_metrics": {
+          "view_count": 2404
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119762671759413249/vid/avc1/720x1280/OUP1q6MxZKjVsZRC.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119762671759413249/vid/avc1/480x852/wwL04K4xM_ZWVPto.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119762671759413249/vid/avc1/1080x1920/LeSI7W6oy4M0JvU7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119762671759413249/pl/VzXR_UakbKbzaNkn.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119762671759413249/vid/avc1/320x568/-azcxdK9-jvlYYmj.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119762671759413249"
+          ],
+          "media_source_tweet_id": [
+            "2119762745977716840"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2119854083645534674",
+        "created_at": "2026-11-09T18:06:13.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:06:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119854083645534674"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 80,
+              "start": 71,
+              "tag": "kigurumi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1711285815408820224",
+              "start": 3,
+              "username": "ZincSunrise"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6ooj8WV27I",
+              "end": 104,
+              "expanded_url": "https://x.com/ZincSunrise/status/2119762745977716840/video/1",
+              "media_key": "13_2119762671759413249",
+              "start": 81,
+              "url": "https://t.co/6ooj8WV27I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119854083645534674",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119762671759413249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119762745977716840",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ZincSunrise: 沉迷于水声的娃娃…\n这样的呼吸，让我很舒服哦❤️\n\n虽然很笨拙..\n但这才更像是娃娃嘛～\n真想一口吃掉呢\n\n#kigurumi https://t.co/6ooj8WV27I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119762671759413249"
+          ]
+        },
+        "author_id": "1711285815408820224",
+        "conversation_id": "2119762745977716840",
+        "created_at": "2026-11-09T12:03:16.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T13:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119762745977716840"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 63,
+              "start": 54,
+              "tag": "kigurumi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6ooj8WV27I",
+              "end": 87,
+              "expanded_url": "https://x.com/ZincSunrise/status/2119762745977716840/video/1",
+              "media_key": "13_2119762671759413249",
+              "start": 64,
+              "url": "https://t.co/6ooj8WV27I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119762745977716840",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119762671759413249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 5258,
+          "like_count": 340,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "沉迷于水声的娃娃…\n这样的呼吸，让我很舒服哦❤️\n\n虽然很笨拙..\n但这才更像是娃娃嘛～\n真想一口吃掉呢\n\n#kigurumi https://t.co/6ooj8WV27I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2119854083645534674",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27177,
+          "following_count": 12280,
+          "like_count": 160185,
+          "listed_count": 56,
+          "media_count": 8254,
+          "tweet_count": 67282
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-09T07:42:59.000Z",
+        "description": "let's make it count~\n让我们珍惜每一天 ヽ( ^ω^ ゞ )",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/ZincSunrise",
+                "end": 23,
+                "expanded_url": "https://github.com/ZincSunrise",
+                "start": 0,
+                "url": "https://t.co/dbeFEegfCv"
+              }
+            ]
+          }
+        },
+        "id": "1711285815408820224",
+        "is_identity_verified": false,
+        "location": "魔fa♂森林",
+        "most_recent_tweet_id": "2119851578689773575",
+        "name": "初锌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711285815408820224/1740605277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956032024164360194/bSGV86lh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7970,
+          "following_count": 673,
+          "like_count": 4703,
+          "listed_count": 30,
+          "media_count": 242,
+          "tweet_count": 3386
+        },
+        "url": "https://t.co/dbeFEegfCv",
+        "username": "ZincSunrise",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112980351513481216",
+        "3_2112980351572209664"
+      ],
+      "media_source_tweet_id": [
+        "2113070833002549351",
+        "2113070833002549351"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2113499473464975449",
+    "created_at": "2026-10-23T05:15:16.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T06:15:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113499473464975449"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cGSFmfl4Ec",
+          "end": 61,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+          "media_key": "3_2112980351513481216",
+          "start": 38,
+          "url": "https://t.co/cGSFmfl4Ec"
+        },
+        {
+          "display_url": "pic.x.com/cGSFmfl4Ec",
+          "end": 61,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+          "media_key": "3_2112980351572209664",
+          "start": 38,
+          "url": "https://t.co/cGSFmfl4Ec"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113499473464975449",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112980351513481216"
+      },
+      {
+        "media_key": "3_2112980351572209664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113070833002549351",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 老头的霸之意志早已超越生理本能了： https://t.co/cGSFmfl4Ec"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1365,
+        "media_key": "3_2112980351513481216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVLQb0VXUAAPQ8C.jpg",
+        "width": 719
+      },
+      {
+        "height": 1277,
+        "media_key": "3_2112980351572209664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVLQb0jXcAAddxl.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112980351513481216",
+            "3_2112980351572209664"
+          ],
+          "media_source_tweet_id": [
+            "2113070833002549351",
+            "2113070833002549351"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2113499473464975449",
+        "created_at": "2026-10-23T05:15:16.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:15:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113499473464975449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cGSFmfl4Ec",
+              "end": 61,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+              "media_key": "3_2112980351513481216",
+              "start": 38,
+              "url": "https://t.co/cGSFmfl4Ec"
+            },
+            {
+              "display_url": "pic.x.com/cGSFmfl4Ec",
+              "end": 61,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+              "media_key": "3_2112980351572209664",
+              "start": 38,
+              "url": "https://t.co/cGSFmfl4Ec"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113499473464975449",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112980351513481216"
+          },
+          {
+            "media_key": "3_2112980351572209664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113070833002549351",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 老头的霸之意志早已超越生理本能了： https://t.co/cGSFmfl4Ec"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112980351513481216",
+            "3_2112980351572209664"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2113070833002549351",
+        "created_at": "2026-10-22T00:52:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T01:52:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113070833002549351"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cGSFmfl4Ec",
+              "end": 41,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+              "media_key": "3_2112980351513481216",
+              "start": 18,
+              "url": "https://t.co/cGSFmfl4Ec"
+            },
+            {
+              "display_url": "pic.x.com/cGSFmfl4Ec",
+              "end": 41,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2113070833002549351/photo/1",
+              "media_key": "3_2112980351572209664",
+              "start": 18,
+              "url": "https://t.co/cGSFmfl4Ec"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113070833002549351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112980351513481216"
+          },
+          {
+            "media_key": "3_2112980351572209664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 234,
+          "impression_count": 476006,
+          "like_count": 2733,
+          "quote_count": 1,
+          "reply_count": 407,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "老头的霸之意志早已超越生理本能了： https://t.co/cGSFmfl4Ec"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2113499473464975449",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26621,
+          "following_count": 11952,
+          "like_count": 159237,
+          "listed_count": 54,
+          "media_count": 7803,
+          "tweet_count": 64874
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | CN/EN/JP | まのさば好き | 友跨但永不翻车 | 想当猫猫\n日语号：@NihonKanjousen\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 88,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 65,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2113490681675329744",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1787143538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23514,
+          "following_count": 908,
+          "like_count": 38273,
+          "listed_count": 37,
+          "media_count": 3732,
+          "tweet_count": 15187
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

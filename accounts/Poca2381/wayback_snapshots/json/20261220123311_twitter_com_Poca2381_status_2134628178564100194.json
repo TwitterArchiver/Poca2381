@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133965200072343556"
+      ],
+      "media_source_tweet_id": [
+        "2133965232347512989"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2134628178564100194",
+    "created_at": "2026-12-20T12:33:11.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T13:33:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134628178564100194"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1743696070771716096",
+          "start": 3,
+          "username": "Devin45849"
+        },
+        {
+          "end": 44,
+          "id": "716502708266659844",
+          "start": 31,
+          "username": "qiufengruoli"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dFk6z7ktUY",
+          "end": 68,
+          "expanded_url": "https://x.com/Devin45849/status/2133965232347512989/video/1",
+          "media_key": "13_2133965200072343556",
+          "start": 45,
+          "url": "https://t.co/dFk6z7ktUY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134628178564100194",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2133965200072343556"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133965232347512989",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Devin45849: 白胶是对的\n📷&amp;✂️：@qiufengruoli https://t.co/dFk6z7ktUY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 29141,
+        "height": 720,
+        "media_key": "13_2133965200072343556",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133965200072343556/img/bfdg93FdNcC15Zs2.jpg",
+        "public_metrics": {
+          "view_count": 18988
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133965200072343556/vid/avc1/480x270/j8tOohu8h1SgZhMv.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133965200072343556/vid/avc1/640x360/yCUrp2NxAy-pfH5i.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133965200072343556/vid/avc1/1280x720/6k1rVMTLtivwRwS5.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133965200072343556/pl/Cmkyae840AiwcxTd.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133965200072343556"
+          ],
+          "media_source_tweet_id": [
+            "2133965232347512989"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2134628178564100194",
+        "created_at": "2026-12-20T12:33:11.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T13:33:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134628178564100194"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1743696070771716096",
+              "start": 3,
+              "username": "Devin45849"
+            },
+            {
+              "end": 44,
+              "id": "716502708266659844",
+              "start": 31,
+              "username": "qiufengruoli"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dFk6z7ktUY",
+              "end": 68,
+              "expanded_url": "https://x.com/Devin45849/status/2133965232347512989/video/1",
+              "media_key": "13_2133965200072343556",
+              "start": 45,
+              "url": "https://t.co/dFk6z7ktUY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134628178564100194",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133965200072343556"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133965232347512989",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Devin45849: 白胶是对的\n📷&amp;✂️：@qiufengruoli https://t.co/dFk6z7ktUY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133965200072343556"
+          ]
+        },
+        "author_id": "1743696070771716096",
+        "conversation_id": "2133965232347512989",
+        "created_at": "2026-12-18T16:38:53.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T17:38:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133965232347512989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "716502708266659844",
+              "start": 15,
+              "username": "qiufengruoli"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dFk6z7ktUY",
+              "end": 52,
+              "expanded_url": "https://x.com/Devin45849/status/2133965232347512989/video/1",
+              "media_key": "13_2133965200072343556",
+              "start": 29,
+              "url": "https://t.co/dFk6z7ktUY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133965232347512989",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133965200072343556"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 262,
+          "impression_count": 35046,
+          "like_count": 1003,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "白胶是对的\n📷&amp;✂️：@qiufengruoli https://t.co/dFk6z7ktUY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2134628188043330038",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28141,
+          "following_count": 13301,
+          "like_count": 163370,
+          "listed_count": 56,
+          "media_count": 9138,
+          "tweet_count": 73220
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-06T18:08:52.000Z",
+        "description": "目前在成都喵/喜欢一切可爱的事物OwO喜欢被摸肚肚/七咕噜咪萌新",
+        "id": "1743696070771716096",
+        "is_identity_verified": false,
+        "location": "七咕噜米国",
+        "most_recent_tweet_id": "2134327066141319290",
+        "name": "悠洛OuO",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743696070771716096/1772009303",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069466404286550016/75W6s0Fj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 1798,
+          "like_count": 1906,
+          "listed_count": 3,
+          "media_count": 9,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "Devin45849",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-03T05:48:52.000Z",
+        "description": "愿我有生之年，得见您君临天下。",
+        "id": "716502708266659844",
+        "is_identity_verified": false,
+        "location": "Wan Chai District, Hong Kong",
+        "most_recent_tweet_id": "2134022314446737474",
+        "name": "秋枫若离",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/927433555440951297/FXCZ_uBg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2329,
+          "following_count": 132,
+          "like_count": 71,
+          "listed_count": 16,
+          "media_count": 16,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "qiufengruoli",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

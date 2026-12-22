@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116566340848803840"
+      ],
+      "media_source_tweet_id": [
+        "2116567338975670749"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations about going out.",
+          "id": "1045046778876153856",
+          "name": "Going Out"
+        }
+      }
+    ],
+    "conversation_id": "2116847913498476936",
+    "created_at": "2026-11-01T11:00:46.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T12:00:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116847913498476936"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 69,
+          "start": 60,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 74,
+          "start": 70,
+          "tag": "万圣节"
+        },
+        {
+          "end": 78,
+          "start": 75,
+          "tag": "调教"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1647184134790414336",
+          "start": 3,
+          "username": "ACE458998127846"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WOEOaIkqiw",
+          "end": 102,
+          "expanded_url": "https://x.com/ACE458998127846/status/2116567338975670749/video/1",
+          "media_key": "13_2116566340848803840",
+          "start": 79,
+          "url": "https://t.co/WOEOaIkqiw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116847913498476936",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116566340848803840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116567338975670749",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ACE458998127846: 万圣夜，外出被主人控制调教！\n娃娃要受不了啦～\n\n虚拟演绎，里面没塞小玩貝！\n#kigurumi #万圣节 #调教 https://t.co/WOEOaIkqiw"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 44046,
+        "height": 1920,
+        "media_key": "13_2116566340848803840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116566340848803840/img/AdZUk2hV8o-TH0cX.jpg",
+        "public_metrics": {
+          "view_count": 7633
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116566340848803840/vid/avc1/320x568/QQvfO9sdbAp0_6Cz.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116566340848803840/vid/avc1/480x852/WEpIvomF41I0HsAA.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116566340848803840/vid/avc1/720x1280/t6RQAxokFwsuuAHt.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116566340848803840/pl/PvSbsj-JyaCPfmf1.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116566340848803840"
+          ],
+          "media_source_tweet_id": [
+            "2116567338975670749"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2116847913498476936",
+        "created_at": "2026-11-01T11:00:46.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116847913498476936"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 69,
+              "start": 60,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 74,
+              "start": 70,
+              "tag": "万圣节"
+            },
+            {
+              "end": 78,
+              "start": 75,
+              "tag": "调教"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1647184134790414336",
+              "start": 3,
+              "username": "ACE458998127846"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WOEOaIkqiw",
+              "end": 102,
+              "expanded_url": "https://x.com/ACE458998127846/status/2116567338975670749/video/1",
+              "media_key": "13_2116566340848803840",
+              "start": 79,
+              "url": "https://t.co/WOEOaIkqiw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116847913498476936",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116566340848803840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116567338975670749",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ACE458998127846: 万圣夜，外出被主人控制调教！\n娃娃要受不了啦～\n\n虚拟演绎，里面没塞小玩貝！\n#kigurumi #万圣节 #调教 https://t.co/WOEOaIkqiw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116566340848803840"
+          ]
+        },
+        "author_id": "1647184134790414336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2116567338975670749",
+        "created_at": "2026-10-31T16:25:52.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:25:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116567338975670749"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 39,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 53,
+              "start": 49,
+              "tag": "万圣节"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "调教"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WOEOaIkqiw",
+              "end": 81,
+              "expanded_url": "https://x.com/ACE458998127846/status/2116567338975670749/video/1",
+              "media_key": "13_2116566340848803840",
+              "start": 58,
+              "url": "https://t.co/WOEOaIkqiw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116567338975670749",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116566340848803840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 122,
+          "impression_count": 14112,
+          "like_count": 358,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "万圣夜，外出被主人控制调教！\n娃娃要受不了啦～\n\n虚拟演绎，里面没塞小玩貝！\n#kigurumi #万圣节 #调教 https://t.co/WOEOaIkqiw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116847913498476936",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26967,
+          "following_count": 12105,
+          "like_count": 159497,
+          "listed_count": 55,
+          "media_count": 8024,
+          "tweet_count": 66112
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-15T10:24:48.000Z",
+        "description": "kigurumi、latex \nQ:1639997319 群:1106437878\n18+kigurumi群:1011553738",
+        "id": "1647184134790414336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116567338975670749",
+        "name": "春日真昼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647184134790414336/1793191409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085232473169125376/AuLfyuKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1995,
+          "following_count": 790,
+          "like_count": 76,
+          "listed_count": 6,
+          "media_count": 89,
+          "tweet_count": 100
+        },
+        "url": "",
+        "username": "ACE458998127846",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

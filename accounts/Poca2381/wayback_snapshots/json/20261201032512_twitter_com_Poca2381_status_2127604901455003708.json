@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127377858205212672"
+      ],
+      "media_source_tweet_id": [
+        "2127378040959475908"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127604901455003708",
+    "created_at": "2026-12-01T03:25:12.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:25:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127604901455003708"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 29,
+          "tag": "千早愛音"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2053067502838534146",
+          "start": 3,
+          "username": "JieTou63608"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pAiGpXv4zJ",
+          "end": 58,
+          "expanded_url": "https://x.com/JieTou63608/status/2127378040959475908/video/1",
+          "media_key": "13_2127377858205212672",
+          "start": 35,
+          "url": "https://t.co/pAiGpXv4zJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127604901455003708",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2127377858205212672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127378040959475908",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JieTou63608: 很青春\n高松灯：@小初\n#千早愛音 https://t.co/pAiGpXv4zJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 32181,
+        "height": 720,
+        "media_key": "13_2127377858205212672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127377858205212672/img/n_YB8AoylkKmk63Z.jpg",
+        "public_metrics": {
+          "view_count": 3937
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127377858205212672/vid/avc1/480x270/hW7WVy7NFQTNQf7I.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127377858205212672/vid/avc1/640x360/xqxPDqoAdSYNxlgJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127377858205212672/vid/avc1/1280x720/F0AD5-oeIMbeAMcM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127377858205212672/pl/iCNYT1HiUDNkR8WO.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127377858205212672"
+          ],
+          "media_source_tweet_id": [
+            "2127378040959475908"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127604901455003708",
+        "created_at": "2026-12-01T03:25:12.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:25:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127604901455003708"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "千早愛音"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2053067502838534146",
+              "start": 3,
+              "username": "JieTou63608"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pAiGpXv4zJ",
+              "end": 58,
+              "expanded_url": "https://x.com/JieTou63608/status/2127378040959475908/video/1",
+              "media_key": "13_2127377858205212672",
+              "start": 35,
+              "url": "https://t.co/pAiGpXv4zJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127604901455003708",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2127377858205212672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127378040959475908",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JieTou63608: 很青春\n高松灯：@小初\n#千早愛音 https://t.co/pAiGpXv4zJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127377858205212672"
+          ]
+        },
+        "author_id": "2053067502838534146",
+        "conversation_id": "2127378040959475908",
+        "created_at": "2026-11-30T12:23:44.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:23:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127378040959475908"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 12,
+              "tag": "千早愛音"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pAiGpXv4zJ",
+              "end": 41,
+              "expanded_url": "https://x.com/JieTou63608/status/2127378040959475908/video/1",
+              "media_key": "13_2127377858205212672",
+              "start": 18,
+              "url": "https://t.co/pAiGpXv4zJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127378040959475908",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2127377858205212672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 121,
+          "impression_count": 7771,
+          "like_count": 546,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "很青春\n高松灯：@小初\n#千早愛音 https://t.co/pAiGpXv4zJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127604915463929862",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27600,
+          "following_count": 12828,
+          "like_count": 161766,
+          "listed_count": 57,
+          "media_count": 8714,
+          "tweet_count": 70388
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T11:00:57.000Z",
+        "description": "春が来て 君の居る世界\n春天来到你所在的世界",
+        "id": "2053067502838534146",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127497394619355465",
+        "name": "晓🦌",
+        "pinned_tweet_id": "2092129230280921201",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053067502838534146/1787636839",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122531085649342465/_Guxn2qF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1556,
+          "following_count": 146,
+          "like_count": 947,
+          "listed_count": 7,
+          "media_count": 50,
+          "tweet_count": 559
+        },
+        "url": "",
+        "username": "JieTou63608",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

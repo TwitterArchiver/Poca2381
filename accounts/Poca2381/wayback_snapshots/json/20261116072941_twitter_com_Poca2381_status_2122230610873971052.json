@@ -1,0 +1,488 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122054068810248192"
+      ],
+      "media_source_tweet_id": [
+        "2122055564117336436"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2122230610873971052",
+    "created_at": "2026-11-16T07:29:41.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:29:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122230610873971052"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 44,
+          "start": 35,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 53,
+          "start": 45,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1567137888256819201",
+          "start": 3,
+          "username": "llllost23333"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xVH07Qibu4",
+          "end": 77,
+          "expanded_url": "https://x.com/llllost23333/status/2122055564117336436/video/1",
+          "media_key": "13_2122054068810248192",
+          "start": 54,
+          "url": "https://t.co/xVH07Qibu4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122230610873971052",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122054068810248192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122055564117336436",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @llllost23333: 感觉这么拍不色(｡í ˰ ì｡)\n#kigurumi #cosplay https://t.co/xVH07Qibu4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 190845,
+        "height": 2560,
+        "media_key": "13_2122054068810248192",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122054068810248192/img/c4ouJDNHCRz0Yb93.jpg",
+        "public_metrics": {
+          "view_count": 1641
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122054068810248192/vid/avc1/320x568/9UWqkHZhPwgjrfYh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122054068810248192/pl/iVSIbbGTGgiQKUvt.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122054068810248192/vid/avc1/480x852/yKqCBLGPmgSKmdOl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122054068810248192/vid/avc1/720x1280/ImvPVmW-AuHigM5k.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122054068810248192/vid/avc1/1440x2560/-AWbANMAqOVWB4s-.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122054068810248192"
+          ],
+          "media_source_tweet_id": [
+            "2122055564117336436"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2122230610873971052",
+        "created_at": "2026-11-16T07:29:41.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:29:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122230610873971052"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 44,
+              "start": 35,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 53,
+              "start": 45,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1567137888256819201",
+              "start": 3,
+              "username": "llllost23333"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xVH07Qibu4",
+              "end": 77,
+              "expanded_url": "https://x.com/llllost23333/status/2122055564117336436/video/1",
+              "media_key": "13_2122054068810248192",
+              "start": 54,
+              "url": "https://t.co/xVH07Qibu4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122230610873971052",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122054068810248192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122055564117336436",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @llllost23333: 感觉这么拍不色(｡í ˰ ì｡)\n#kigurumi #cosplay https://t.co/xVH07Qibu4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122054068810248192"
+          ]
+        },
+        "author_id": "1567137888256819201",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2122055564117336436",
+        "created_at": "2026-11-15T19:54:07.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:54:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122055564117336436"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 17,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 35,
+              "start": 27,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xVH07Qibu4",
+              "end": 59,
+              "expanded_url": "https://x.com/llllost23333/status/2122055564117336436/video/1",
+              "media_key": "13_2122054068810248192",
+              "start": 36,
+              "url": "https://t.co/xVH07Qibu4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122055564117336436",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122054068810248192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 3913,
+          "like_count": 342,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "感觉这么拍不色(｡í ˰ ì｡)\n#kigurumi #cosplay https://t.co/xVH07Qibu4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122230610873971052",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27263,
+          "following_count": 12378,
+          "like_count": 160349,
+          "listed_count": 57,
+          "media_count": 8395,
+          "tweet_count": 67880
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T13:09:41.000Z",
+        "description": "喜好是女装和kigurumi～☆\n角色有白洲梓，兴登堡和森亚露露卡～欢迎扩列～♡\n随缘更新(ᗜ ˰ ᗜ)\n偶尔可能会一些涩涩的内容......",
+        "id": "1567137888256819201",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122055564117336436",
+        "name": "游游游游魂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567137888256819201/1794312307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000619461859221504/f66h3a4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3392,
+          "following_count": 113,
+          "like_count": 10,
+          "listed_count": 15,
+          "media_count": 42,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "llllost23333",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

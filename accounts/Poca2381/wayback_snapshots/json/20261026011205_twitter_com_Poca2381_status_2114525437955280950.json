@@ -1,0 +1,702 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114069036401397760",
+        "3_2114069037269606400"
+      ],
+      "media_source_tweet_id": [
+        "2114069056626258223",
+        "2114069056626258223"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2114525437955280950",
+    "created_at": "2026-10-26T01:12:05.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T02:12:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114525437955280950"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 28,
+          "tag": "明日方舟"
+        },
+        {
+          "end": 45,
+          "start": 34,
+          "tag": "Arknightsㅤ"
+        },
+        {
+          "end": 52,
+          "start": 47,
+          "tag": "阿尔图罗"
+        },
+        {
+          "end": 57,
+          "start": 54,
+          "tag": "男娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1802378683543695360",
+          "start": 3,
+          "username": "MokuyukiWWW"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2Ex3B0V1VQ",
+          "end": 81,
+          "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+          "media_key": "3_2114069036401397760",
+          "start": 58,
+          "url": "https://t.co/2Ex3B0V1VQ"
+        },
+        {
+          "display_url": "pic.x.com/2Ex3B0V1VQ",
+          "end": 81,
+          "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+          "media_key": "3_2114069037269606400",
+          "start": 58,
+          "url": "https://t.co/2Ex3B0V1VQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114525437955280950",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114069036401397760"
+      },
+      {
+        "media_key": "3_2114069037269606400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114069056626258223",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MokuyukiWWW: “整点大家爱看的”\n\n#明日方舟\n#Arknightsㅤ \n#阿尔图罗 \n#男娘 https://t.co/2Ex3B0V1VQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114069036401397760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVaulnlbkAA7yYO.jpg",
+        "width": 984
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114069037269606400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVaulq0bYAA66_O.jpg",
+        "width": 1065
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114069036401397760",
+            "3_2114069037269606400"
+          ],
+          "media_source_tweet_id": [
+            "2114069056626258223",
+            "2114069056626258223"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2114525437955280950",
+        "created_at": "2026-10-26T01:12:05.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:12:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114525437955280950"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 45,
+              "start": 34,
+              "tag": "Arknightsㅤ"
+            },
+            {
+              "end": 52,
+              "start": 47,
+              "tag": "阿尔图罗"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "男娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1802378683543695360",
+              "start": 3,
+              "username": "MokuyukiWWW"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Ex3B0V1VQ",
+              "end": 81,
+              "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+              "media_key": "3_2114069036401397760",
+              "start": 58,
+              "url": "https://t.co/2Ex3B0V1VQ"
+            },
+            {
+              "display_url": "pic.x.com/2Ex3B0V1VQ",
+              "end": 81,
+              "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+              "media_key": "3_2114069037269606400",
+              "start": 58,
+              "url": "https://t.co/2Ex3B0V1VQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114525437955280950",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114069036401397760"
+          },
+          {
+            "media_key": "3_2114069037269606400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114069056626258223",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MokuyukiWWW: “整点大家爱看的”\n\n#明日方舟\n#Arknightsㅤ \n#阿尔图罗 \n#男娘 https://t.co/2Ex3B0V1VQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114069036401397760",
+            "3_2114069037269606400"
+          ]
+        },
+        "author_id": "1802378683543695360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2114069056626258223",
+        "created_at": "2026-10-24T18:58:35.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:58:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114069056626258223"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 11,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 28,
+              "start": 17,
+              "tag": "Arknightsㅤ"
+            },
+            {
+              "end": 35,
+              "start": 30,
+              "tag": "阿尔图罗"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Ex3B0V1VQ",
+              "end": 64,
+              "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+              "media_key": "3_2114069036401397760",
+              "start": 41,
+              "url": "https://t.co/2Ex3B0V1VQ"
+            },
+            {
+              "display_url": "pic.x.com/2Ex3B0V1VQ",
+              "end": 64,
+              "expanded_url": "https://x.com/MokuyukiWWW/status/2114069056626258223/photo/1",
+              "media_key": "3_2114069037269606400",
+              "start": 41,
+              "url": "https://t.co/2Ex3B0V1VQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114069056626258223",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114069036401397760"
+          },
+          {
+            "media_key": "3_2114069037269606400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 2809,
+          "like_count": 322,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "“整点大家爱看的”\n\n#明日方舟\n#Arknightsㅤ \n#阿尔图罗 \n#男娘 https://t.co/2Ex3B0V1VQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2114525437955280950",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26710,
+          "following_count": 11983,
+          "like_count": 159080,
+          "listed_count": 54,
+          "media_count": 7842,
+          "tweet_count": 65067
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-16T16:32:39.000Z",
+        "description": "娚♂ /賽博御姐\n「自娛自樂」\n //隨便發點 感謝喜歡//",
+        "id": "1802378683543695360",
+        "is_identity_verified": false,
+        "location": "Terra",
+        "most_recent_tweet_id": "2114437602233499742",
+        "name": "聖路彌埃『𝔖𝔞𝔫𝔏𝔲𝔪𝔦𝔢𝔯𝔢』",
+        "pinned_tweet_id": "2100076369556471907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802378683543695360/1788606173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090813838316933120/DrnhA-FC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 408,
+          "like_count": 17928,
+          "listed_count": 2,
+          "media_count": 68,
+          "tweet_count": 1097
+        },
+        "url": "",
+        "username": "MokuyukiWWW",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

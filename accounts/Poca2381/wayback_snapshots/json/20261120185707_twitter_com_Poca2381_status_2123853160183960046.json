@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123775146670632960"
+      ],
+      "media_source_tweet_id": [
+        "2123775271686058376"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2123853160183960046",
+    "created_at": "2026-11-20T18:57:07.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T19:57:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123853160183960046"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1671327267694469120",
+          "start": 3,
+          "username": "UsU0o0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ykzvIdJZtG",
+          "end": 42,
+          "expanded_url": "https://x.com/UsU0o0/status/2123775271686058376/video/1",
+          "media_key": "13_2123775146670632960",
+          "start": 19,
+          "url": "https://t.co/ykzvIdJZtG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123853160183960046",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2123775146670632960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123775271686058376",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @UsU0o0: 真面目是…？ https://t.co/ykzvIdJZtG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7214,
+        "height": 1920,
+        "media_key": "13_2123775146670632960",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123775146670632960/img/niDY0QGYtNC7mwCA.jpg",
+        "public_metrics": {
+          "view_count": 1259
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123775146670632960/vid/avc1/320x568/6aQFDckjcQgSV57F.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123775146670632960/vid/avc1/480x852/7HWaUeN_ue_PNaA0.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123775146670632960/vid/avc1/720x1280/nUzp3qAEvKILmpEH.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123775146670632960/pl/6MvyqtFUqfGaKEgM.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123775146670632960"
+          ],
+          "media_source_tweet_id": [
+            "2123775271686058376"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2123853160183960046",
+        "created_at": "2026-11-20T18:57:07.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:57:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123853160183960046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1671327267694469120",
+              "start": 3,
+              "username": "UsU0o0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ykzvIdJZtG",
+              "end": 42,
+              "expanded_url": "https://x.com/UsU0o0/status/2123775271686058376/video/1",
+              "media_key": "13_2123775146670632960",
+              "start": 19,
+              "url": "https://t.co/ykzvIdJZtG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123853160183960046",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123775146670632960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123775271686058376",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @UsU0o0: 真面目是…？ https://t.co/ykzvIdJZtG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123775146670632960"
+          ]
+        },
+        "author_id": "1671327267694469120",
+        "conversation_id": "2123775271686058376",
+        "created_at": "2026-11-20T13:47:37.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:47:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123775271686058376"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ykzvIdJZtG",
+              "end": 30,
+              "expanded_url": "https://x.com/UsU0o0/status/2123775271686058376/video/1",
+              "media_key": "13_2123775146670632960",
+              "start": 7,
+              "url": "https://t.co/ykzvIdJZtG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123775271686058376",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123775146670632960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 3885,
+          "like_count": 240,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "真面目是…？ https://t.co/ykzvIdJZtG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2123853171839930850",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27355,
+          "following_count": 12410,
+          "like_count": 160547,
+          "listed_count": 57,
+          "media_count": 8504,
+          "tweet_count": 68322
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-21T01:20:54.000Z",
+        "description": "持续低浮上中 爱人:@landerguo 🩵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "landerguo"
+              }
+            ]
+          }
+        },
+        "id": "1671327267694469120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123795758927561155",
+        "name": "雨栖 | ウスです。",
+        "pinned_tweet_id": "2096552431140385056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671327267694469120/1771856881",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015214901044674560/YMvgXLia_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8770,
+          "following_count": 1325,
+          "like_count": 20267,
+          "listed_count": 56,
+          "media_count": 260,
+          "tweet_count": 1209
+        },
+        "url": "",
+        "username": "UsU0o0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

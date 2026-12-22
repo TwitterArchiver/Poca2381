@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130472107184451584"
+      ],
+      "media_source_tweet_id": [
+        "2130472114641838564"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247288073542463488",
+          "name": "Virtual YouTubers"
+        }
+      }
+    ],
+    "conversation_id": "2130472313053401103",
+    "created_at": "2026-12-09T01:19:16.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T02:19:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130472313053401103"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 43,
+          "start": 32,
+          "tag": "kigurumiㅤㅤ"
+        },
+        {
+          "end": 49,
+          "start": 44,
+          "tag": "凑阿库娅"
+        },
+        {
+          "end": 55,
+          "start": 50,
+          "tag": "湊あくあ"
+        },
+        {
+          "end": 67,
+          "start": 56,
+          "tag": "minatoaqua"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2028397856814764032",
+          "start": 3,
+          "username": "Poca5150"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VB2zNGK3bV",
+          "end": 91,
+          "expanded_url": "https://x.com/Poca5150/status/2130472114641838564/photo/1",
+          "media_key": "3_2130472107184451584",
+          "start": 68,
+          "url": "https://t.co/VB2zNGK3bV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130472313053401103",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130472107184451584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130472114641838564",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Poca5150: 试穿新衣服\n这个睡衣好像有点点小了\n#kigurumiㅤㅤ #凑阿库娅 #湊あくあ #minatoaqua https://t.co/VB2zNGK3bV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130472107184451584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZD1GACbcAAnsez.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130472107180191744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZD1GABacAAa9Y6.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2130472107184435200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZD1GACbMAAGjsx.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130472107184451584"
+          ],
+          "media_source_tweet_id": [
+            "2130472114641838564"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2130472313053401103",
+        "created_at": "2026-12-09T01:19:16.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:19:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130472313053401103"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 32,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 49,
+              "start": 44,
+              "tag": "凑阿库娅"
+            },
+            {
+              "end": 55,
+              "start": 50,
+              "tag": "湊あくあ"
+            },
+            {
+              "end": 67,
+              "start": 56,
+              "tag": "minatoaqua"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2028397856814764032",
+              "start": 3,
+              "username": "Poca5150"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VB2zNGK3bV",
+              "end": 91,
+              "expanded_url": "https://x.com/Poca5150/status/2130472114641838564/photo/1",
+              "media_key": "3_2130472107184451584",
+              "start": 68,
+              "url": "https://t.co/VB2zNGK3bV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130472313053401103",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130472107184451584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130472114641838564",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Poca5150: 试穿新衣服\n这个睡衣好像有点点小了\n#kigurumiㅤㅤ #凑阿库娅 #湊あくあ #minatoaqua https://t.co/VB2zNGK3bV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130472107184451584",
+            "3_2130472107180191744",
+            "3_2130472107184435200"
+          ]
+        },
+        "author_id": "2028397856814764032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2130472114641838564",
+        "created_at": "2026-12-09T01:18:29.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:18:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130472114641838564"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 18,
+              "tag": "kigurumiㅤㅤ"
+            },
+            {
+              "end": 35,
+              "start": 30,
+              "tag": "凑阿库娅"
+            },
+            {
+              "end": 41,
+              "start": 36,
+              "tag": "湊あくあ"
+            },
+            {
+              "end": 53,
+              "start": 42,
+              "tag": "minatoaqua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VB2zNGK3bV",
+              "end": 77,
+              "expanded_url": "https://x.com/Poca5150/status/2130472114641838564/photo/1",
+              "media_key": "3_2130472107184451584",
+              "start": 54,
+              "url": "https://t.co/VB2zNGK3bV"
+            },
+            {
+              "display_url": "pic.x.com/VB2zNGK3bV",
+              "end": 77,
+              "expanded_url": "https://x.com/Poca5150/status/2130472114641838564/photo/2",
+              "media_key": "3_2130472107180191744",
+              "start": 54,
+              "url": "https://t.co/VB2zNGK3bV"
+            },
+            {
+              "display_url": "pic.x.com/VB2zNGK3bV",
+              "end": 77,
+              "expanded_url": "https://x.com/Poca5150/status/2130472114641838564/photo/3",
+              "media_key": "3_2130472107184435200",
+              "start": 54,
+              "url": "https://t.co/VB2zNGK3bV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130472114641838564",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130472107184451584"
+          },
+          {
+            "media_key": "3_2130472107180191744"
+          },
+          {
+            "media_key": "3_2130472107184435200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "试穿新衣服\n这个睡衣好像有点点小了\n#kigurumiㅤㅤ #凑阿库娅 #湊あくあ #minatoaqua https://t.co/VB2zNGK3bV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2130472313053401103",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27752,
+          "following_count": 13056,
+          "like_count": 162647,
+          "listed_count": 57,
+          "media_count": 8898,
+          "tweet_count": 71931
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-03-02T09:11:59.000Z",
+        "description": "是  @Poca2381 的逃生仓\n娃娃专用号",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "Poca2381"
+              }
+            ]
+          }
+        },
+        "id": "2028397856814764032",
+        "is_identity_verified": false,
+        "location": "香港上水",
+        "most_recent_tweet_id": "2130472114641838564",
+        "name": "早露夸夸兔",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028397856814764032/1772520202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029095703281324032/rQmNHPkP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1338,
+          "following_count": 1619,
+          "like_count": 1855,
+          "listed_count": 5,
+          "media_count": 310,
+          "tweet_count": 2593
+        },
+        "url": "",
+        "username": "Poca5150",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

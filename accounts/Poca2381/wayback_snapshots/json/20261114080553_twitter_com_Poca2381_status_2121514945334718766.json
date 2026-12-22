@@ -1,0 +1,526 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121173964521353216",
+        "3_2121173984461152256",
+        "3_2121173999795466240",
+        "13_2121174045752532992"
+      ],
+      "media_source_tweet_id": [
+        "2121174095102673348",
+        "2121174095102673348",
+        "2121174095102673348",
+        "2121174095102673348"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2121514945334718766",
+    "created_at": "2026-11-14T08:05:53.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:05:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121514945334718766"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 42,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 57,
+          "start": 52,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 64,
+          "start": 58,
+          "tag": "latex"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1812822938728726528",
+          "start": 3,
+          "username": "hukouya"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/k9DiUYXweM",
+          "end": 88,
+          "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/1",
+          "media_key": "3_2121173964521353216",
+          "start": 65,
+          "url": "https://t.co/k9DiUYXweM"
+        },
+        {
+          "display_url": "pic.x.com/k9DiUYXweM",
+          "end": 88,
+          "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/2",
+          "media_key": "3_2121173984461152256",
+          "start": 65,
+          "url": "https://t.co/k9DiUYXweM"
+        },
+        {
+          "display_url": "pic.x.com/k9DiUYXweM",
+          "end": 88,
+          "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/3",
+          "media_key": "3_2121173999795466240",
+          "start": 65,
+          "url": "https://t.co/k9DiUYXweM"
+        },
+        {
+          "display_url": "pic.x.com/k9DiUYXweM",
+          "end": 88,
+          "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/4",
+          "media_key": "13_2121174045752532992",
+          "start": 65,
+          "url": "https://t.co/k9DiUYXweM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121514945334718766",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121173964521353216"
+      },
+      {
+        "media_key": "3_2121173984461152256"
+      },
+      {
+        "media_key": "3_2121173999795466240"
+      },
+      {
+        "media_key": "13_2121174045752532992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121174095102673348",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hukouya: 理论上来说不应该在这个号发，但是我觉得很涩气所以还是发了\n#kigurumi #着ぐるみ #latex https://t.co/k9DiUYXweM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2121173964521353216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_se3YaMAAVqkZ.jpg",
+        "width": 2732
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121173984461152256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_sgBqbYAAL8dq.jpg",
+        "width": 2732
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121173999795466240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_sg6yacAA9d6X.jpg",
+        "width": 2732
+      },
+      {
+        "duration_ms": 18681,
+        "height": 1280,
+        "media_key": "13_2121174045752532992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121174045752532992/img/M9J0GfxXpiGPDdhc.jpg",
+        "public_metrics": {
+          "view_count": 1144
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121174045752532992/vid/avc1/320x568/eSsQPhZVIcRYGR8j.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121174045752532992/vid/avc1/480x852/R1v379-z0R_TicqB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121174045752532992/vid/avc1/720x1280/cfyrE1GnS_n0SjkS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121174045752532992/pl/EQl46GF05YeNRGXr.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121173964521353216",
+            "3_2121173984461152256",
+            "3_2121173999795466240",
+            "13_2121174045752532992"
+          ],
+          "media_source_tweet_id": [
+            "2121174095102673348",
+            "2121174095102673348",
+            "2121174095102673348",
+            "2121174095102673348"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2121514945334718766",
+        "created_at": "2026-11-14T08:05:53.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:05:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121514945334718766"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 42,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 57,
+              "start": 52,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 64,
+              "start": 58,
+              "tag": "latex"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1812822938728726528",
+              "start": 3,
+              "username": "hukouya"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 88,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/1",
+              "media_key": "3_2121173964521353216",
+              "start": 65,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 88,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/2",
+              "media_key": "3_2121173984461152256",
+              "start": 65,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 88,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/3",
+              "media_key": "3_2121173999795466240",
+              "start": 65,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 88,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/4",
+              "media_key": "13_2121174045752532992",
+              "start": 65,
+              "url": "https://t.co/k9DiUYXweM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121514945334718766",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121173964521353216"
+          },
+          {
+            "media_key": "3_2121173984461152256"
+          },
+          {
+            "media_key": "3_2121173999795466240"
+          },
+          {
+            "media_key": "13_2121174045752532992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121174095102673348",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hukouya: 理论上来说不应该在这个号发，但是我觉得很涩气所以还是发了\n#kigurumi #着ぐるみ #latex https://t.co/k9DiUYXweM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121173964521353216",
+            "3_2121173984461152256",
+            "3_2121173999795466240",
+            "13_2121174045752532992"
+          ]
+        },
+        "author_id": "1812822938728726528",
+        "conversation_id": "2121174095102673348",
+        "created_at": "2026-11-13T09:31:28.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:31:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121174095102673348"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 51,
+              "start": 45,
+              "tag": "latex"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 75,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/1",
+              "media_key": "3_2121173964521353216",
+              "start": 52,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 75,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/2",
+              "media_key": "3_2121173984461152256",
+              "start": 52,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 75,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/photo/3",
+              "media_key": "3_2121173999795466240",
+              "start": 52,
+              "url": "https://t.co/k9DiUYXweM"
+            },
+            {
+              "display_url": "pic.x.com/k9DiUYXweM",
+              "end": 75,
+              "expanded_url": "https://x.com/hukouya/status/2121174095102673348/video/4",
+              "media_key": "13_2121174045752532992",
+              "start": 52,
+              "url": "https://t.co/k9DiUYXweM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121174095102673348",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121173964521353216"
+          },
+          {
+            "media_key": "3_2121173984461152256"
+          },
+          {
+            "media_key": "3_2121173999795466240"
+          },
+          {
+            "media_key": "13_2121174045752532992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 9767,
+          "like_count": 837,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "理论上来说不应该在这个号发，但是我觉得很涩气所以还是发了\n#kigurumi #着ぐるみ #latex https://t.co/k9DiUYXweM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2121514945334718766",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27221,
+          "following_count": 12349,
+          "like_count": 160277,
+          "listed_count": 57,
+          "media_count": 8352,
+          "tweet_count": 67672
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-15T12:14:13.000Z",
+        "description": "天下第一年猪、肉圆子兼任哥布林大祭司填充物。\n应该是个清水推吧（？\n没心没肺吃得多，四肢发达睡得香，憨了吧唧好欺负。",
+        "id": "1812822938728726528",
+        "is_identity_verified": false,
+        "location": "金陵",
+        "most_recent_tweet_id": "2121478566479335801",
+        "name": "萤户InHue",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812822938728726528/1788153490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100992415628771328/nu1SEPkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3132,
+          "following_count": 4736,
+          "like_count": 19128,
+          "listed_count": 15,
+          "media_count": 154,
+          "tweet_count": 3552
+        },
+        "url": "",
+        "username": "hukouya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

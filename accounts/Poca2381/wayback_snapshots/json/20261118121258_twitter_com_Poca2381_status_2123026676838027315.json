@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122551732651847680"
+      ],
+      "media_source_tweet_id": [
+        "2122551781364486362"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "conversation_id": "2123026676838027315",
+    "created_at": "2026-11-18T12:12:58.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T13:12:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123026676838027315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1633715238322466817",
+          "start": 3,
+          "username": "plumedream233"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hi4aLAvCFk",
+          "end": 79,
+          "expanded_url": "https://x.com/plumedream233/status/2122551781364486362/video/1",
+          "media_key": "13_2122551732651847680",
+          "start": 56,
+          "url": "https://t.co/hi4aLAvCFk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123026676838027315",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2122551732651847680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122551781364486362",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @plumedream233: 5k的粉丝福利贴贴视频，谢谢支持与陪伴。也很喜欢和可爱的小男娘们贴贴哦~ https://t.co/hi4aLAvCFk"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 47879,
+        "height": 720,
+        "media_key": "13_2122551732651847680",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122551732651847680/img/_oVlXy6n5TIeY6OS.jpg",
+        "public_metrics": {
+          "view_count": 56414
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122551732651847680/vid/avc1/480x270/XGJ34kCfb2dc0E3y.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122551732651847680/vid/avc1/640x360/c8Xn06Vsr4uV8kSe.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122551732651847680/vid/avc1/1280x720/-d0EDvI8MtiM8FTE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122551732651847680/pl/M8wd6Adl88dxA3hm.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122551732651847680"
+          ],
+          "media_source_tweet_id": [
+            "2122551781364486362"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2123026676838027315",
+        "created_at": "2026-11-18T12:12:58.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123026676838027315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1633715238322466817",
+              "start": 3,
+              "username": "plumedream233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hi4aLAvCFk",
+              "end": 79,
+              "expanded_url": "https://x.com/plumedream233/status/2122551781364486362/video/1",
+              "media_key": "13_2122551732651847680",
+              "start": 56,
+              "url": "https://t.co/hi4aLAvCFk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123026676838027315",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122551732651847680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122551781364486362",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @plumedream233: 5k的粉丝福利贴贴视频，谢谢支持与陪伴。也很喜欢和可爱的小男娘们贴贴哦~ https://t.co/hi4aLAvCFk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122551732651847680"
+          ]
+        },
+        "author_id": "1633715238322466817",
+        "conversation_id": "2122551781364486362",
+        "created_at": "2026-11-17T04:45:54.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:45:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122551781364486362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hi4aLAvCFk",
+              "end": 60,
+              "expanded_url": "https://x.com/plumedream233/status/2122551781364486362/video/1",
+              "media_key": "13_2122551732651847680",
+              "start": 37,
+              "url": "https://t.co/hi4aLAvCFk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122551781364486362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122551732651847680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1250,
+          "impression_count": 113935,
+          "like_count": 3479,
+          "quote_count": 1,
+          "reply_count": 30,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "5k的粉丝福利贴贴视频，谢谢支持与陪伴。也很喜欢和可爱的小男娘们贴贴哦~ https://t.co/hi4aLAvCFk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "HK",
+              "full_name": "Hong Kong Special Administrative Region, Hong Kong",
+              "geo": {
+                "coordinates": [
+                  114.16667,
+                  22.25
+                ],
+                "type": "Point"
+              },
+              "locality": "Hong Kong Special Administrative Region"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2123026676838027315",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27311,
+          "following_count": 12397,
+          "like_count": 160490,
+          "listed_count": 58,
+          "media_count": 8448,
+          "tweet_count": 68152
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T06:24:16.000Z",
+        "description": "在到处流浪的...圣女，圣女会温柔待每一个人的忏悔或者倾诉，引领指明方向。请不要对光芒产生过近距离...会烧伤别人的，保持距离就可以温暖下去。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ZypVzDRP-H4xM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ZypVzDRP-H4xMTA1",
+                "start": 0,
+                "url": "https://t.co/T7IWsxdw5M"
+              }
+            ]
+          }
+        },
+        "id": "1633715238322466817",
+        "is_identity_verified": false,
+        "location": "命运齿轮的夹缝",
+        "most_recent_tweet_id": "2122994301089223074",
+        "name": "圣女白羽梦",
+        "pinned_tweet_id": "2112422616489427253",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1633715238322466817/1792475866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111071705984819200/o1z5A-uV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5608,
+          "following_count": 788,
+          "like_count": 12536,
+          "listed_count": 11,
+          "media_count": 893,
+          "tweet_count": 7908
+        },
+        "url": "https://t.co/T7IWsxdw5M",
+        "username": "plumedream233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

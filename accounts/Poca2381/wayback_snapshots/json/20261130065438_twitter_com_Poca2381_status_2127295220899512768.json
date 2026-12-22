@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2127220636900868584",
+    "created_at": "2026-11-30T06:54:38.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T07:54:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127295220899512768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1356507026096943107",
+          "start": 0,
+          "username": "am040305"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127295220899512768",
+    "in_reply_to_user_id": "1356507026096943107",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127220636900868584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@am040305 哇哦"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8633,
+        "height": 1920,
+        "media_key": "13_2127220607171592192",
+        "preview_image_url": "https://pbs.twimg.com/media/HYVn3yDbsAA8Hm_.jpg",
+        "public_metrics": {
+          "view_count": 915
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127220607171592192/pl/TUa2d2AsC3hv8sk5.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127220607171592192/vid/avc1/480x852/QfQlmAAQj1zEOYLo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127220607171592192/vid/avc1/720x1280/O1lJRNG54jhSvJVP.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127220607171592192/vid/avc1/1080x1920/FGxTkIf7qQ-TLrAk.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127220607171592192/vid/avc1/320x568/H9FD7xcbKrSwVCrz.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2127220636900868584",
+        "created_at": "2026-11-30T06:54:38.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127295220899512768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1356507026096943107",
+              "start": 0,
+              "username": "am040305"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127295220899512768",
+        "in_reply_to_user_id": "1356507026096943107",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127220636900868584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@am040305 哇哦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127220607171592192"
+          ]
+        },
+        "author_id": "1356507026096943107",
+        "conversation_id": "2127220636900868584",
+        "created_at": "2026-11-30T01:58:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T02:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127220636900868584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sKRjxY3EIf",
+              "end": 164,
+              "expanded_url": "https://x.com/am040305/status/2127220636900868584/video/1",
+              "media_key": "13_2127220607171592192",
+              "start": 141,
+              "url": "https://t.co/sKRjxY3EIf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127220636900868584",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127220607171592192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 158,
+                "start": 149,
+                "tag": "Kigurumi"
+              },
+              {
+                "end": 164,
+                "start": 159,
+                "tag": "着ぐるみ"
+              }
+            ]
+          },
+          "text": "穿上紧贴全身的肉色乳胶衣，将真实的肌肤隐藏在光滑细腻的人偶外壳之下。戴上头壳，梳起可爱的双马尾，表情永远定格在甜美的微笑。镜中的自己逐渐失去原本的模样，取而代之的是一只精致的等身娃娃。不再是简单地扮演人偶，而是从肌肤到外表，彻底沉浸在成为双马尾人偶的世界中。享受这份独属于娃娃的梦幻与不真实感。\n\n#Kigurumi #着ぐるみ"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 2599,
+          "like_count": 174,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "穿上紧贴全身的肉色乳胶衣，将真实的肌肤隐藏在光滑细腻的人偶外壳之下。戴上头壳，梳起可爱的双马尾，表情永远定格在甜美的微笑。镜中的自己逐渐失去原本的模样，取而代之的是一只精致的等身娃娃。不再是简单地扮演人偶，而是从肌肤到外表，彻底沉浸在成为双马尾人偶的世界中。享受这份独属于娃娃的梦 https://t.co/sKRjxY3EIf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127295235764224300",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27570,
+          "following_count": 12771,
+          "like_count": 161620,
+          "listed_count": 57,
+          "media_count": 8685,
+          "tweet_count": 70124
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-02T07:37:38.000Z",
+        "description": "对了，我叫阿卡，我也经常来这里玩，他们都叫我卡子哥。 你愿意和我玩一辈子赛马娘吗？🚫➡️@amnfinside",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 44,
+                "username": "amnfinside"
+              }
+            ]
+          }
+        },
+        "id": "1356507026096943107",
+        "is_identity_verified": false,
+        "location": "shanghai",
+        "most_recent_tweet_id": "2127231032013533370",
+        "name": "ななeureka77",
+        "pinned_tweet_id": "2042981058346651832",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1356507026096943107/1737902668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056041648128471041/cR5Iba4V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15421,
+          "following_count": 3276,
+          "like_count": 28862,
+          "listed_count": 57,
+          "media_count": 459,
+          "tweet_count": 5369
+        },
+        "url": "",
+        "username": "am040305",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

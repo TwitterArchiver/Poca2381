@@ -1,0 +1,590 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128363904720093184"
+      ],
+      "media_source_tweet_id": [
+        "2128364074815963180"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2128629327541801075",
+    "created_at": "2026-12-03T23:15:54.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T00:15:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128629327541801075"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 20,
+          "tag": "甘雨生誕祭2026"
+        },
+        {
+          "end": 34,
+          "start": 31,
+          "tag": "原神"
+        },
+        {
+          "end": 49,
+          "start": 35,
+          "tag": "GenshinImpact"
+        },
+        {
+          "end": 56,
+          "start": 50,
+          "tag": "Ganyu"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1252218838298456064",
+          "start": 3,
+          "username": "Immortal_Akari"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0RlcWlVygz",
+          "end": 80,
+          "expanded_url": "https://x.com/Immortal_Akari/status/2128364074815963180/photo/1",
+          "media_key": "3_2128363904720093184",
+          "start": 57,
+          "url": "https://t.co/0RlcWlVygz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128629327541801075",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2128363904720093184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128364074815963180",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Immortal_Akari: #甘雨生誕祭2026 #原神 #GenshinImpact #Ganyu https://t.co/0RlcWlVygz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2128363904720093184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYl3sd2awAAfTPm.jpg",
+        "width": 2731
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2128364044008689664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYl30kvaEAAgGye.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128363904720093184"
+          ],
+          "media_source_tweet_id": [
+            "2128364074815963180"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2128629327541801075",
+        "created_at": "2026-12-03T23:15:54.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T00:15:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128629327541801075"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 20,
+              "tag": "甘雨生誕祭2026"
+            },
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "原神"
+            },
+            {
+              "end": 49,
+              "start": 35,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 56,
+              "start": 50,
+              "tag": "Ganyu"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1252218838298456064",
+              "start": 3,
+              "username": "Immortal_Akari"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0RlcWlVygz",
+              "end": 80,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2128364074815963180/photo/1",
+              "media_key": "3_2128363904720093184",
+              "start": 57,
+              "url": "https://t.co/0RlcWlVygz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128629327541801075",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128363904720093184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128364074815963180",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Immortal_Akari: #甘雨生誕祭2026 #原神 #GenshinImpact #Ganyu https://t.co/0RlcWlVygz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128363904720093184",
+            "3_2128364044008689664"
+          ]
+        },
+        "author_id": "1252218838298456064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2128364074815963180",
+        "created_at": "2026-12-03T05:41:53.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128364074815963180"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "甘雨生誕祭2026"
+            },
+            {
+              "end": 14,
+              "start": 11,
+              "tag": "原神"
+            },
+            {
+              "end": 29,
+              "start": 15,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 36,
+              "start": 30,
+              "tag": "Ganyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0RlcWlVygz",
+              "end": 60,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2128364074815963180/photo/1",
+              "media_key": "3_2128363904720093184",
+              "start": 37,
+              "url": "https://t.co/0RlcWlVygz"
+            },
+            {
+              "display_url": "pic.x.com/0RlcWlVygz",
+              "end": 60,
+              "expanded_url": "https://x.com/Immortal_Akari/status/2128364074815963180/photo/2",
+              "media_key": "3_2128364044008689664",
+              "start": 37,
+              "url": "https://t.co/0RlcWlVygz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128364074815963180",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128363904720093184"
+          },
+          {
+            "media_key": "3_2128364044008689664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 1251,
+          "like_count": 127,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "#甘雨生誕祭2026 #原神 #GenshinImpact #Ganyu https://t.co/0RlcWlVygz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128629338262421980",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27650,
+          "following_count": 12926,
+          "like_count": 162105,
+          "listed_count": 57,
+          "media_count": 8777,
+          "tweet_count": 71052
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-20T12:54:37.000Z",
+        "description": "中華圏内陸に生れる｜アイマス担当：283 イルミネ｜着ぐるみ｜音ゲー:太鼓の達人 2005.07～｜航空・鉄道｜母国語：中国語｜フォローよろしくお願いいたします",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "weibo.com/u/7849548425",
+                "end": 23,
+                "expanded_url": "https://weibo.com/u/7849548425",
+                "start": 0,
+                "url": "https://t.co/qb8rOQsZdb"
+              }
+            ]
+          }
+        },
+        "id": "1252218838298456064",
+        "is_identity_verified": false,
+        "location": "中国・重慶⇆日本・東京、大阪",
+        "most_recent_tweet_id": "2128590417876947374",
+        "name": "不滅の燈Akari▶️the first REFRAC7IONS \"Still blue\"",
+        "pinned_tweet_id": "2075892208511922414",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1252218838298456064/1783272661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610424512079880192/atA3eNg6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1384,
+          "following_count": 3294,
+          "like_count": 16993,
+          "listed_count": 20,
+          "media_count": 1395,
+          "tweet_count": 18818
+        },
+        "url": "https://t.co/qb8rOQsZdb",
+        "username": "Immortal_Akari",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

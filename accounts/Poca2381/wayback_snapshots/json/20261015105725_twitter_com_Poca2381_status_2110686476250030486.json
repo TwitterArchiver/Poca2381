@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2110686476250030486",
+    "created_at": "2026-10-15T10:57:25.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T11:57:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110686476250030486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1998983271640870913",
+          "start": 3,
+          "username": "blueicesamaOwO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110686476250030486",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110401597209821487",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @blueicesamaOwO: 过生日啦喵！🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2110686476250030486",
+        "created_at": "2026-10-15T10:57:25.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T11:57:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110686476250030486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1998983271640870913",
+              "start": 3,
+              "username": "blueicesamaOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110686476250030486",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110401597209821487",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @blueicesamaOwO: 过生日啦喵！🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1998983271640870913",
+        "conversation_id": "2110401597209821487",
+        "created_at": "2026-10-14T16:05:24.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110401597209821487"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110401597209821487",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7262,
+          "like_count": 328,
+          "quote_count": 0,
+          "reply_count": 195,
+          "retweet_count": 2
+        },
+        "reply_settings": "other",
+        "text": "过生日啦喵！🥰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2110686483313274962",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26452,
+          "following_count": 11757,
+          "like_count": 158505,
+          "listed_count": 54,
+          "media_count": 7622,
+          "tweet_count": 63725
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T05:08:57.000Z",
+        "description": "🏳️‍🌈男同/furry/INFJ-T/Apple全肯定bot/中文·日本語·ENG/网蓝/苦逼设计人/大连土著常驻沈阳/杂学/三倍厚袜/不涉政/里@blueicesamaQWQ/手帐狐🦊@ri_si16512/好哥哥👾@subt_0928/好诡秘@hikarimazu/本号关注不代表本人立场 推止推",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 75,
+                "username": "blueicesamaQWQ"
+              },
+              {
+                "end": 106,
+                "start": 95,
+                "username": "ri_si16512"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "subt_0928"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "hikarimazu"
+              }
+            ]
+          }
+        },
+        "id": "1998983271640870913",
+        "is_identity_verified": false,
+        "location": "「落し水  岐れて細き  川生る」",
+        "most_recent_tweet_id": "2110401597209821487",
+        "name": "蓝冰冰冰蓝蓝",
+        "pinned_tweet_id": "2030637705080803659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998983271640870913/1790443840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103899970151890944/7fclczdQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3528,
+          "following_count": 2024,
+          "like_count": 9045,
+          "listed_count": 3,
+          "media_count": 413,
+          "tweet_count": 1822
+        },
+        "url": "",
+        "username": "blueicesamaOwO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

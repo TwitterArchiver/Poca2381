@@ -1,0 +1,430 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2116530278332071964",
+    "created_at": "2026-11-01T07:02:08.000Z",
+    "display_text_range": [
+      22,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:02:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116787862100447293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1683218035602255872",
+          "start": 0,
+          "username": "jlxc2001"
+        },
+        {
+          "end": 21,
+          "id": "2314872278",
+          "start": 10,
+          "username": "Hayaponlog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116787862100447293",
+    "in_reply_to_user_id": "1683218035602255872",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116530278332071964",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jlxc2001 @Hayaponlog 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116530161306746880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9s98UWwAASxvv.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2116530201588871168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tASYXMAAHYX6.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2116530231695572992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tCCiXAAAUzsG.jpg",
+        "width": 4080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2116530261445734400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9tDxXWcAAAXqb.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2116530278332071964",
+        "created_at": "2026-11-01T07:02:08.000Z",
+        "display_text_range": [
+          22,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116787862100447293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1683218035602255872",
+              "start": 0,
+              "username": "jlxc2001"
+            },
+            {
+              "end": 21,
+              "id": "2314872278",
+              "start": 10,
+              "username": "Hayaponlog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116787862100447293",
+        "in_reply_to_user_id": "1683218035602255872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116530278332071964",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jlxc2001 @Hayaponlog 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116530161306746880",
+            "3_2116530201588871168",
+            "3_2116530231695572992",
+            "3_2116530261445734400"
+          ]
+        },
+        "author_id": "1683218035602255872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116530278332071964",
+        "created_at": "2026-10-31T13:58:36.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:58:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116530278332071964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "2314872278",
+              "start": 17,
+              "username": "Hayaponlog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pme2bmr5ll",
+              "end": 145,
+              "expanded_url": "https://x.com/jlxc2001/status/2116530278332071964/photo/1",
+              "media_key": "3_2116530161306746880",
+              "start": 122,
+              "url": "https://t.co/Pme2bmr5ll"
+            },
+            {
+              "display_url": "pic.x.com/Pme2bmr5ll",
+              "end": 145,
+              "expanded_url": "https://x.com/jlxc2001/status/2116530278332071964/photo/1",
+              "media_key": "3_2116530201588871168",
+              "start": 122,
+              "url": "https://t.co/Pme2bmr5ll"
+            },
+            {
+              "display_url": "pic.x.com/Pme2bmr5ll",
+              "end": 145,
+              "expanded_url": "https://x.com/jlxc2001/status/2116530278332071964/photo/1",
+              "media_key": "3_2116530231695572992",
+              "start": 122,
+              "url": "https://t.co/Pme2bmr5ll"
+            },
+            {
+              "display_url": "pic.x.com/Pme2bmr5ll",
+              "end": 145,
+              "expanded_url": "https://x.com/jlxc2001/status/2116530278332071964/photo/1",
+              "media_key": "3_2116530261445734400",
+              "start": 122,
+              "url": "https://t.co/Pme2bmr5ll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116530278332071964",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116530161306746880"
+          },
+          {
+            "media_key": "3_2116530201588871168"
+          },
+          {
+            "media_key": "3_2116530231695572992"
+          },
+          {
+            "media_key": "3_2116530261445734400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 9591,
+          "like_count": 282,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "今天在上海见到了一位日本的数码博主@Hayaponlog 我们俩都是 MikuFans交流得非常开心。一起去了上海二次元打卡地“雾雨咖啡”里面二次元浓度真的好高。有各种各样的周边，甚至还有一墙的水月雨海报。以及仿 Suica 卡的雾雨积分卡。 https://t.co/Pme2bmr5ll"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116787862100447293",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26968,
+          "following_count": 12102,
+          "like_count": 159450,
+          "listed_count": 55,
+          "media_count": 8023,
+          "tweet_count": 66055
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-23T20:50:49.000Z",
+        "description": "可能是个技术宅（\n喜欢数码，DIY还有初音未来，是产品经理（\n公司在深圳和江西萍乡，有手机或者汽车发布会的时候，发布会所在城市线下可面基\n\nこちら技術オタクです（たぶん\nガジェット、DIY、そして初音ミクが大好きなプロダクトマネージャーです。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jlxc2001.com",
+                "end": 23,
+                "expanded_url": "http://jlxc2001.com",
+                "start": 0,
+                "url": "https://t.co/625h9MQZlk"
+              }
+            ]
+          }
+        },
+        "id": "1683218035602255872",
+        "is_identity_verified": false,
+        "location": "中国深圳",
+        "most_recent_tweet_id": "2116550096871473306",
+        "name": "江灵夏草",
+        "pinned_tweet_id": "2086124504057782639",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683218035602255872/1769358574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1934604096973271040/LyHoR0xg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26503,
+          "following_count": 250,
+          "like_count": 869,
+          "listed_count": 58,
+          "media_count": 1524,
+          "tweet_count": 4009
+        },
+        "url": "https://t.co/625h9MQZlk",
+        "username": "jlxc2001",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-01-28T04:46:57.000Z",
+        "description": "スマホ、イヤホン、EVジャンルを追うライター。3度の飯よりスマホが好き　 はやぽんログ！管理人。お仕事のご依頼は下のリンクから。投稿やリンクには一部広告や提供を含みます。I'm Tech writer&influencer",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hayaponlog.com",
+                "end": 23,
+                "expanded_url": "https://hayaponlog.com",
+                "start": 0,
+                "url": "https://t.co/GaPqTasYy9"
+              }
+            ]
+          }
+        },
+        "id": "2314872278",
+        "is_identity_verified": false,
+        "location": "Japan Niigata",
+        "most_recent_tweet_id": "2116766220439769585",
+        "name": "はやぽん",
+        "pinned_tweet_id": "2115039080857882986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2314872278/1778389694",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1617888746418102275/Em37e9OA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26558,
+          "following_count": 313,
+          "like_count": 19079,
+          "listed_count": 348,
+          "media_count": 13416,
+          "tweet_count": 54287
+        },
+        "url": "https://t.co/GaPqTasYy9",
+        "username": "Hayaponlog",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

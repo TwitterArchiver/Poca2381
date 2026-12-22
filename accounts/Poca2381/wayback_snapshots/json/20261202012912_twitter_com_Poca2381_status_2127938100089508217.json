@@ -1,0 +1,458 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2127637245356298519",
+    "created_at": "2026-12-02T01:29:12.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T02:29:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127938100089508217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2055478292732694528",
+          "start": 0,
+          "username": "cyeezzzhfx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127938100089508217",
+    "in_reply_to_user_id": "2055478292732694528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127637245356298519",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cyeezzzhfx 这水月图不对吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2127637222526713856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbix_uagAAJF4c.jpg",
+        "width": 1230
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2127637245356298519",
+        "created_at": "2026-12-02T01:29:12.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:29:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127938100089508217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2055478292732694528",
+              "start": 0,
+              "username": "cyeezzzhfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127938100089508217",
+        "in_reply_to_user_id": "2055478292732694528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127637245356298519",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cyeezzzhfx 这水月图不对吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127637222526713856"
+          ]
+        },
+        "author_id": "2055478292732694528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10043651948",
+              "name": "Re:ゼロから始める異世界体験"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1229696070654889984",
+              "name": "Re:ゼロから始める異世界生活"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10046538474",
+              "name": "Guilty Gear"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1296957403020189698",
+              "name": "Re:Zero − Starting Life in Another World"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1574831043118395392",
+              "name": "Fate series"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10046538474",
+              "name": "Guilty Gear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296957403020189698",
+              "name": "Re:Zero − Starting Life in Another World"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1307106518475522049",
+              "name": "Fighting games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1574831043118395392",
+              "name": "Fate series"
+            }
+          }
+        ],
+        "conversation_id": "2127637245356298519",
+        "created_at": "2026-12-01T05:33:43.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:12:40.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127631947262472599",
+          "2127637245356298519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B4KwZGVbyf",
+              "end": 187,
+              "expanded_url": "https://x.com/cyeezzzhfx/status/2127637245356298519/photo/1",
+              "media_key": "3_2127637222526713856",
+              "start": 164,
+              "url": "https://t.co/B4KwZGVbyf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127637245356298519",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127637222526713856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "⚔️【男娘决战之巅·人气排行榜】\n\n本次南梁之巅选手集结！综合角色知名度、经典程度、角色魅力、辨识度以及圈内影响力，来一场男娘大排名。纯属个人娱乐向，不服评论区挑战！\n\n🏆 TOP 1｜阿斯托尔福（Fate）\n\n🥈 TOP 2｜菲利克斯·阿盖尔（Re:Zero）\n\n🥉 TOP 3｜布莉姬特（Guilty Gear）\n\nTOP 4｜晓山瑞希（世界计划）\n\nTOP 5｜温迪（原神）\n\nTOP 6｜秀吉（笨蛋测验召唤兽）\n\nTOP 7｜利姆露（转生史莱姆）\n\nTOP 8｜水月（明日方舟）\n\nTOP 9｜神崎日照（Blend·S）\n\nTOP 10｜真寻酱（别当欧尼酱了）\n\nTOP 11｜飞鸟奏\n\nTOP 12｜驹泽乃依\n\nTOP 13｜桐子\n\nTOP 14｜绪山真寻\n\n如果让你重新排，你心目中的冠军是谁？评论区开战！⚔️"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 2780,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "⚔️【男娘决战之巅·人气排行榜】\n\n本次南梁之巅选手集结！综合角色知名度、经典程度、角色魅力、辨识度以及圈内影响力，来一场男娘大排名。纯属个人娱乐向，不服评论区挑战！\n\n🏆 TOP 1｜阿斯托尔福（Fate）\n\n🥈 TOP 2｜菲利克斯·阿盖尔（Re:Zero）\n\n🥉 TOP 3｜布莉姬特（Guilty Gear）\n\nTOP https://t.co/B4KwZGVbyf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127938100089508217",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27625,
+          "following_count": 12871,
+          "like_count": 161939,
+          "listed_count": 57,
+          "media_count": 8735,
+          "tweet_count": 70639
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T02:40:31.000Z",
+        "description": "INTJ猫娘🐈｜心理与认知探索\n男娘保养 & 营养实践\nAI / 金融新手村",
+        "id": "2055478292732694528",
+        "is_identity_verified": false,
+        "location": "喵星（全是猫娘）",
+        "most_recent_tweet_id": "2127924831694000381",
+        "name": "Silas Ye🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2055478292732694528/1785222360",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107084608022171648/qzM7R3wk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9323,
+          "following_count": 8356,
+          "like_count": 45170,
+          "listed_count": 6,
+          "media_count": 171,
+          "tweet_count": 36494
+        },
+        "url": "",
+        "username": "cyeezzzhfx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

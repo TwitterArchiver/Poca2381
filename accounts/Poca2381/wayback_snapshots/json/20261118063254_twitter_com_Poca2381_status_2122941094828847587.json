@@ -1,0 +1,628 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122704721760878593",
+        "3_2122704743240003584",
+        "3_2122704764224102400",
+        "3_2122704796629270528"
+      ],
+      "media_source_tweet_id": [
+        "2122704813393883178",
+        "2122704813393883178",
+        "2122704813393883178",
+        "2122704813393883178"
+      ]
+    },
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2122941094828847587",
+    "created_at": "2026-11-18T06:32:54.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:32:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122941094828847587"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 28,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 43,
+          "start": 34,
+          "tag": "kigurumi"
+        },
+        {
+          "end": 52,
+          "start": 44,
+          "tag": "cosplay"
+        },
+        {
+          "end": 63,
+          "start": 53,
+          "tag": "vrchatcos"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1735636260000309249",
+          "start": 3,
+          "username": "yunjiujiu1314"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RZCEBUFBC0",
+          "end": 87,
+          "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/1",
+          "media_key": "3_2122704721760878593",
+          "start": 64,
+          "url": "https://t.co/RZCEBUFBC0"
+        },
+        {
+          "display_url": "pic.x.com/RZCEBUFBC0",
+          "end": 87,
+          "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/2",
+          "media_key": "3_2122704743240003584",
+          "start": 64,
+          "url": "https://t.co/RZCEBUFBC0"
+        },
+        {
+          "display_url": "pic.x.com/RZCEBUFBC0",
+          "end": 87,
+          "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/3",
+          "media_key": "3_2122704764224102400",
+          "start": 64,
+          "url": "https://t.co/RZCEBUFBC0"
+        },
+        {
+          "display_url": "pic.x.com/RZCEBUFBC0",
+          "end": 87,
+          "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/4",
+          "media_key": "3_2122704796629270528",
+          "start": 64,
+          "url": "https://t.co/RZCEBUFBC0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122941094828847587",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122704721760878593"
+      },
+      {
+        "media_key": "3_2122704743240003584"
+      },
+      {
+        "media_key": "3_2122704764224102400"
+      },
+      {
+        "media_key": "3_2122704796629270528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122704813393883178",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yunjiujiu1314: 草莓小裤裤owo #着ぐるみ #kigurumi #cosplay #vrchatcos https://t.co/RZCEBUFBC0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2730,
+        "media_key": "3_2122704721760878593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVcsqeaAAE7WtS.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122704743240003584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVct6fbcAAZZSQ.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122704764224102400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVcvIqbYAA4zWW.jpg",
+        "width": 2730
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122704796629270528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVcxBYbAAAWzK9.jpg",
+        "width": 2730
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122704721760878593",
+            "3_2122704743240003584",
+            "3_2122704764224102400",
+            "3_2122704796629270528"
+          ],
+          "media_source_tweet_id": [
+            "2122704813393883178",
+            "2122704813393883178",
+            "2122704813393883178",
+            "2122704813393883178"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2122941094828847587",
+        "created_at": "2026-11-18T06:32:54.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:32:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122941094828847587"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 28,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 43,
+              "start": 34,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 52,
+              "start": 44,
+              "tag": "cosplay"
+            },
+            {
+              "end": 63,
+              "start": 53,
+              "tag": "vrchatcos"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1735636260000309249",
+              "start": 3,
+              "username": "yunjiujiu1314"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 87,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/1",
+              "media_key": "3_2122704721760878593",
+              "start": 64,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 87,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/2",
+              "media_key": "3_2122704743240003584",
+              "start": 64,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 87,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/3",
+              "media_key": "3_2122704764224102400",
+              "start": 64,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 87,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/4",
+              "media_key": "3_2122704796629270528",
+              "start": 64,
+              "url": "https://t.co/RZCEBUFBC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122941094828847587",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122704721760878593"
+          },
+          {
+            "media_key": "3_2122704743240003584"
+          },
+          {
+            "media_key": "3_2122704764224102400"
+          },
+          {
+            "media_key": "3_2122704796629270528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122704813393883178",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yunjiujiu1314: 草莓小裤裤owo #着ぐるみ #kigurumi #cosplay #vrchatcos https://t.co/RZCEBUFBC0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122704721760878593",
+            "3_2122704743240003584",
+            "3_2122704764224102400",
+            "3_2122704796629270528"
+          ]
+        },
+        "author_id": "1735636260000309249",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2122704813393883178",
+        "created_at": "2026-11-17T14:54:00.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122704813393883178"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 9,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 24,
+              "start": 15,
+              "tag": "kigurumi"
+            },
+            {
+              "end": 33,
+              "start": 25,
+              "tag": "cosplay"
+            },
+            {
+              "end": 44,
+              "start": 34,
+              "tag": "vrchatcos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 68,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/1",
+              "media_key": "3_2122704721760878593",
+              "start": 45,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 68,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/2",
+              "media_key": "3_2122704743240003584",
+              "start": 45,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 68,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/3",
+              "media_key": "3_2122704764224102400",
+              "start": 45,
+              "url": "https://t.co/RZCEBUFBC0"
+            },
+            {
+              "display_url": "pic.x.com/RZCEBUFBC0",
+              "end": 68,
+              "expanded_url": "https://x.com/yunjiujiu1314/status/2122704813393883178/photo/4",
+              "media_key": "3_2122704796629270528",
+              "start": 45,
+              "url": "https://t.co/RZCEBUFBC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122704813393883178",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122704721760878593"
+          },
+          {
+            "media_key": "3_2122704743240003584"
+          },
+          {
+            "media_key": "3_2122704764224102400"
+          },
+          {
+            "media_key": "3_2122704796629270528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 119,
+          "impression_count": 11992,
+          "like_count": 714,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "草莓小裤裤owo #着ぐるみ #kigurumi #cosplay #vrchatcos https://t.co/RZCEBUFBC0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122941094828847587",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27298,
+          "following_count": 12394,
+          "like_count": 160447,
+          "listed_count": 57,
+          "media_count": 8440,
+          "tweet_count": 68080
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-15T12:22:09.000Z",
+        "description": "新人kiger",
+        "id": "1735636260000309249",
+        "is_identity_verified": false,
+        "location": "11.45km",
+        "most_recent_tweet_id": "2122704813393883178",
+        "name": "雲玖九",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735636260000309249/1782126234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1959976531989807104/0itZDECV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11495,
+          "following_count": 102,
+          "like_count": 494,
+          "listed_count": 48,
+          "media_count": 304,
+          "tweet_count": 325
+        },
+        "url": "",
+        "username": "yunjiujiu1314",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

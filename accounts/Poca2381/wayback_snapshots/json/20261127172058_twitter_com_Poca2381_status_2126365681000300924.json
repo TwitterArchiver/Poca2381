@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2125938874581152177",
+    "created_at": "2026-11-27T17:20:58.000Z",
+    "display_text_range": [
+      33,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:20:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126365681000300924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1275385942455402496",
+          "start": 0,
+          "username": "Chisaka_01"
+        },
+        {
+          "end": 22,
+          "id": "1542338617749540864",
+          "start": 12,
+          "username": "CAChokai_"
+        },
+        {
+          "end": 32,
+          "id": "1291827298392449024",
+          "start": 23,
+          "username": "rik0ring"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126365681000300924",
+    "in_reply_to_user_id": "1275385942455402496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125938874581152177",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chisaka_01 @CAChokai_ @rik0ring 可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19633,
+        "height": 1280,
+        "media_key": "13_2125938644338778112",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125938644338778112/img/6C3BBOmd05S14OKg.jpg",
+        "public_metrics": {
+          "view_count": 3451
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125938644338778112/vid/avc1/320x568/pe2SCSU3FR0JYnVx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125938644338778112/vid/avc1/480x852/wFwHcuh63EZ_PpMt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125938644338778112/vid/avc1/720x1280/B1SaWDzeGii5h1Ie.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125938644338778112/pl/o1uNcrOY6RhB8Iq_.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2125938874581152177",
+        "created_at": "2026-11-27T17:20:58.000Z",
+        "display_text_range": [
+          33,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:20:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126365681000300924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1275385942455402496",
+              "start": 0,
+              "username": "Chisaka_01"
+            },
+            {
+              "end": 22,
+              "id": "1542338617749540864",
+              "start": 12,
+              "username": "CAChokai_"
+            },
+            {
+              "end": 32,
+              "id": "1291827298392449024",
+              "start": 23,
+              "username": "rik0ring"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126365681000300924",
+        "in_reply_to_user_id": "1275385942455402496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125938874581152177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chisaka_01 @CAChokai_ @rik0ring 可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125938644338778112"
+          ]
+        },
+        "author_id": "1275385942455402496",
+        "conversation_id": "2125938874581152177",
+        "created_at": "2026-11-26T13:05:00.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:05:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125938874581152177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1542338617749540864",
+              "start": 7,
+              "username": "CAChokai_"
+            },
+            {
+              "end": 30,
+              "id": "1291827298392449024",
+              "start": 21,
+              "username": "rik0ring"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bWfKck1Y4Y",
+              "end": 54,
+              "expanded_url": "https://x.com/Chisaka_01/status/2125938874581152177/video/1",
+              "media_key": "13_2125938644338778112",
+              "start": 31,
+              "url": "https://t.co/bWfKck1Y4Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125938874581152177",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125938644338778112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 166,
+          "impression_count": 10558,
+          "like_count": 860,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "发点会动的\n📹@CAChokai_ \n\n🎨@rik0ring https://t.co/bWfKck1Y4Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2126365681000300924",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27524,
+          "following_count": 12652,
+          "like_count": 161314,
+          "listed_count": 58,
+          "media_count": 8639,
+          "tweet_count": 69535
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-23T11:11:29.000Z",
+        "description": "かわいいものが好きです～",
+        "id": "1275385942455402496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126265397343293670",
+        "name": "千坂",
+        "pinned_tweet_id": "2110663047215984648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1275385942455402496/1778320236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065130678878892032/rVY7WcAH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4090,
+          "following_count": 757,
+          "like_count": 2724,
+          "listed_count": 33,
+          "media_count": 84,
+          "tweet_count": 997
+        },
+        "url": "",
+        "username": "Chisaka_01",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-30T02:46:04.000Z",
+        "description": "kiger&三流画手 | Kigurumi illustrator&cosplayer",
+        "id": "1542338617749540864",
+        "is_identity_verified": false,
+        "location": "寝台ゲヘナ",
+        "most_recent_tweet_id": "2111034426784403759",
+        "name": "鳥海",
+        "pinned_tweet_id": "2047616546181452130",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1542338617749540864/1710497295",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011845086376837120/gMX0ZCM0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24382,
+          "following_count": 816,
+          "like_count": 9380,
+          "listed_count": 151,
+          "media_count": 116,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "CAChokai_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-07T20:03:45.000Z",
+        "description": "✉️rikoring16@gmail.com *2027年納品分のみご相談可*\nfanbox: https://t.co/1PYqiPyBYR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "rik0ring.fanbox.cc",
+                "end": 71,
+                "expanded_url": "https://rik0ring.fanbox.cc",
+                "start": 48,
+                "url": "https://t.co/1PYqiPyBYR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/40317874",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/40317874",
+                "start": 0,
+                "url": "https://t.co/rmoYfw6qK5"
+              }
+            ]
+          }
+        },
+        "id": "1291827298392449024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125800860567707916",
+        "name": "Riko",
+        "pinned_tweet_id": "2082387232930050061",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1894337707398017024/DBM5g_Us_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259576,
+          "following_count": 992,
+          "like_count": 16590,
+          "listed_count": 1678,
+          "media_count": 253,
+          "tweet_count": 8059
+        },
+        "url": "https://t.co/rmoYfw6qK5",
+        "username": "rik0ring",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

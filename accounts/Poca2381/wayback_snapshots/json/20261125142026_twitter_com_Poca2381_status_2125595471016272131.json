@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "conversation_id": "2125514206552510608",
+    "created_at": "2026-11-25T14:20:26.000Z",
+    "display_text_range": [
+      31,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:20:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125595471016272131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2103707916813705216",
+          "start": 0,
+          "username": "yuanxiang0601"
+        },
+        {
+          "end": 30,
+          "id": "1634565270546313218",
+          "start": 15,
+          "username": "BearTechCenter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125595471016272131",
+    "in_reply_to_user_id": "2103707916813705216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125586417976058245",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuanxiang0601 @BearTechCenter 是凑婊砸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "conversation_id": "2125514206552510608",
+        "created_at": "2026-11-25T14:20:26.000Z",
+        "display_text_range": [
+          31,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:20:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125595471016272131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2103707916813705216",
+              "start": 0,
+              "username": "yuanxiang0601"
+            },
+            {
+              "end": 30,
+              "id": "1634565270546313218",
+              "start": 15,
+              "username": "BearTechCenter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125595471016272131",
+        "in_reply_to_user_id": "2103707916813705216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125586417976058245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuanxiang0601 @BearTechCenter 是凑婊砸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103707916813705216",
+        "conversation_id": "2125514206552510608",
+        "created_at": "2026-11-25T13:44:28.000Z",
+        "display_text_range": [
+          26,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:44:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125586417976058245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1280001743162609664",
+              "start": 0,
+              "username": "Poca2381"
+            },
+            {
+              "end": 25,
+              "id": "1634565270546313218",
+              "start": 10,
+              "username": "BearTechCenter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125586417976058245",
+        "in_reply_to_user_id": "1280001743162609664",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125514206552510608",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poca2381 @BearTechCenter 好男孩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125595471016272131",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27504,
+          "following_count": 12563,
+          "like_count": 160960,
+          "listed_count": 58,
+          "media_count": 8594,
+          "tweet_count": 69016
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T04:49:01.000Z",
+        "description": "纪念永远死去的@TGW_f8\n要乐奈重度依赖\n猫希/爱素/喵睦/初祥爱好者\n互fo\n偶尔涉政但不键政\n友同友跨不翻车",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 7,
+                "username": "TGW_f8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/TGW_F8",
+                "end": 23,
+                "expanded_url": "http://t.me/TGW_F8",
+                "start": 0,
+                "url": "https://t.co/rNMuwUrAED"
+              }
+            ]
+          }
+        },
+        "id": "2103707916813705216",
+        "is_identity_verified": false,
+        "location": "台北市的墓仔铺",
+        "most_recent_tweet_id": "2125586417976058245",
+        "name": "原鄉™",
+        "pinned_tweet_id": "2116172727933702481",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103707916813705216/1794027945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124072315776598016/pVY4tuNk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 62,
+          "like_count": 481,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 412
+        },
+        "url": "https://t.co/rNMuwUrAED",
+        "username": "yuanxiang0601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-11T14:41:54.000Z",
+        "description": "我能製作各種頭殼喲，打底衣興趣使然就好。\n速卖通Shopping link：https://t.co/B7Ixf4T1ai\nkigurumi|zentai|laxte|希望大家都可以通過我製作的頭殼，玩得開心～成品可售,接各種頭殼和角色定製可戳TB店：熊熊技研～ 商務合作私信。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "aliexpress.com/store/11058400…",
+                "end": 61,
+                "expanded_url": "http://www.aliexpress.com/store/1105840066",
+                "start": 38,
+                "url": "https://t.co/B7Ixf4T1ai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "m.tb.cn/h.RTNPmlFV5QZj…",
+                "end": 23,
+                "expanded_url": "https://m.tb.cn/h.RTNPmlFV5QZjZnK",
+                "start": 0,
+                "url": "https://t.co/1z4JuoE12T"
+              }
+            ]
+          }
+        },
+        "id": "1634565270546313218",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125401179928879258",
+        "name": "熊熊家kigurumi",
+        "pinned_tweet_id": "2064651760543957124",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634565270546313218/1686470524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1689671422237679616/kTlPCGVs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9496,
+          "following_count": 181,
+          "like_count": 837,
+          "listed_count": 59,
+          "media_count": 263,
+          "tweet_count": 393
+        },
+        "url": "https://t.co/1z4JuoE12T",
+        "username": "BearTechCenter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

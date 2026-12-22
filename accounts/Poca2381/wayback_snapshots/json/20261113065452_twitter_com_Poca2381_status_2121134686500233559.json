@@ -1,0 +1,490 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1280001743162609664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781972125179518977",
+          "name": "Auto Manufacturer - Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026377943",
+          "name": "Subaru"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026377943",
+          "name": "Subaru"
+        }
+      }
+    ],
+    "conversation_id": "2121134686500233559",
+    "created_at": "2026-11-13T06:54:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T07:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121134686500233559"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 88,
+          "start": 79,
+          "tag": "Kigurumi"
+        },
+        {
+          "end": 102,
+          "start": 89,
+          "tag": "GirlsBandCry"
+        },
+        {
+          "end": 108,
+          "start": 103,
+          "tag": "Rupa"
+        },
+        {
+          "end": 114,
+          "start": 109,
+          "tag": "着ぐるみ"
+        },
+        {
+          "end": 118,
+          "start": 115,
+          "tag": "ルパ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "810636200121745409",
+          "start": 3,
+          "username": "StringAoi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/qovuz4e",
+          "end": 139,
+          "start": 119,
+          "url": "https://t.co/qovuz4e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121134686500233559",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120894306408079711",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @StringAoi: 什么时候才能凑齐TOGENASHI TOGEARI的成员呢？（思索）\nRupa：我\nTomo：Sofi\nSubaru：利多卡因\n#Kigurumi #GirlsBandCry #Rupa\n#着ぐるみ　#ルパ https://t.co/qovuz4e…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120894297780453376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7uIHlbAAATNp0.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2034,
+        "media_key": "3_2120894297751031808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7uIHeaEAASqOh.jpg",
+        "width": 1526
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280001743162609664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026377943",
+              "name": "Subaru"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026377943",
+              "name": "Subaru"
+            }
+          }
+        ],
+        "conversation_id": "2121134686500233559",
+        "created_at": "2026-11-13T06:54:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121134686500233559"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 88,
+              "start": 79,
+              "tag": "Kigurumi"
+            },
+            {
+              "end": 102,
+              "start": 89,
+              "tag": "GirlsBandCry"
+            },
+            {
+              "end": 108,
+              "start": 103,
+              "tag": "Rupa"
+            },
+            {
+              "end": 114,
+              "start": 109,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 118,
+              "start": 115,
+              "tag": "ルパ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "810636200121745409",
+              "start": 3,
+              "username": "StringAoi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/qovuz4e",
+              "end": 139,
+              "start": 119,
+              "url": "https://t.co/qovuz4e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121134686500233559",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120894306408079711",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @StringAoi: 什么时候才能凑齐TOGENASHI TOGEARI的成员呢？（思索）\nRupa：我\nTomo：Sofi\nSubaru：利多卡因\n#Kigurumi #GirlsBandCry #Rupa\n#着ぐるみ　#ルパ https://t.co/qovuz4e…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120894297780453376",
+            "3_2120894297751031808"
+          ]
+        },
+        "author_id": "810636200121745409",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026377943",
+              "name": "Subaru"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026377943",
+              "name": "Subaru"
+            }
+          }
+        ],
+        "conversation_id": "2120894306408079711",
+        "created_at": "2026-11-12T14:59:41.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120894306408079711"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 73,
+              "start": 64,
+              "tag": "Kigurumi"
+            },
+            {
+              "end": 87,
+              "start": 74,
+              "tag": "GirlsBandCry"
+            },
+            {
+              "end": 93,
+              "start": 88,
+              "tag": "Rupa"
+            },
+            {
+              "end": 99,
+              "start": 94,
+              "tag": "着ぐるみ"
+            },
+            {
+              "end": 103,
+              "start": 100,
+              "tag": "ルパ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qovuz4eTBR",
+              "end": 127,
+              "expanded_url": "https://x.com/StringAoi/status/2120894306408079711/photo/1",
+              "media_key": "3_2120894297780453376",
+              "start": 104,
+              "url": "https://t.co/qovuz4eTBR"
+            },
+            {
+              "display_url": "pic.x.com/qovuz4eTBR",
+              "end": 127,
+              "expanded_url": "https://x.com/StringAoi/status/2120894306408079711/photo/2",
+              "media_key": "3_2120894297751031808",
+              "start": 104,
+              "url": "https://t.co/qovuz4eTBR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120894306408079711",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120894297780453376"
+          },
+          {
+            "media_key": "3_2120894297751031808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1003,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "什么时候才能凑齐TOGENASHI TOGEARI的成员呢？（思索）\nRupa：我\nTomo：Sofi\nSubaru：利多卡因\n#Kigurumi #GirlsBandCry #Rupa\n#着ぐるみ　#ルパ https://t.co/qovuz4eTBR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Xinpu, Jiangsu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.15944,
+                  34.59972
+                ],
+                "type": "Point"
+              },
+              "locality": "Xinpu",
+              "region": "Jiangsu Sheng"
+            }
+          ]
+        },
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2121134686500233559",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27206,
+          "following_count": 12333,
+          "like_count": 160293,
+          "listed_count": 57,
+          "media_count": 8328,
+          "tweet_count": 67585
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-19T00:01:45.000Z",
+        "description": "Nothing",
+        "id": "810636200121745409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120919326941491711",
+        "name": "StringAoi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/810636200121745409/1786911308",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089083509919166464/6_GF0RSw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 799,
+          "like_count": 852,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 217
+        },
+        "url": "",
+        "username": "StringAoi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
